@@ -6,6 +6,7 @@ import { emit } from './bus'
 const ACCENTS = ['124 240 176', '255 210 122', '255 138 61', '143 198 255', '182 243 106']
 const NAV = [
   ['Capabilities', '#capabilities'],
+  ['Weather & Globe', '#weather-globe'],
   ['Tools', '#tools'],
   ['Engage', '#engage'],
   ['Console', '#console'],

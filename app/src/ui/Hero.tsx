@@ -29,32 +29,45 @@ export function Hero() {
           <span>21.94°N · 86.35°E · canopy layer</span>
         </div>
 
-        <h1 className="font-display text-[clamp(2.7rem,7.4vw,7.2rem)] leading-[0.92] tracking-[-0.02em]">
-          <span className="block overflow-hidden"><span data-hero-line className="block">Decoding the</span></span>
-          <span className="block overflow-hidden"><span data-hero-line className="block italic text-[color:var(--accent)]">Biosphere–Atmosphere</span></span>
-          <span className="block overflow-hidden"><span data-hero-line className="block">Nexus</span></span>
+        <h1 className="font-display text-[clamp(2.5rem,6.8vw,6.4rem)] leading-[0.94] tracking-[-0.02em]">
+          <span className="block overflow-hidden"><span data-hero-line className="block">Welcome to my Portfolio.</span></span>
+          <span className="block overflow-hidden"><span data-hero-line className="block italic text-[color:var(--accent)]">I am M. S. Shyam Sunder</span></span>
         </h1>
-        <p data-hero-fade className="mt-6 max-w-[640px] text-[clamp(1.05rem,1.5vw,1.3rem)] leading-relaxed text-white/80">
-          through <strong className="font-medium text-white">Physics-Guided AI</strong>, causal discovery and{' '}
-          <strong className="font-medium text-white">Quantum Computing</strong> — engineered into enterprise-grade tools for wildfire, climate-extreme and water-quality intelligence.
+        <p data-hero-fade className="mt-6 max-w-[720px] text-[clamp(1.05rem,1.4vw,1.25rem)] leading-relaxed text-white/85">
+          I am a computational Earth and atmospheric scientist bridging <strong className="font-medium text-white">satellite remote sensing</strong>, <strong className="font-medium text-white">physics-guided AI</strong>, and <strong className="font-medium text-white">quantum computing</strong> to develop predictive intelligence for climate extremes and environmental resilience.
         </p>
 
-        <div data-hero-fade className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2">
-          <div>
-            <div className="text-xl font-semibold tracking-tight sm:text-2xl">{SITE.name}</div>
-            <div className="text-sm text-white/60">Ph.D. Researcher · Earth & Atmospheric Sciences · NIT Rourkela</div>
+        <div data-hero-fade className="mt-5 max-w-[720px] rounded-xl border border-white/10 bg-black/40 p-4 backdrop-blur-md">
+          <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-wider text-[color:var(--accent)]">
+            <span>Doctoral Research Focus · NIT Rourkela</span>
+            <span className="text-white/40">Aug 2021 – Present</span>
           </div>
+          <p className="mt-1.5 text-[13.5px] leading-relaxed text-white/75">
+            My Ph.D. thesis investigates <em className="text-white/90">"Decoding Atmosphere–Biosphere flux Nexus in the Phase of Wildfire using AI techniques over Heterogeneous Forest Ecosystem"</em>—unravelling turbulent heat flux regime shifts, compound heatwave-drought feedbacks, and multi-horizon early warnings across Indian biomes.
+          </p>
+        </div>
+
+        <div data-hero-fade className="mt-7 flex flex-wrap items-center gap-2 max-w-[720px]">
+          <span className="chip">🛰️ Multi-Sensor EO & GIS</span>
+          <span className="chip">🔥 Wildfire Flux Dynamics</span>
+          <span className="chip">🧠 Explainable AI / SHAP</span>
+          <span className="chip">⚛️ Quantum Reservoir Computing</span>
+          <span className="chip">🌪️ WRF-Chem Simulations</span>
+          <span className="chip">🌊 Hydro-Meteorology</span>
         </div>
 
         <div data-hero-fade className="mt-8 flex flex-wrap gap-3">
           <button className="btn btn-primary" onClick={() => scrollToTarget('#tools')}>
             Explore commercial tools <span aria-hidden>→</span>
           </button>
+          <button className="btn btn-ghost" onClick={() => scrollToTarget('#weather-globe')}>
+            🌍 Live Weather & 3D Globe
+          </button>
           <button className="btn btn-ghost" onClick={() => emit('open-booking')}>
             Book strategic collaboration
           </button>
           <a className="btn btn-ghost" href={SITE.dossier} download>
-            Download executive dossier <span aria-hidden className="font-mono text-xs opacity-60">PDF</span>
+            Executive dossier <span aria-hidden className="font-mono text-xs opacity-60">PDF</span>
           </a>
         </div>
       </div>

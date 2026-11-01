@@ -14,6 +14,7 @@ import { Hud } from './ui/Hud'
 import { Loader } from './ui/Loader'
 import { PhaseBanner } from './ui/PhaseBanner'
 import { Storefront } from './ui/Storefront'
+import { WeatherNewsGlobe } from './ui/WeatherNewsGlobe'
 
 const Experience = lazy(() => import('./scene/Experience'))
 
@@ -95,6 +96,7 @@ export default function App() {
         <Hero />
         <PhaseBanner index={1} />
         <Capabilities />
+        <WeatherNewsGlobe />
         <PhaseBanner index={2} />
         <Storefront />
         <PhaseBanner index={3} />
