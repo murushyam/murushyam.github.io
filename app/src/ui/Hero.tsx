@@ -1,7 +1,7 @@
 import gsap from 'gsap'
 import { useEffect, useRef } from 'react'
 import { SITE } from '../lib/config'
-import { HERO_STATS } from '../lib/content'
+import { HERO_STATS, OPEN_TO } from '../lib/content'
 import { reducedMotion } from '../lib/env'
 import { scrollToTarget } from '../lib/scroll'
 import { emit } from './bus'
@@ -27,6 +27,16 @@ export function Hero() {
           </span>
           <span className="text-white/30">/</span>
           <span>21.94°N · 86.35°E · canopy layer</span>
+        </div>
+
+        <div data-hero-fade className="mb-6 flex flex-wrap items-center gap-2">
+          <span className="inline-flex items-center gap-2 rounded-full border border-[color:var(--accent)]/50 bg-[rgb(var(--accent-rgb)/0.1)] px-3.5 py-1.5 text-[13px] text-white">
+            <span className="h-2 w-2 rounded-full bg-[color:var(--accent)] shadow-[0_0_10px_var(--accent)]" aria-hidden />
+            {OPEN_TO}
+          </span>
+          <a href={SITE.cv} download className="rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-[13px] text-white/85 transition hover:border-[color:var(--accent)] hover:text-white">
+            CV (PDF) ↓
+          </a>
         </div>
 
         <h1 className="font-display text-[clamp(2.5rem,6.8vw,6.4rem)] leading-[0.94] tracking-[-0.02em]">
@@ -58,16 +68,16 @@ export function Hero() {
 
         <div data-hero-fade className="mt-8 flex flex-wrap gap-3">
           <button className="btn btn-primary" onClick={() => scrollToTarget('#tools')}>
-            Explore commercial tools <span aria-hidden>→</span>
+            Research tools & code <span aria-hidden>→</span>
           </button>
           <button className="btn btn-ghost" onClick={() => scrollToTarget('#weather-globe')}>
             🌍 Live Weather & 3D Globe
           </button>
           <button className="btn btn-ghost" onClick={() => emit('open-booking')}>
-            Book strategic collaboration
+            Book a call
           </button>
-          <a className="btn btn-ghost" href={SITE.dossier} download>
-            Executive dossier <span aria-hidden className="font-mono text-xs opacity-60">PDF</span>
+          <a className="btn btn-ghost" href={SITE.cv} download>
+            Download CV <span aria-hidden className="font-mono text-xs opacity-60">PDF</span>
           </a>
         </div>
       </div>

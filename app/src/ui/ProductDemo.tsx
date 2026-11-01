@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Product } from '../lib/content'
+import type { Tool } from '../lib/content'
 
 /* Lightweight live demos (Canvas 2D) — they only animate while on screen. */
 
@@ -190,7 +190,7 @@ function VisionDemo() {
   )
 }
 
-export function ProductDemo({ kind, name }: { kind: Product['demo']; name: string }) {
+export function ProductDemo({ kind, name }: { kind: NonNullable<Tool['demo']>; name: string }) {
   if (kind === 'vision') return <VisionDemo />
   const draw = kind === 'fts' ? fts : kind === 'qrc' ? qrc : spectral
   return <DemoCanvas draw={draw} label={`${name} live demo`} />

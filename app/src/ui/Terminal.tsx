@@ -1,6 +1,6 @@
 import { KeyboardEvent, ReactNode, useEffect, useRef, useState } from 'react'
-import { checkoutUrl, SITE } from '../lib/config'
-import { CAPABILITIES, ENGAGEMENTS, PRODUCTS, PUBLICATIONS } from '../lib/content'
+import { SITE } from '../lib/config'
+import { CAPABILITIES, ENGAGEMENTS, PUBLICATIONS, TOOLS } from '../lib/content'
 import { PHASES } from '../lib/env'
 import { scrollToPhase, scrollToTarget } from '../lib/scroll'
 import { emit } from './bus'
@@ -12,8 +12,8 @@ const COMMANDS = [
   'whoami',
   'shyam --collaborate',
   'shyam --schedule-call',
-  'shyam --buy-license',
-  'shyam --dossier',
+  'shyam --code',
+  'shyam --cv',
   'shyam --capabilities',
   'shyam --publications',
   'shyam --stack',
@@ -44,8 +44,8 @@ function run(raw: string): Line[] | 'clear' {
           {[
             ['shyam --collaborate', 'engagement models + open the brief form'],
             ['shyam --schedule-call', 'book a meeting (calendar)'],
-            ['shyam --buy-license [id]', 'licence a commercial tool'],
-            ['shyam --dossier', 'download the executive dossier (PDF)'],
+            ['shyam --code [id]', 'research tools & GitHub repositories'],
+            ['shyam --cv', 'download my CV (PDF)'],
             ['shyam --capabilities', 'research capability matrix'],
             ['shyam --publications', 'peer-reviewed output'],
             ['shyam --stack', 'tooling & instrumentation'],
@@ -66,13 +66,13 @@ function run(raw: string): Line[] | 'clear' {
       out(
         <>
           <div className="text-white">{SITE.name}</div>
-          <div className="text-white/60">Computational Earth & atmospheric scientist · Ph.D. NIT Rourkela</div>
+          <div className="text-white/60">Computational Earth & atmospheric scientist · Ph.D. researcher, NIT Rourkela</div>
           <div className="text-white/60">physics-guided AI · causal discovery · quantum ML · multi-sensor EO</div>
         </>,
       ),
     ]
   if (cmd === 'ls')
-    return [out(<span className="text-white/70">capabilities/  tools/  engagement/  publications/  dossier.pdf  contact.txt</span>)]
+    return [out(<span className="text-white/70">capabilities/  tools/  engagement/  publications/  cv.pdf  contact.txt</span>)]
 
   if (head === 'phase') {
     const n = parseInt(args, 10)
@@ -90,7 +90,7 @@ function run(raw: string): Line[] | 'clear' {
           <span>email    <A href={`mailto:${SITE.email}`}>{SITE.email}</A></span>
           <span>inst     <A href={`mailto:${SITE.instEmail}`}>{SITE.instEmail}</A></span>
           <span>orcid    <A href={SITE.links.orcid}>0000-0002-9964-6199</A></span>
-          <span>linkedin <A href={SITE.links.linkedin}>ms-shyam-sunder</A></span>
+          <span>linkedin <A href={SITE.links.linkedin}>shyam-sunder-ms-797423a9</A></span>
           <span>scholar  <A href={SITE.links.scholar}>Google Scholar</A></span>
         </div>,
       ),
@@ -98,12 +98,12 @@ function run(raw: string): Line[] | 'clear' {
 
   if (head === 'shyam' || head === 'sudo') {
     if (cmd.startsWith('sudo')) {
-      emit('prefill-contact', { topic: 'Research collaboration', message: 'We would like to collaborate with Shyam Sunder on…' })
+      emit('prefill-contact', { topic: 'Research Collaboration', message: 'We would like to collaborate with Shyam Sunder on…' })
       return [out('[sudo] permission granted. Opening a priority brief ↓', 'ok')]
     }
     switch (rest[0]) {
       case '--collaborate':
-        emit('prefill-contact', { topic: 'Research collaboration' })
+        emit('prefill-contact', { topic: 'Research Collaboration' })
         return [
           out(
             <div className="grid gap-0.5">
@@ -118,12 +118,13 @@ function run(raw: string): Line[] | 'clear' {
       case '--book':
         emit('open-booking')
         return [out('✓ opening calendar…', 'ok')]
+      case '--cv':
       case '--dossier': {
         const a = document.createElement('a')
-        a.href = SITE.dossier
+        a.href = SITE.cv
         a.download = ''
         a.click()
-        return [out('✓ downloading executive dossier (PDF)…', 'ok')]
+        return [out('✓ downloading CV (PDF)…', 'ok')]
       }
       case '--capabilities':
         return [out(<div className="grid gap-0.5">{CAPABILITIES.map((c) => <span key={c.code}><span className="accent">{c.code}</span> {c.title}</span>)}</div>)]
@@ -141,22 +142,31 @@ function run(raw: string): Line[] | 'clear' {
             </div>,
           ),
         ]
+      case '--code':
+      case '--tools':
       case '--buy-license': {
         const id = rest[1]
-        const p = PRODUCTS.find((x) => x.id === id)
+        const p = TOOLS.find((x) => x.id === id)
         if (!p)
           return [
             out(
               <div className="grid gap-0.5">
-                <span className="text-white/60">usage: shyam --buy-license &lt;id&gt;</span>
-                {PRODUCTS.map((x) => <span key={x.id}><span className="accent">{x.id.padEnd(16, ' ')}</span> {x.name}</span>)}
+                {rest[0] === '--buy-license' && <span className="text-white/60">licensing has been retired — these are research tools; public code is free on GitHub.</span>}
+                <span className="text-white/60">usage: shyam --code &lt;id&gt;</span>
+                {TOOLS.map((x) => (
+                  <span key={x.id}>
+                    <span className="accent">{x.id.padEnd(14, ' ')}</span> {x.name} <span className="text-white/45">· {x.status}</span>
+                  </span>
+                ))}
+                <span>all repos  <A href={SITE.links.github}>github.com/murushyam</A></span>
               </div>,
             ),
           ]
-        const tier = p.tiers.find((t) => t.name !== 'Academic' && t.price !== 'Free') ?? p.tiers[0]
-        const co = checkoutUrl(p.id, p.name, tier.name)
-        window.open(co.href, co.external ? '_blank' : '_self')
-        return [out(`✓ ${co.external ? 'opening secure checkout' : 'drafting licence enquiry'} — ${p.name} · ${tier.name}`, 'ok')]
+        if (p.repo) {
+          window.open(p.repo, '_blank', 'noopener')
+          return [out(`✓ opening ${p.repo.replace('https://', '')}`, 'ok')]
+        }
+        return [out(`${p.name}: ${p.maturity}`)]
       }
       default:
         return [out(`unknown flag '${rest[0] ?? ''}'. try: help`, 'err')]
@@ -254,7 +264,7 @@ export function Terminal() {
         </label>
       </div>
       <div className="no-scrollbar flex gap-1.5 overflow-x-auto border-t border-white/10 px-3 py-2.5">
-        {['shyam --collaborate', 'shyam --schedule-call', 'shyam --buy-license', 'shyam --dossier', 'help'].map((c) => (
+        {['shyam --collaborate', 'shyam --schedule-call', 'shyam --code', 'shyam --cv', 'help'].map((c) => (
           <button key={c} onClick={(e) => (e.stopPropagation(), exec(c))} className="chip shrink-0 hover:!border-[color:var(--accent)] hover:text-white">
             {c}
           </button>

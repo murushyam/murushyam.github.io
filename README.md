@@ -1,6 +1,6 @@
 # Computational Earth Nexus — M. S. Shyam Sunder
 
-A 3D interactive portfolio, commercial-software storefront and collaboration hub.
+A 3D interactive research portfolio: live weather analytics, research tools with links to their open code, and a contact hub.
 As you scroll, a procedurally generated forest moves through five ecological phases, all rendered live in WebGL:
 
 | Scroll | Phase | What happens |
@@ -28,7 +28,7 @@ As you scroll, a procedurally generated forest moves through five ecological pha
 ```
 app/
 ├─ index.html                 # Vite entry (source); built index.html is emitted to repo root
-├─ public/                    # favicon, executive dossier PDF, .nojekyll
+├─ public/                    # favicon, CV PDF (cv/MS_Shyam_Sunder_CV.pdf), .nojekyll
 └─ src/
    ├─ lib/
    │  ├─ env.ts               # ★ phase engine: scroll → ecological drivers, shared uniforms U, CPU heightAt()
@@ -49,7 +49,7 @@ app/
    │  ├─ Director.tsx         # per-frame conductor: env → uniforms, camera rail, pointer picking, ripples
    │  ├─ Forest.tsx           # InstancedMesh trunks + broadleaf blobs + conifer cones
    │  ├─ Grass.tsx · Terrain.tsx · Sky.tsx · Particles.tsx · Boids.tsx · Lightning.tsx · Effects.tsx
-   └─ ui/                     # HUD, Hero, PhaseBanner, Capabilities, Storefront (+ live demos),
+   └─ ui/                     # HUD, Hero, PhaseBanner, Capabilities, Storefront (research tools + live demos),
       │                       # Engagement, Evidence, Terminal/Console, BookingModal, Footer
       ├─ WeatherNewsGlobe.tsx # "Real-time intelligence" section shell; lazy-loads weather/ near viewport
       └─ weather/
@@ -110,10 +110,6 @@ Create `.env.local` in the repo root:
 ```bash
 VITE_CAL_LINK=murushyam/30min                         # Cal.com embed in the booking modal
 VITE_FORM_ENDPOINT=https://formspree.io/f/xxxxxxx     # contact form POST (JSON)
-VITE_CHECKOUT_ACID_FTS=https://buy.stripe.com/...     # Stripe Payment Link or LemonSqueezy URL
-VITE_CHECKOUT_QRC=...
-VITE_CHECKOUT_HYPERHYDRO=...
-VITE_CHECKOUT_AUTOSAT=...
 ```
 
 When a hook is empty, the UI falls back to a pre-filled e-mail to `murushyam@gmail.com`.

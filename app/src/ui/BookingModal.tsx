@@ -6,7 +6,7 @@ import { on } from './bus'
 const MEETINGS = [
   { t: '30-min intro', d: 'Fit, scope and next steps', subject: '[Call request] 30-min intro' },
   { t: '60-min technical scoping', d: 'Data, models, deliverables, timeline', subject: '[Call request] 60-min technical scoping' },
-  { t: 'Licensing demo', d: 'Walk-through of a commercial tool', subject: '[Call request] Licensing demo' },
+  { t: 'Research role discussion', d: 'Postdoc / research-scientist opportunities', subject: '[Call request] Research role' },
 ]
 
 /** Cal.com embed when VITE_CAL_LINK is configured, otherwise a graceful e-mail scheduler. */

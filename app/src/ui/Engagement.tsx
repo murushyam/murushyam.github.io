@@ -8,9 +8,9 @@ export function Engagement() {
   return (
     <section id="engage" className="relative px-5 py-28 sm:px-10 lg:pl-48 lg:pr-16">
       <SectionHead
-        kicker="03 · Hire · consult · partner"
-        title={<>Engagement <em className="text-white/60">models</em></>}
-        lede="Built for university labs, government bodies and commercial geospatial teams. Pick the shape of the collaboration — the science is the same."
+        kicker="03 · Work with me"
+        title={<>Roles, collaboration <em className="text-white/60">& talks</em></>}
+        lede="For university labs, research centres and climate-risk teams, on-site or remote."
       />
       <div className="mt-14 divide-y divide-white/10 overflow-hidden rounded-2xl border border-white/10">
         {ENGAGEMENTS.map((e, i) => (

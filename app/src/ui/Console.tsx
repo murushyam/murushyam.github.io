@@ -5,11 +5,10 @@ import { SectionHead } from './SectionHead'
 import { Terminal } from './Terminal'
 
 const TOPICS = [
-  'Research collaboration',
-  'Postdoctoral & Research Leadership',
-  'Specialised Technical Consulting',
-  'Keynotes & Invited Talks',
-  'Software licence',
+  'Postdoctoral & Research Roles',
+  'Research Collaboration',
+  'Talks & Seminars',
+  'Question about code / tools',
   'Other',
 ]
 
@@ -96,7 +95,7 @@ function ContactForm() {
 const CHANNELS = [
   { k: 'Email', v: SITE.email, href: `mailto:${SITE.email}` },
   { k: 'Institutional', v: 'NIT Rourkela · Earth & Atmospheric Sci.', href: SITE.links.nitr },
-  { k: 'LinkedIn', v: 'ms-shyam-sunder', href: SITE.links.linkedin },
+  { k: 'LinkedIn', v: 'shyam-sunder-ms-797423a9', href: SITE.links.linkedin },
   { k: 'ORCID', v: '0000-0002-9964-6199', href: SITE.links.orcid },
   { k: 'Scholar', v: 'Google Scholar profile', href: SITE.links.scholar },
   { k: 'GitHub', v: 'github.com/murushyam', href: SITE.links.github },
