@@ -1,37 +1,105 @@
-# M. S. Shyam Sunder · Research Portfolio & 3D Planetary Webpage
+# Computational Earth Nexus — Dr. M. S. Shyam Sunder
 
-Doctoral Portfolio of **Murugesan Sellammal Shyam Sunder**, PhD Candidate in Earth and Atmospheric Sciences at National Institute of Technology Rourkela.
+A 3D interactive portfolio, commercial-software storefront and collaboration hub.
+As you scroll, a procedurally generated forest moves through five ecological phases, all rendered live in WebGL:
 
-## Highlights
-- **Interactive 3D Earth Biosphere & Atmosphere Simulation** (`js/earth3d.js` powered by Three.js)
-  - Realistic continental dot-matrix geospatial mapping focusing on South Asia and heterogeneous forest ecosystems.
-  - Interactive Wildfire Hotspots at Similipal, Bandhavgarh, and Chamba with rising atmospheric flux plumes.
-  - Orbital Satellites (Sentinel-2, MODIS Terra, Aqua) traveling along orbital planes.
-  - Smooth camera flight interpolation on coordinate selection.
-- **Interactive 3D Quantum Reservoir Network** (`js/quantum3d.js`)
-  - Bloch Sphere wireframe with entangled qubit nodes in quantum superposition state.
-- **Interactive Research Telemetry Sandbox**
-  - Real-time gauge metrics for Sensible Heat (SH), Latent Heat (LH), Vapor Pressure Deficit (VPD), and Biomass recovery.
-- **PACI-ICPDA Architecture Flow**
-  - 7-Phase predictive pipeline visualizer for extreme fire-weather and 1–30 day early warnings.
-- **Publications Center**
-  - Live instantaneous search filtering and categorization (Journals, Chapters, Pipeline) with one-click BibTeX copy modal.
-- **Atmospheric Ambient Audio Synthesizer**
-  - Calming, high-altitude ambient soundscape generated directly in the browser via the Web Audio API.
+| Scroll | Phase | What happens |
+|---|---|---|
+| 0–20 % | **01 Pristine Canopy & Biome Equilibrium** | Lush canopy, crepuscular rays, pollen, boid birds & butterflies; cursor = wind vector, birds avoid the pointer |
+| 20–40 % | **02 Extreme Atmospheric Stress & Desiccation** | White-gold sun, ochre/copper foliage, voronoi soil cracks, heat-shimmer post-FX amplified by scroll speed |
+| 40–60 % | **03 Ignition, Wildfire Front & Pyro-convection** | West→east burn front, HDR embers, fBm smoke; cursor = updraft vortex; birds flee across the frustum |
+| 60–80 % | **04 Pyrogenic Depletion, Convective Rain & Fallout** | Smouldering char, ash fallout, storm deck, lightning bolts + flashes, lens rain, puddles with rain & cursor ripples |
+| 80–100 % | **05 Resilience, Post-Fire Succession & Rebirth** | Cool light, emerald sprouts & moss erupt from the soil, wildlife returns: *From Flames to Recovery* |
 
-## Local Preview
-Run any local static HTTP server:
-```bash
-python -m http.server 8080
+**Live:** https://murushyam.github.io/ · The previous static portfolio is preserved at [`/classic/`](classic/).
+
+---
+
+## Stack
+
+- **Vite + React 18 + TypeScript + Tailwind CSS**
+- **Three.js** via `@react-three/fiber` / `@react-three/drei`
+- **Post-processing:** `@react-three/postprocessing` (Bloom, ACES tone mapping, vignette) and a custom `AtmosEffect` with heat shimmer, lens rain, god rays, chromatic fringe and grain
+- **Scroll:** GSAP `ScrollTrigger` + `lenis` inertial scrolling
+- **No 3D models.** Everything is procedural (GLSL noise, instancing, GPU particles), so the payload is about 380 kB gzipped.
+
+## Architecture
+
 ```
-Then navigate to `http://localhost:8080/`.
-
-## Deployment to GitHub Pages
-To update `https://murushyam.github.io/`:
-```bash
-git add .
-git commit -m "Upgrade portfolio with 3D Earth WebGL, Quantum AI lattice, and interactive telemetry"
-git branch -M main
-git remote add origin https://github.com/murushyam/murushyam.github.io.git
-git push -u origin main --force
+app/
+├─ index.html                 # Vite entry (source); built index.html is emitted to repo root
+├─ public/                    # favicon, executive dossier PDF, .nojekyll
+└─ src/
+   ├─ lib/
+   │  ├─ env.ts               # ★ phase engine: scroll → ecological drivers, shared uniforms U, CPU heightAt()
+   │  ├─ scroll.ts            # Lenis ⇄ ScrollTrigger, pointer NDC + velocity, scrollToPhase()
+   │  ├─ config.ts            # links + integration hooks (Cal.com, form endpoint, checkout URLs)
+   │  └─ content.ts           # capabilities, products & tiers, engagements, publications
+   ├─ shaders/
+   │  ├─ common.ts            # shared uniforms, hash/value-noise/fBm, burnThreshold(), lighting & fog
+   │  ├─ foliage.ts           # ★ canopy: dry → burn band → char → consumed → regrowth; wind + cursor push
+   │  ├─ terrain.ts           # soil cracks (voronoi), char, puddles w/ rain + cursor ripples, moss
+   │  ├─ grass.ts             # instanced blades + pioneer sprouts with overshoot "pop"
+   │  ├─ particles.ts         # GPU billboards: pollen / embers / smoke / ash + screen-space vortex
+   │  ├─ sky.ts               # gradient sky, sun disc, procedural cumulus → cumulonimbus, smoke deck
+   │  ├─ birds.ts             # flapping instanced silhouettes
+   │  └─ atmos.ts             # ★ post FX: heat shimmer, lens rain droplets & streaks, god rays
+   ├─ scene/
+   │  ├─ Experience.tsx       # <Canvas>, PerformanceMonitor adaptive DPR
+   │  ├─ Director.tsx         # per-frame conductor: env → uniforms, camera rail, pointer picking, ripples
+   │  ├─ Forest.tsx           # InstancedMesh trunks + broadleaf blobs + conifer cones
+   │  ├─ Grass.tsx · Terrain.tsx · Sky.tsx · Particles.tsx · Boids.tsx · Lightning.tsx · Effects.tsx
+   └─ ui/                     # HUD, Hero, PhaseBanner, Capabilities, Storefront (+ live demos),
+                              # Engagement, Evidence, Terminal/Console, BookingModal, Footer
 ```
+
+### Data flow
+
+```
+Lenis scroll ─► ScrollTrigger.progress ─► state.progress
+                                             │  (damped in Director)
+                                             ▼
+                                   computeEnv(p) → env {dry, burn, fire, smoke, rain, wet, regrow, sun, fog, camera…}
+                                             │
+                     ┌───────────────────────┼─────────────────────────┐
+                     ▼                       ▼                         ▼
+       Shared uniforms U (one write/frame)  Boids / Lightning (CPU)   AtmosEffect uniforms
+       → every ShaderMaterial by reference
+```
+
+All materials share the **same uniform objects**, so one write per frame updates the whole scene.
+`burnThreshold(xz)` is a single GLSL function used by the foliage, trunks, grass and terrain. Every element ignites from the same west→east fire front.
+
+### Performance
+
+- `InstancedMesh` / `InstancedBufferGeometry` for trees, grass (≈17k blades), birds and every particle layer
+- Particles animate entirely in the vertex shader. No per-frame CPU buffer uploads.
+- Mobile (`pointer: coarse` or < 820 px): **80 % fewer particles**, fewer trees/blades, 3-octave noise, no Bloom or god rays, capped DPR
+- drei `PerformanceMonitor` adapts DPR at runtime; `prefers-reduced-motion` disables smoothing, parallax and lightning
+- The scene chunk is lazy-loaded after the DOM paints. The HUD updates text via refs, so React never re-renders per frame.
+
+## Integrations (set at build time)
+
+Create `.env.local` in the repo root:
+
+```bash
+VITE_CAL_LINK=murushyam/30min                         # Cal.com embed in the booking modal
+VITE_FORM_ENDPOINT=https://formspree.io/f/xxxxxxx     # contact form POST (JSON)
+VITE_CHECKOUT_ACID_FTS=https://buy.stripe.com/...     # Stripe Payment Link or LemonSqueezy URL
+VITE_CHECKOUT_QRC=...
+VITE_CHECKOUT_HYPERHYDRO=...
+VITE_CHECKOUT_AUTOSAT=...
+```
+
+When a hook is empty, the UI falls back to a pre-filled e-mail to `murushyam@gmail.com`.
+
+## Develop & deploy
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # typecheck + emit index.html and assets/ to the repo root
+git add -A && git commit -m "…" && git push   # GitHub Pages serves main / (root)
+```
+
+The source lives in `app/`. The production bundle is written to the repository root, so GitHub Pages (branch `main`, folder `/`) serves it without any Actions or settings changes.
