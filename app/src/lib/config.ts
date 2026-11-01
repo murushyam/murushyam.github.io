@@ -16,7 +16,7 @@
 const env = import.meta.env
 
 export const SITE = {
-  name: 'Dr. M. S. Shyam Sunder',
+  name: 'M. S. Shyam Sunder',
   shortName: 'M. S. Shyam Sunder',
   title: 'Ph.D. Earth & Atmospheric Sciences · NIT Rourkela',
   email: 'murushyam@gmail.com',
@@ -55,7 +55,7 @@ export function checkoutUrl(productId: string, productName: string, tier: string
   return {
     href: mailto(
       `[Licence] ${productName} — ${tier}`,
-      `Hello Dr. Shyam Sunder,\n\nI'm interested in the ${tier} tier of ${productName}.\n\nOrganisation:\nUse case:\nTimeline:\n\nThanks!`,
+      `Hello Shyam Sunder,\n\nI'm interested in the ${tier} tier of ${productName}.\n\nOrganisation:\nUse case:\nTimeline:\n\nThanks!`,
     ),
     external: false,
   }

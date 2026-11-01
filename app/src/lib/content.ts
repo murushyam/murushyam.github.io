@@ -132,7 +132,7 @@ export const ENGAGEMENTS = [
     body: 'Spearheading funded initiatives in AI for climate resilience, quantum Earth observation and wildfire modelling — from proposal architecture to publication and open tooling.',
     bullets: ['Grant & proposal co-design', 'Lab tooling + reproducible pipelines', 'Student mentoring'],
     cta: 'Discuss a position',
-    subject: '[Research leadership] Opportunity for Dr. Shyam Sunder',
+    subject: '[Research leadership] Opportunity for Shyam Sunder',
   },
   {
     k: '02',

@@ -1,4 +1,4 @@
-# Computational Earth Nexus — Dr. M. S. Shyam Sunder
+# Computational Earth Nexus — M. S. Shyam Sunder
 
 A 3D interactive portfolio, commercial-software storefront and collaboration hub.
 As you scroll, a procedurally generated forest moves through five ecological phases, all rendered live in WebGL:

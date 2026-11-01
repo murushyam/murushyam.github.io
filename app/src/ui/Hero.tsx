@@ -42,7 +42,7 @@ export function Hero() {
         <div data-hero-fade className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2">
           <div>
             <div className="text-xl font-semibold tracking-tight sm:text-2xl">{SITE.name}</div>
-            <div className="text-sm text-white/60">Ph.D. Earth & Atmospheric Sciences · NIT Rourkela</div>
+            <div className="text-sm text-white/60">Ph.D. Researcher · Earth & Atmospheric Sciences · NIT Rourkela</div>
           </div>
         </div>
 

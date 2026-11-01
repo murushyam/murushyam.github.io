@@ -38,7 +38,7 @@ export function BookingModal() {
         <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
           <div>
             <div className="hud">Strategic collaboration</div>
-            <h2 id="book-h" className="font-display text-3xl leading-tight">Book time with Dr. Shyam Sunder</h2>
+            <h2 id="book-h" className="font-display text-3xl leading-tight">Book time with Shyam Sunder</h2>
           </div>
           <button className="btn btn-ghost !px-3 !py-2" onClick={() => setOpen(false)} aria-label="Close">✕</button>
         </div>
@@ -56,7 +56,7 @@ export function BookingModal() {
             </p>
             {MEETINGS.map((m) => (
               <a key={m.t}
-                href={mailto(m.subject, `Hello Dr. Shyam Sunder,\n\nI'd like to book a ${m.t}.\n\nTopic:\nProposed times (${tz}):\n 1.\n 2.\n 3.\n\nThanks!`)}
+                href={mailto(m.subject, `Hello Shyam Sunder,\n\nI'd like to book a ${m.t}.\n\nTopic:\nProposed times (${tz}):\n 1.\n 2.\n 3.\n\nThanks!`)}
                 className="group flex items-center justify-between rounded-xl border border-white/10 bg-black/30 px-5 py-4 transition hover:border-[color:var(--accent)]">
                 <div>
                   <div className="text-[15px] font-medium">{m.t}</div>

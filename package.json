@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "3D interactive portfolio, software storefront and collaboration hub for Dr. M. S. Shyam Sunder",
+  "description": "3D interactive portfolio, software storefront and collaboration hub for M. S. Shyam Sunder",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",

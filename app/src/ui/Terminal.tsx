@@ -98,7 +98,7 @@ function run(raw: string): Line[] | 'clear' {
 
   if (head === 'shyam' || head === 'sudo') {
     if (cmd.startsWith('sudo')) {
-      emit('prefill-contact', { topic: 'Research collaboration', message: 'We would like to hire Dr. Shyam Sunder for…' })
+      emit('prefill-contact', { topic: 'Research collaboration', message: 'We would like to collaborate with Shyam Sunder on…' })
       return [out('[sudo] permission granted. Opening a priority brief ↓', 'ok')]
     }
     switch (rest[0]) {
@@ -174,7 +174,7 @@ function run(raw: string): Line[] | 'clear' {
 
 export function Terminal() {
   const [lines, setLines] = useState<Line[]>([
-    { kind: 'out', body: <span className="text-white/55">CEN-shell 1.0 · secure channel to Dr. M. S. Shyam Sunder</span> },
+    { kind: 'out', body: <span className="text-white/55">CEN-shell 1.0 · secure channel to M. S. Shyam Sunder</span> },
     { kind: 'out', body: <span className="text-white/55">type <span className="accent">help</span> — or try <span className="accent">shyam --collaborate</span></span> },
   ])
   const [value, setValue] = useState('')
