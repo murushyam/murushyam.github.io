@@ -50,8 +50,33 @@ app/
    │  ├─ Forest.tsx           # InstancedMesh trunks + broadleaf blobs + conifer cones
    │  ├─ Grass.tsx · Terrain.tsx · Sky.tsx · Particles.tsx · Boids.tsx · Lightning.tsx · Effects.tsx
    └─ ui/                     # HUD, Hero, PhaseBanner, Capabilities, Storefront (+ live demos),
-                              # Engagement, Evidence, Terminal/Console, BookingModal, Footer
+      │                       # Engagement, Evidence, Terminal/Console, BookingModal, Footer
+      ├─ WeatherNewsGlobe.tsx # "Real-time intelligence" section shell; lazy-loads weather/ near viewport
+      └─ weather/
+         ├─ WeatherMap.tsx    # ★ Leaflet map: layer switcher, 4-day timeline + playback, search, hover probe, site pins
+         ├─ FlowLayer.ts      # ★ Windy-style canvas overlay: colour field + advected particle streaks
+         ├─ scales.ts         # colour ramps (wind, waves, temperature, rain, humidity) → 256-entry LUTs
+         ├─ Dashboard.tsx     # per-location analytics (KPIs, synced small multiples, daily outlook) + site-change board
+         ├─ Charts.tsx        # SVG time-series with shared crosshair, sparklines
+         ├─ Globe.tsx         # Three.js globe: Natural Earth land mask, live site markers, fly-to
+         ├─ ScholarPanel.tsx  # OpenAlex citations / h-index / per-year chart, GitHub repos
+         └─ WeatherHub.tsx    # tabs + shared state (selected location, live sites)
 ```
+
+### Real-time intelligence (live data, no API keys)
+
+| Feature | Source |
+|---|---|
+| Wind, temperature, rain, humidity fields (14×10 lattice over the view, hourly −24 h → +72 h) | Open-Meteo forecast API (multi-location request) |
+| Waves (height + direction) | Open-Meteo marine API |
+| Location dashboard (T, dew point, RH, VPD, wind/gusts, rain, pressure, radiation, waves, SST, PM₂.₅, AOD) | Open-Meteo forecast + marine + air-quality (CAMS) |
+| Fire weather | Fosberg FFWI computed client-side from T/RH/wind |
+| Place search | Open-Meteo geocoding |
+| Basemap | Esri World Dark Gray (base + reference labels) |
+| Citations, h-index | OpenAlex (author by ORCID; works from 2019 onward, because older records merged into the profile belong to other authors) |
+| Repositories | GitHub REST API (unauthenticated, 60 req/h per visitor) |
+
+The flow layer pre-computes, on each view change, the grid coordinates of every 5×5 px screen block. Each animation frame and timeline step then needs only cheap bilinear samples, and the particles read their velocity from those block arrays. The lattice is re-fetched only when the view leaves the padded bounds it covers or zooms in far, and results are cached for 20 minutes.
 
 ### Data flow
 

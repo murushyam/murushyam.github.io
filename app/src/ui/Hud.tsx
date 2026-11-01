@@ -75,6 +75,16 @@ export function Hud() {
     return () => cancelAnimationFrame(raf)
   }, [])
 
+  // tuck the telemetry card away while the live weather map is on screen (it would cover the map legend)
+  const [mapInView, setMapInView] = useState(false)
+  useEffect(() => {
+    const el = document.getElementById('weather-globe')
+    if (!el) return
+    const io = new IntersectionObserver(([e]) => setMapInView(e.isIntersecting), { rootMargin: '-10% 0px' })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+
   const P = PHASES[phase]
 
   return (
@@ -146,7 +156,7 @@ export function Hud() {
       </div>
 
       {/* telemetry */}
-      <div ref={tele} className="glass corner pointer-events-none fixed bottom-6 right-6 z-30 hidden w-[248px] rounded-lg p-3.5 xl:block" aria-hidden>
+      <div ref={tele} className={`glass corner pointer-events-none fixed bottom-6 right-6 z-30 hidden w-[248px] rounded-lg p-3.5 transition-opacity duration-500 xl:block ${mapInView ? 'opacity-0' : 'opacity-100'}`} aria-hidden>
         <div className="mb-2 flex items-center justify-between">
           <span className="hud !text-[9.5px]">Phase {P.id}</span>
           <span className="flex items-center gap-1.5 hud !text-[9.5px]">

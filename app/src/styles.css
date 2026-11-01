@@ -83,3 +83,28 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; }
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
+
+/* ── Live weather map (Leaflet) ── */
+.wx-map .leaflet-container { background: #0a0f14; font-family: inherit; }
+.wx-map .leaflet-container img { max-width: none !important; max-height: none !important; }
+.wx-map .leaflet-control-attribution { background: rgb(0 0 0 / 0.55) !important; color: rgb(255 255 255 / 0.45); font-size: 9.5px; }
+.wx-map .leaflet-control-attribution a { color: rgb(255 255 255 / 0.65); }
+.wx-map .leaflet-bottom.leaflet-right { bottom: 0; }
+.wx-map .leaflet-control-zoom { border: 1px solid rgb(255 255 255 / 0.12) !important; margin-bottom: 108px !important; }
+.wx-map .leaflet-control-zoom a { background: rgb(0 0 0 / 0.65); color: #fff; border-color: rgb(255 255 255 / 0.1); }
+.wx-map .leaflet-control-zoom a:hover { background: rgb(var(--accent-rgb) / 0.25); }
+@media (max-width: 639px) { .wx-map .leaflet-control-zoom { display: none; } }
+.wx-pin { position: absolute; transform: translate(-50%, -100%); display: flex; align-items: center; gap: 6px; white-space: nowrap;
+  padding: 3px 8px 3px 4px; border-radius: 999px; background: rgb(6 10 12 / 0.82); border: 1px solid rgb(255 255 255 / 0.18);
+  font: 500 11px/1 'Inter Tight', system-ui, sans-serif; color: rgb(255 255 255 / 0.8); cursor: pointer; backdrop-filter: blur(6px); }
+.wx-pin::after { content: ''; position: absolute; left: 50%; bottom: -5px; width: 1px; height: 5px; background: rgb(255 255 255 / 0.4); }
+.wx-pin b { display: grid; place-items: center; min-width: 30px; height: 20px; border-radius: 999px; background: var(--accent); color: #041008; font-weight: 700; }
+.wx-pin span { max-width: 0; overflow: hidden; transition: max-width .3s; }
+.wx-pin:hover span, .wx-pin.is-on span { max-width: 220px; }
+.wx-pin.is-on { border-color: var(--accent); box-shadow: 0 0 24px -4px rgb(var(--accent-rgb) / 0.9); }
+.wx-pick { position: absolute; width: 18px; height: 18px; transform: translate(-50%, -50%); border-radius: 999px; border: 2px solid #fff; box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / 0.45); }
+.wx-pick::after { content: ''; position: absolute; inset: -10px; border-radius: 999px; border: 1px solid var(--accent); animation: wxping 1.6s ease-out infinite; }
+@keyframes wxping { from { transform: scale(.4); opacity: 1 } to { transform: scale(1.6); opacity: 0 } }
+.wx-range { -webkit-appearance: none; appearance: none; height: 4px; border-radius: 999px; background: rgb(255 255 255 / 0.18); outline: none; }
+.wx-range::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 999px; background: #fff; border: 3px solid var(--accent); cursor: pointer; }
+.wx-range::-moz-range-thumb { width: 12px; height: 12px; border-radius: 999px; background: #fff; border: 3px solid var(--accent); cursor: pointer; }
