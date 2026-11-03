@@ -1,4 +1,5 @@
 import { CAPABILITIES } from '../lib/content'
+import { WorkLink } from './HoverPreview'
 import { SectionHead } from './SectionHead'
 
 const ACCENT: Record<string, string> = { canopy: '#7cf0b0', rain: '#8fc6ff', flare: '#ffd27a' }
@@ -18,7 +19,7 @@ export function Capabilities() {
               <span className="hud">{c.code}</span>
               <span className="h-2 w-2 rounded-full" style={{ background: ACCENT[c.accent], boxShadow: `0 0 14px ${ACCENT[c.accent]}` }} />
             </header>
-            <h3 className="mt-5 font-display text-[2rem] leading-[1.02] tracking-tight">{c.title}</h3>
+            <h3 className="mt-5 font-display text-[2rem] leading-[1.02] tracking-tight"><WorkLink k={`cap:${c.code.toLowerCase()}`}>{c.title}</WorkLink></h3>
             <p className="mt-3 text-[15px] leading-relaxed text-white/70">{c.lede}</p>
 
             <div className="mt-5 flex flex-wrap gap-1.5">

@@ -8,7 +8,16 @@
  */
 import bundled from '../../../content.json'
 
-export type Capability = {
+/** Optional showcase fields shared by every work (hover preview + /?work= page). */
+export type Showcase = {
+  abstract?: string
+  highlights?: string[]
+  details?: string
+  images?: string[]
+  links?: { label: string; href: string }[]
+}
+
+export type Capability = Showcase & {
   code: string
   title: string
   lede: string
@@ -18,7 +27,7 @@ export type Capability = {
   accent: 'canopy' | 'rain' | 'flare' | string
 }
 
-export type Tool = {
+export type Tool = Showcase & {
   id: string
   name: string
   type: string
@@ -43,6 +52,28 @@ export type Engagement = {
   subject: string
 }
 
+export type Publication = Showcase & { id?: string; y: number; venue: string; title: string; url?: string }
+
+export type Download = {
+  id: string
+  name: string
+  version?: string
+  platform: string
+  description: string
+  file: string
+  size?: string
+  updated?: string
+  notes?: string
+}
+
+export type YouTube = {
+  name: string
+  url: string
+  channelId: string
+  tagline: string
+  videos: { id: string; title: string }[]
+}
+
 export type CustomSection = {
   id: string
   kicker: string
@@ -57,10 +88,12 @@ export type Content = {
   CAPABILITIES: Capability[]
   TOOLS: Tool[]
   ENGAGEMENTS: Engagement[]
-  PUBLICATIONS: { y: number; venue: string; title: string }[]
+  PUBLICATIONS: Publication[]
+  DOWNLOADS: Download[]
   RECOGNITION: string[]
   MANUSCRIPTS_NOTE: string
   CUSTOM_SECTIONS: CustomSection[]
+  YOUTUBE: YouTube
 }
 
 export let OPEN_TO: string
@@ -68,10 +101,12 @@ export let HERO_STATS: Content['HERO_STATS']
 export let CAPABILITIES: Capability[]
 export let TOOLS: Tool[]
 export let ENGAGEMENTS: Engagement[]
-export let PUBLICATIONS: Content['PUBLICATIONS']
+export let PUBLICATIONS: Publication[]
+export let DOWNLOADS: Download[]
 export let RECOGNITION: string[]
 export let MANUSCRIPTS_NOTE: string
 export let CUSTOM_SECTIONS: CustomSection[]
+export let YOUTUBE: YouTube
 
 function apply(c: Partial<Content>) {
   const d = bundled as Content
@@ -81,9 +116,11 @@ function apply(c: Partial<Content>) {
   TOOLS = c.TOOLS ?? d.TOOLS
   ENGAGEMENTS = c.ENGAGEMENTS ?? d.ENGAGEMENTS
   PUBLICATIONS = c.PUBLICATIONS ?? d.PUBLICATIONS
+  DOWNLOADS = c.DOWNLOADS ?? d.DOWNLOADS ?? []
   RECOGNITION = c.RECOGNITION ?? d.RECOGNITION
   MANUSCRIPTS_NOTE = c.MANUSCRIPTS_NOTE ?? d.MANUSCRIPTS_NOTE
   CUSTOM_SECTIONS = c.CUSTOM_SECTIONS ?? d.CUSTOM_SECTIONS ?? []
+  YOUTUBE = c.YOUTUBE ?? d.YOUTUBE
 }
 apply({})
 

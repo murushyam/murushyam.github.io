@@ -131,5 +131,8 @@ All page text lives in [`content.json`](content.json). The site loads it at runt
 
 - **Admin panel:** open `https://murushyam.github.io/admin/` and sign in with a fine-grained GitHub token (repository `murushyam.github.io` only, permission **Contents: Read and write**). Each save is one commit on `main`; GitHub Pages republishes in about a minute.
 - **Custom sections:** `CUSTOM_SECTIONS` in the admin adds new sections (heading + cards with an optional button link) above the contact console.
-- **Files:** the admin can replace the CV PDF and upload files to `/uploads/`.
+- **Files:** the admin can replace the CV PDF and upload files to `/uploads/` (up to 95 MB each; larger files belong on a GitHub Release).
+- **Software & downloads:** `DOWNLOADS` entries get an Upload button that commits the APK/installer and fills in its size and date.
+- **Showcase pages:** every capability, tool and publication title shows a hover preview and opens `/?work=<kind>:<id>` in a new tab. Fill `abstract`, `highlights`, `details`, `images` and `links` in the admin to enrich them.
+- **YouTube:** `YOUTUBE` holds the channel link, channel id and featured videos.
 - Run `npm run build` after code changes only; `content.json` is never overwritten by the build.

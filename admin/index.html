@@ -135,27 +135,35 @@ const CV_PATHS = ['cv/MS_Shyam_Sunder_CV.pdf', 'app/public/cv/MS_Shyam_Sunder_CV
 const SECTIONS = [
   ['OPEN_TO', 'Hero · availability line', 'The green pill at the top of the page.'],
   ['HERO_STATS', 'Hero · stat tiles', 'The four numbers under the hero.'],
-  ['CAPABILITIES', 'Capabilities', 'The three capability cards.'],
-  ['TOOLS', 'Research tools & code', 'Tool cards. Leave “repo” empty to show “Ask about this work” instead of a GitHub button.'],
+  ['CAPABILITIES', 'Capabilities', 'The capability cards. Abstract / highlights show on hover; details, images and links fill the showcase page that opens on click.'],
+  ['TOOLS', 'Research tools & code', 'Tool cards. Leave “repo” empty to show “Ask about this work” instead of a GitHub button. Abstract / highlights show when visitors hover the title; details, images and links fill its showcase page.'],
+  ['DOWNLOADS', 'Software & downloads', 'APKs, installers, zips, datasets. Click Upload next to “File” to put the file on the site (up to 95 MB). For bigger files, upload to a GitHub Release and paste its link instead.'],
   ['ENGAGEMENTS', 'Work with me', 'The rows in the “Work with me” section.'],
-  ['PUBLICATIONS', 'Publications', 'Listed in the order given here.'],
+  ['PUBLICATIONS', 'Publications', 'Listed in the order given here. Add the paper URL, abstract and highlights so the hover preview and showcase page have something to show.'],
   ['MANUSCRIPTS_NOTE', 'Publications · note', 'Small line under the publication list. Leave empty to hide it.'],
   ['RECOGNITION', 'Recognition & training', 'One line per award or training.'],
+  ['YOUTUBE', 'YouTube channel', 'The interactive channel section near the end of the page. Video id = the part after watch?v= in a YouTube link.'],
   ['CUSTOM_SECTIONS', 'Custom sections', 'Add whole new sections (for example Shop, Support or About). Each has a heading and a grid of cards with an optional button link.'],
 ]
 const TEMPLATES = {
   HERO_STATS: { value: '', label: '', detail: '' },
-  CAPABILITIES: { code: 'CAP-0X', title: '', lede: '', frameworks: [], impact: [], metric: { k: '', v: '', note: '' }, accent: 'canopy' },
-  TOOLS: { id: '', name: '', type: '', tagline: '', capability: '', stack: [], status: '', maturity: '', demo: '', repo: '', related: [] },
+  CAPABILITIES: { code: 'CAP-0X', title: '', lede: '', frameworks: [], impact: [], metric: { k: '', v: '', note: '' }, accent: 'canopy', abstract: '', highlights: [], details: '', images: [], links: [] },
+  TOOLS: { id: '', name: '', type: '', tagline: '', capability: '', stack: [], status: '', maturity: '', demo: '', repo: '', related: [], abstract: '', highlights: [], details: '', images: [], links: [] },
   'TOOLS.related': { label: '', href: '' },
   ENGAGEMENTS: { k: '0X', title: '', for: '', body: '', bullets: [], cta: 'Get in touch', subject: '' },
-  PUBLICATIONS: { y: new Date().getFullYear(), venue: '', title: '' },
+  PUBLICATIONS: { y: new Date().getFullYear(), venue: '', title: '', url: '', abstract: '', highlights: [], details: '', images: [], links: [] },
+  DOWNLOADS: { id: '', name: '', version: '', platform: 'Android', description: '', file: '', size: '', updated: '', notes: '' },
+  'YOUTUBE.videos': { id: '', title: '' },
+  'CAPABILITIES.links': { label: '', href: '' },
+  'TOOLS.links': { label: '', href: '' },
+  'PUBLICATIONS.links': { label: '', href: '' },
   CUSTOM_SECTIONS: { id: 'new-section', kicker: 'New section', title: 'New section', lede: '', cards: [] },
   'CUSTOM_SECTIONS.cards': { title: '', text: '', link: '', linkLabel: '' },
 }
-const OPTIONAL = new Set(['demo', 'repo', 'related', 'lede', 'link', 'linkLabel'])
-const LONG = new Set(['lede', 'capability', 'body', 'text', 'maturity', 'detail', 'note'])
-const CHOICES = { accent: ['canopy', 'rain', 'flare'], demo: ['', 'fts', 'qrc', 'spectral', 'vision'] }
+const OPTIONAL = new Set(['demo', 'repo', 'related', 'lede', 'link', 'linkLabel', 'abstract', 'highlights', 'details', 'images', 'links', 'url', 'version', 'size', 'updated', 'notes'])
+const LONG = new Set(['lede', 'capability', 'body', 'text', 'maturity', 'detail', 'note', 'abstract', 'details', 'description', 'notes', 'tagline'])
+const UPLOADABLE = new Set(['file', 'link', 'href', 'url'])
+const CHOICES = { accent: ['canopy', 'rain', 'flare'], demo: ['', 'fts', 'qrc', 'spectral', 'vision'], platform: ['Android', 'Windows', 'macOS', 'Linux', 'Python', 'Web', 'Other'] }
 const HINTS = {
   id: 'Short, lowercase, no spaces (used in the page address, e.g. #shop).',
   repo: 'Full GitHub URL. Empty = no public repo.',
@@ -163,6 +171,13 @@ const HINTS = {
   link: 'Button URL (Razorpay, Gumroad, Topmate, a PDF in /uploads/ …). Empty = no button.',
   subject: 'E-mail subject used by the “E-mail directly” button.',
   y: 'Year',
+  abstract: 'Two or three sentences shown when a visitor hovers the title.',
+  highlights: 'Short bullet points (hover shows the first three).',
+  details: 'Longer write-up for the showcase page.',
+  images: 'Image addresses for the showcase gallery. Use Upload to add a picture.',
+  file: 'Use Upload to put the file on the site, or paste a link (GitHub Release, Google Drive …).',
+  url: 'Link to the paper (DOI or publisher page).',
+  channelId: 'Starts with UC… (lets visitors play all uploads).',
 }
 
 /* ---------- state ---------- */
@@ -314,7 +329,39 @@ function scalar(obj, key, tplKey) {
   } else {
     input = el('input', { type: 'text', oninput: (e) => change(e.target.value) }); input.value = v ?? ''
   }
+  if (UPLOADABLE.has(key) && input.tagName === 'INPUT') {
+    const btn = uploadButton((up) => {
+      input.value = up.path; change(up.path)
+      if (key === 'file' && 'size' in obj) obj.size = up.size
+      if (key === 'file' && 'updated' in obj) obj.updated = new Date().toISOString().slice(0, 10)
+      if (key === 'file') render()
+    })
+    input = el('div', { class: 'row', style: 'flex-wrap:nowrap' }, input, btn)
+  }
   return el('label', { class: 'f' }, el('span', { class: 'hud', text: pretty(key) }), input, HINTS[key] ? el('div', { class: 'help', text: HINTS[key] }) : null)
+}
+
+/** Commits one file to /uploads/ right away and returns its site address. */
+async function uploadToSite(file, maxMb = 95) {
+  if (file.size > maxMb * 1048576) throw new Error(`File is larger than ${maxMb} MB. Upload it to a GitHub Release and paste the link instead.`)
+  const name = file.name.toLowerCase().replace(/[^a-z0-9._-]+/g, '-')
+  setStatus(`Uploading ${name}…`)
+  const c = await commitFiles([{ path: `uploads/${name}`, base64: b64FromBytes(new Uint8Array(await file.arrayBuffer())) }], `uploads: add ${name} via admin`)
+  const mb = file.size / 1048576
+  toast(`Uploaded /uploads/${name}. <a href="https://github.com/${OWNER}/${REPO}/commit/${c.sha}" target="_blank" rel="noopener">View commit ↗</a> Now Save &amp; publish.`)
+  return { path: `/uploads/${name}`, size: mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.max(1, Math.round(file.size / 1024))} KB` }
+}
+function uploadButton(onDone, accept = '') {
+  const pick = el('input', { type: 'file', style: 'display:none', ...(accept ? { accept } : {}) })
+  const btn = el('button', { class: 'small', type: 'button', onclick: (e) => { e.preventDefault(); pick.click() } }, 'Upload…')
+  pick.addEventListener('change', async () => {
+    const f = pick.files[0]; if (!f) return
+    btn.disabled = true; btn.textContent = 'Uploading…'
+    try { onDone(await uploadToSite(f)); setDirty(true) }
+    catch (e) { toast('Upload failed: ' + e.message, true); setStatus(dirty ? 'Unsaved changes' : 'Ready', dirty ? 'dirty' : '') }
+    finally { btn.disabled = false; btn.textContent = 'Upload…'; pick.value = '' }
+  })
+  return el('span', {}, btn, pick)
 }
 
 function stringList(arr, label) {
@@ -328,7 +375,9 @@ function stringList(arr, label) {
           el('button', { class: 'small', title: 'Move up', onclick: () => { if (i) { [arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]; setDirty(true); draw() } } }, '↑'),
           el('button', { class: 'small danger', title: 'Remove', onclick: () => { arr.splice(i, 1); setDirty(true); draw() } }, '✕'))
       }),
-      el('button', { class: 'small add', onclick: () => { arr.push(''); setDirty(true); draw(); wrap.querySelectorAll('input')[arr.length - 1]?.focus() } }, '+ Add line'),
+      el('div', { class: 'row add' },
+        el('button', { class: 'small', onclick: () => { arr.push(''); setDirty(true); draw(); wrap.querySelectorAll('input[type=text]')[arr.length - 1]?.focus() } }, '+ Add line'),
+        label === 'Images' ? uploadButton((up) => { arr.push(up.path); draw() }, 'image/*') : null),
     )
   }
   draw()
@@ -401,7 +450,8 @@ function render() {
   const v = data[key]
   ed.replaceChildren(
     el('h2', { text: label }), el('p', { class: 'help', text: help }),
-    Array.isArray(v) ? (typeof v[0] === 'string' || (!v.length && !TEMPLATES[key]) ? stringList(v) : objectList(v, key)) : scalar(data, key, key),
+    Array.isArray(v) ? (typeof v[0] === 'string' || (!v.length && !TEMPLATES[key]) ? stringList(v) : objectList(v, key))
+      : v && typeof v === 'object' ? el('div', {}, objectFields(v, key)) : scalar(data, key, key),
   )
 }
 
@@ -430,7 +480,7 @@ function filesPage() {
       el('p', { class: 'help', text: 'Replaces the file behind every “Download CV” button.' }), cvIn,
       el('button', { class: 'primary add', onclick: async () => {
         try {
-          const f = cvIn.files[0]; guard(f, 20); setStatus('Uploading CV…')
+          const f = cvIn.files[0]; guard(f, 95); setStatus('Uploading CV…')
           const b = await readB64(f)
           const c = await commitFiles(CV_PATHS.map((path) => ({ path, base64: b })), 'cv: replace CV PDF via admin')
           setStatus('CV published ✓', 'ok'); toast(`CV replaced. <a href="https://github.com/${OWNER}/${REPO}/commit/${c.sha}" target="_blank" rel="noopener">View commit ↗</a>`)
@@ -440,7 +490,7 @@ function filesPage() {
       el('p', { class: 'help', text: 'Saved to /uploads/. Copy the address it gives you into any “link” field (for example a brochure PDF or a UPI QR image).' }), upIn,
       el('button', { class: 'primary add', onclick: async () => {
         try {
-          const f = upIn.files[0]; guard(f, 20); setStatus('Uploading…')
+          const f = upIn.files[0]; guard(f, 95); setStatus('Uploading…')
           const name = f.name.toLowerCase().replace(/[^a-z0-9._-]+/g, '-')
           const c = await commitFiles([{ path: `uploads/${name}`, base64: await readB64(f) }], `uploads: add ${name} via admin`)
           out.innerHTML = `Uploaded. Address: <code>/uploads/${name}</code> (live in about a minute)`

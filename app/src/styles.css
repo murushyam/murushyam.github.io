@@ -108,3 +108,6 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; }
 .wx-range { -webkit-appearance: none; appearance: none; height: 4px; border-radius: 999px; background: rgb(255 255 255 / 0.18); outline: none; }
 .wx-range::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 999px; background: #fff; border: 3px solid var(--accent); cursor: pointer; }
 .wx-range::-moz-range-thumb { width: 12px; height: 12px; border-radius: 999px; background: #fff; border: 3px solid var(--accent); cursor: pointer; }
+
+@keyframes popin { from { opacity: 0; transform: translateY(6px) scale(.98); } }
+@keyframes ringpulse { 0% { box-shadow: 0 0 0 0 rgb(255 0 51 / .55); } 100% { box-shadow: 0 0 0 26px rgb(255 0 51 / 0); } }

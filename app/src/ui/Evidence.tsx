@@ -1,5 +1,7 @@
 import { SITE } from '../lib/config'
 import { MANUSCRIPTS_NOTE, PUBLICATIONS, RECOGNITION } from '../lib/content'
+import { slug } from '../lib/works'
+import { WorkLink } from './HoverPreview'
 
 /** Compact proof strip — publications and recognition, as credibility rather than chronology. */
 export function Evidence() {
@@ -16,7 +18,7 @@ export function Evidence() {
               <li key={p.title} className="grid grid-cols-[52px_1fr] gap-3 py-3">
                 <span className="font-mono text-[12px] text-white/40">{p.y}</span>
                 <div>
-                  <div className="text-[14.5px] leading-snug text-white/90">{p.title}</div>
+                  <div className="text-[14.5px] leading-snug text-white/90"><WorkLink k={`pub:${p.id || slug(p.title)}`}>{p.title}</WorkLink></div>
                   <div className="mt-0.5 font-mono text-[10.5px] text-[color:var(--accent)]/90">{p.venue}</div>
                 </div>
               </li>

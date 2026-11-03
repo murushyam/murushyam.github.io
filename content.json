@@ -194,6 +194,7 @@
       "demo": "vision"
     }
   ],
+  "DOWNLOADS": [],
   "ENGAGEMENTS": [
     {
       "k": "01",
@@ -278,5 +279,29 @@
     "Member — Indian Meteorological Society (2024–)"
   ],
   "MANUSCRIPTS_NOTE": "+ 8 manuscripts under review / in preparation — causal fuzzy forecasting, QRC fire weather, JEPA thunderstorm prediction.",
-  "CUSTOM_SECTIONS": []
+  "CUSTOM_SECTIONS": [],
+  "YOUTUBE": {
+    "name": "YAM Teqhie · You All Matters",
+    "url": "https://www.youtube.com/@murushyam",
+    "channelId": "UC4Lu0kLiyKehYtCeGy3IQ6A",
+    "tagline": "Deep tech, atmospheric science & meteorology, and sustainability — explained honestly.",
+    "videos": [
+      {
+        "id": "DyObQvTT08Q",
+        "title": "Foundations of Atmospheric Science — Day 1: Units and Kelvin (with a Live Hurricane Check)"
+      },
+      {
+        "id": "zkjnh1L3FMM",
+        "title": "Meteorology, Deep Tech & Sustainability, Explained Honestly: Welcome to You All Matters"
+      },
+      {
+        "id": "2lNiZK5PVWM",
+        "title": "Trailer: YAM Teqhie — Deep Tech, Weather Science & Sustainability in Under a Minute"
+      },
+      {
+        "id": "7Sxw5EhAUJo",
+        "title": "Changing Terminal from tcsh to bash and navigate to anaconda through folders"
+      }
+    ]
+  }
 }

@@ -6,16 +6,21 @@ import { initSmoothScroll } from './lib/scroll'
 import { BookingModal } from './ui/BookingModal'
 import { Capabilities } from './ui/Capabilities'
 import { Console } from './ui/Console'
+import { Critters } from './ui/Critters'
 import { CustomSections } from './ui/CustomSections'
+import { Downloads } from './ui/Downloads'
 import { Engagement } from './ui/Engagement'
 import { Evidence } from './ui/Evidence'
 import { Footer } from './ui/Footer'
 import { Hero } from './ui/Hero'
+import { HoverPreview } from './ui/HoverPreview'
 import { Hud } from './ui/Hud'
 import { Loader } from './ui/Loader'
 import { PhaseBanner } from './ui/PhaseBanner'
+import { ShareSection } from './ui/ShareSection'
 import { Storefront } from './ui/Storefront'
 import { WeatherNewsGlobe } from './ui/WeatherNewsGlobe'
+import { YouTubeSection } from './ui/YouTubeSection'
 
 const Experience = lazy(() => import('./scene/Experience'))
 
@@ -97,18 +102,23 @@ export default function App() {
         <Hero />
         <PhaseBanner index={1} />
         <Capabilities />
-        <WeatherNewsGlobe />
         <PhaseBanner index={2} />
         <Storefront />
+        <Downloads />
         <PhaseBanner index={3} />
         <Engagement />
         <Evidence />
         <CustomSections />
         <PhaseBanner index={4} />
         <Console />
+        <WeatherNewsGlobe />
+        <YouTubeSection />
+        <ShareSection />
       </main>
       <Footer />
       <BookingModal />
+      <HoverPreview />
+      {!hideUi && <Critters />}
     </>
   )
 }

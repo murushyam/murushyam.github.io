@@ -1,5 +1,6 @@
 import { mailto } from '../lib/config'
 import { TOOLS, type Tool } from '../lib/content'
+import { WorkLink } from './HoverPreview'
 import { ProductDemo } from './ProductDemo'
 import { SectionHead } from './SectionHead'
 
@@ -10,7 +11,7 @@ function ToolCard({ p, i }: { p: Tool; i: number }) {
       <header className="flex items-start justify-between gap-4">
         <div className="min-w-0">
           <div className="hud">{p.type}</div>
-          <h3 className="mt-2 break-words font-display text-[2rem] leading-none tracking-tight">{p.name}</h3>
+          <h3 className="mt-2 break-words font-display text-[2rem] leading-none tracking-tight"><WorkLink k={`tool:${p.id}`}>{p.name}</WorkLink></h3>
           <div className="mt-1.5 text-sm italic text-white/60">{p.tagline}</div>
         </div>
         <span className={`chip shrink-0 ${open ? '!border-[color:var(--accent)]/40 !text-[color:var(--accent)]' : ''}`}>{p.status}</span>

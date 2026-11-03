@@ -20,7 +20,7 @@ export function WeatherNewsGlobe() {
   return (
     <section ref={ref} id="weather-globe" className="relative px-4 py-24 sm:px-10 lg:pl-48 lg:pr-16" aria-labelledby="weather-globe-h">
       <SectionHead
-        kicker="01.5 · Real-time intelligence"
+        kicker="Extra · Real-time intelligence"
         title={<span id="weather-globe-h">Live weather, waves <em className="text-white/60">& research telemetry</em></span>}
         lede="Live model fields from Open-Meteo, animated like a forecast desk: wind, waves, temperature, rain and humidity, with a 4-day timeline. Click anywhere for a full analytics dashboard, or follow my research sites as conditions change."
       />
