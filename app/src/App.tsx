@@ -6,6 +6,7 @@ import { initSmoothScroll } from './lib/scroll'
 import { BookingModal } from './ui/BookingModal'
 import { Capabilities } from './ui/Capabilities'
 import { Console } from './ui/Console'
+import { CustomSections } from './ui/CustomSections'
 import { Engagement } from './ui/Engagement'
 import { Evidence } from './ui/Evidence'
 import { Footer } from './ui/Footer'
@@ -102,6 +103,7 @@ export default function App() {
         <PhaseBanner index={3} />
         <Engagement />
         <Evidence />
+        <CustomSections />
         <PhaseBanner index={4} />
         <Console />
       </main>

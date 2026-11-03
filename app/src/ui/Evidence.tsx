@@ -1,5 +1,5 @@
 import { SITE } from '../lib/config'
-import { PUBLICATIONS, RECOGNITION } from '../lib/content'
+import { MANUSCRIPTS_NOTE, PUBLICATIONS, RECOGNITION } from '../lib/content'
 
 /** Compact proof strip — publications and recognition, as credibility rather than chronology. */
 export function Evidence() {
@@ -22,7 +22,7 @@ export function Evidence() {
               </li>
             ))}
           </ol>
-          <div className="mt-4 font-mono text-[11px] text-white/45">+ 8 manuscripts under review / in preparation — causal fuzzy forecasting, QRC fire weather, JEPA thunderstorm prediction.</div>
+          {MANUSCRIPTS_NOTE && <div className="mt-4 font-mono text-[11px] text-white/45">{MANUSCRIPTS_NOTE}</div>}
         </div>
         <div className="reveal glass rounded-2xl p-6 sm:p-7" data-delay="0.08">
           <h2 className="hud">Recognition & training</h2>

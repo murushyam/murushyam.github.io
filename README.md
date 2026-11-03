@@ -124,3 +124,12 @@ git add -A && git commit -m "…" && git push   # GitHub Pages serves main / (ro
 ```
 
 The source lives in `app/`. The production bundle is written to the repository root, so GitHub Pages (branch `main`, folder `/`) serves it without any Actions or settings changes.
+
+## Editing content without code
+
+All page text lives in [`content.json`](content.json). The site loads it at runtime, so edits go live without a rebuild.
+
+- **Admin panel:** open `https://murushyam.github.io/admin/` and sign in with a fine-grained GitHub token (repository `murushyam.github.io` only, permission **Contents: Read and write**). Each save is one commit on `main`; GitHub Pages republishes in about a minute.
+- **Custom sections:** `CUSTOM_SECTIONS` in the admin adds new sections (heading + cards with an optional button link) above the contact console.
+- **Files:** the admin can replace the CV PDF and upload files to `/uploads/`.
+- Run `npm run build` after code changes only; `content.json` is never overwritten by the build.

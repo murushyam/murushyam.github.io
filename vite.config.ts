@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 // Source lives in /app; the production build is emitted to the repository root
@@ -7,7 +8,19 @@ import { resolve } from 'node:path'
 export default defineConfig({
   root: resolve(__dirname, 'app'),
   base: '/',
-  plugins: [react()],
+  plugins: [
+    react(),
+    {
+      // content.json lives at the repo root (outside the Vite root) and is edited from /admin/
+      name: 'serve-root-content',
+      configureServer(server) {
+        server.middlewares.use('/content.json', (_req, res) => {
+          res.setHeader('Content-Type', 'application/json')
+          res.end(readFileSync(resolve(__dirname, 'content.json')))
+        })
+      },
+    },
+  ],
   build: {
     outDir: resolve(__dirname),
     emptyOutDir: false,

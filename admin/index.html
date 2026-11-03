@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Site Admin · M. S. Shyam Sunder</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #05080a; --panel: rgba(255,255,255,.035); --line: rgba(255,255,255,.1);
+    --text: #e9efec; --muted: rgba(233,239,236,.55); --accent: #7cf0b0; --danger: #ff8a7a; --warn: #ffd27a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: radial-gradient(ellipse at 70% 0%, #12302a 0%, #0b1512 40%, var(--bg) 100%) fixed; color: var(--text);
+    font: 15px/1.5 'Inter Tight', system-ui, sans-serif; min-height: 100vh; }
+  a { color: var(--accent); }
+  h1, h2 { font-family: 'Instrument Serif', serif; font-weight: 400; letter-spacing: -.01em; margin: 0; }
+  .mono, .hud { font-family: 'JetBrains Mono', monospace; }
+  .hud { font-size: 11px; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+  .glass { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px); }
+  button, .btn { font: 500 13.5px 'Inter Tight', sans-serif; border-radius: 999px; padding: 8px 16px; cursor: pointer;
+    border: 1px solid var(--line); background: rgba(0,0,0,.3); color: var(--text); text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+  button:hover, .btn:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); color: #04130c; border-color: var(--accent); }
+  button.primary:disabled { opacity: .45; cursor: not-allowed; }
+  button.small { padding: 4px 10px; font-size: 12px; }
+  button.danger:hover { border-color: var(--danger); color: var(--danger); }
+  input, textarea, select { width: 100%; font: 14px 'Inter Tight', sans-serif; color: var(--text); background: rgba(0,0,0,.35);
+    border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; outline: none; }
+  input:focus, textarea:focus, select:focus { border-color: var(--accent); }
+  textarea { resize: vertical; min-height: 84px; line-height: 1.5; }
+  label.f { display: block; margin-top: 14px; }
+  label.f > span { display: block; margin-bottom: 5px; }
+
+  /* login */
+  #login { max-width: 520px; margin: 9vh auto; padding: 32px; }
+  #login h1 { font-size: 2.6rem; }
+  #login ol { color: var(--muted); padding-left: 20px; font-size: 14px; }
+  #login ol li { margin: 4px 0; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .err { color: var(--danger); font-size: 13.5px; margin-top: 10px; min-height: 1em; }
+
+  /* app shell */
+  #app { display: none; }
+  header.top { position: sticky; top: 0; z-index: 10; display: flex; gap: 12px; align-items: center; justify-content: space-between;
+    padding: 12px 20px; border-bottom: 1px solid var(--line); background: rgba(5,8,10,.85); backdrop-filter: blur(14px); flex-wrap: wrap; }
+  header.top h1 { font-size: 1.6rem; }
+  .status { font-size: 12.5px; color: var(--muted); }
+  .status.dirty { color: var(--warn); }
+  .status.ok { color: var(--accent); }
+  .layout { display: grid; grid-template-columns: 260px 1fr; gap: 20px; padding: 20px; max-width: 1280px; margin: 0 auto; }
+  nav.side { position: sticky; top: 76px; align-self: start; padding: 10px; }
+  nav.side button { width: 100%; justify-content: flex-start; border: 0; background: transparent; border-radius: 10px; padding: 9px 12px; text-align: left; }
+  nav.side button.on { background: rgba(124,240,176,.12); color: var(--accent); }
+  nav.side .sep { height: 1px; background: var(--line); margin: 8px 4px; }
+  main.ed { padding: 24px; min-width: 0; }
+  main.ed > h2 { font-size: 2rem; }
+  .help { color: var(--muted); font-size: 13.5px; margin: 4px 0 8px; }
+  .item { border: 1px solid var(--line); border-radius: 14px; margin-top: 12px; background: rgba(0,0,0,.18); }
+  .item > .ih { display: flex; align-items: center; gap: 8px; padding: 10px 12px; cursor: pointer; }
+  .item > .ih .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+  .item > .ib { padding: 0 16px 16px; border-top: 1px solid var(--line); }
+  .item.closed > .ib { display: none; }
+  .strlist .sr { display: flex; gap: 6px; margin-top: 6px; }
+  .strlist .sr input { flex: 1; }
+  fieldset { border: 1px dashed var(--line); border-radius: 12px; margin-top: 14px; padding: 4px 14px 14px; }
+  legend { padding: 0 6px; }
+  .add { margin-top: 12px; }
+  .chev { transition: transform .15s; display: inline-block; width: 12px; color: var(--muted); }
+  .item:not(.closed) > .ih .chev { transform: rotate(90deg); }
+  pre.raw { white-space: pre-wrap; }
+  #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); padding: 12px 18px; border-radius: 12px;
+    background: #0e1e18; border: 1px solid var(--accent); display: none; z-index: 50; max-width: calc(100vw - 32px); }
+  #toast.bad { border-color: var(--danger); }
+  @media (max-width: 820px) {
+    .layout { grid-template-columns: 1fr; padding: 12px; }
+    nav.side { position: static; display: flex; overflow-x: auto; gap: 4px; }
+    nav.side button { width: auto; white-space: nowrap; }
+    nav.side .sep { display: none; }
+    main.ed { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<section id="login" class="glass">
+  <div class="hud">murushyam.github.io · admin</div>
+  <h1>Sign in to edit</h1>
+  <p class="help">Changes are saved as commits to the GitHub repository, and the live site updates about a minute later. You sign in with a GitHub access token that only you hold.</p>
+  <label class="f"><span class="hud">GitHub access token</span>
+    <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" /></label>
+  <div class="row" style="margin-top:12px">
+    <label class="row" style="gap:6px;font-size:13.5px;color:var(--muted)"><input id="remember" type="checkbox" style="width:auto" /> Keep me signed in on this device</label>
+  </div>
+  <div class="row" style="margin-top:16px"><button class="primary" id="signin">Sign in</button></div>
+  <div class="err" id="loginErr"></div>
+  <details style="margin-top:18px"><summary class="hud" style="cursor:pointer">How to get a token (one time, 1 minute)</summary>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained tokens → Generate new token</a>.</li>
+      <li>Name it <em>site admin</em> and pick an expiry (for example, 1 year).</li>
+      <li>Repository access: <b>Only select repositories</b> → <code>murushyam.github.io</code>.</li>
+      <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
+      <li>Generate, copy the token, and paste it above. Treat it like a password.</li>
+    </ol>
+  </details>
+</section>
+
+<div id="app">
+  <header class="top">
+    <div class="row" style="gap:14px"><h1>Site admin</h1><span class="status" id="status">Loading…</span></div>
+    <div class="row">
+      <a class="btn" href="/" target="_blank" rel="noopener">Open site ↗</a>
+      <button id="reload">Reload from GitHub</button>
+      <button class="primary" id="save" disabled>Save &amp; publish</button>
+      <button id="signout">Sign out</button>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="side glass" id="nav"></nav>
+    <main class="ed glass" id="ed"></main>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script>
+const OWNER = 'murushyam', REPO = 'murushyam.github.io', BRANCH = 'main', CONTENT_PATH = 'content.json'
+const API = `https://api.github.com/repos/${OWNER}/${REPO}`
+const CV_PATHS = ['cv/MS_Shyam_Sunder_CV.pdf', 'app/public/cv/MS_Shyam_Sunder_CV.pdf']
+
+/* ---------- what each part of content.json is ---------- */
+const SECTIONS = [
+  ['OPEN_TO', 'Hero · availability line', 'The green pill at the top of the page.'],
+  ['HERO_STATS', 'Hero · stat tiles', 'The four numbers under the hero.'],
+  ['CAPABILITIES', 'Capabilities', 'The three capability cards.'],
+  ['TOOLS', 'Research tools & code', 'Tool cards. Leave “repo” empty to show “Ask about this work” instead of a GitHub button.'],
+  ['ENGAGEMENTS', 'Work with me', 'The rows in the “Work with me” section.'],
+  ['PUBLICATIONS', 'Publications', 'Listed in the order given here.'],
+  ['MANUSCRIPTS_NOTE', 'Publications · note', 'Small line under the publication list. Leave empty to hide it.'],
+  ['RECOGNITION', 'Recognition & training', 'One line per award or training.'],
+  ['CUSTOM_SECTIONS', 'Custom sections', 'Add whole new sections (for example Shop, Support or About). Each has a heading and a grid of cards with an optional button link.'],
+]
+const TEMPLATES = {
+  HERO_STATS: { value: '', label: '', detail: '' },
+  CAPABILITIES: { code: 'CAP-0X', title: '', lede: '', frameworks: [], impact: [], metric: { k: '', v: '', note: '' }, accent: 'canopy' },
+  TOOLS: { id: '', name: '', type: '', tagline: '', capability: '', stack: [], status: '', maturity: '', demo: '', repo: '', related: [] },
+  'TOOLS.related': { label: '', href: '' },
+  ENGAGEMENTS: { k: '0X', title: '', for: '', body: '', bullets: [], cta: 'Get in touch', subject: '' },
+  PUBLICATIONS: { y: new Date().getFullYear(), venue: '', title: '' },
+  CUSTOM_SECTIONS: { id: 'new-section', kicker: 'New section', title: 'New section', lede: '', cards: [] },
+  'CUSTOM_SECTIONS.cards': { title: '', text: '', link: '', linkLabel: '' },
+}
+const OPTIONAL = new Set(['demo', 'repo', 'related', 'lede', 'link', 'linkLabel'])
+const LONG = new Set(['lede', 'capability', 'body', 'text', 'maturity', 'detail', 'note'])
+const CHOICES = { accent: ['canopy', 'rain', 'flare'], demo: ['', 'fts', 'qrc', 'spectral', 'vision'] }
+const HINTS = {
+  id: 'Short, lowercase, no spaces (used in the page address, e.g. #shop).',
+  repo: 'Full GitHub URL. Empty = no public repo.',
+  demo: 'Animated preview on the card. Empty = none.',
+  link: 'Button URL (Razorpay, Gumroad, Topmate, a PDF in /uploads/ …). Empty = no button.',
+  subject: 'E-mail subject used by the “E-mail directly” button.',
+  y: 'Year',
+}
+
+/* ---------- state ---------- */
+let token = '', data = null, loadedSha = null, dirty = false, current = 'OPEN_TO'
+const open = new Set() // expanded item paths
+const $ = (s) => document.querySelector(s)
+
+/* ---------- GitHub API ---------- */
+async function gh(path, opts = {}) {
+  const r = await fetch(path.startsWith('http') ? path : API + path, {
+    ...opts,
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28',
+      ...(opts.body ? { 'Content-Type': 'application/json' } : {}) },
+  })
+  if (!r.ok) {
+    let msg = `${r.status} ${r.statusText}`
+    try { msg = (await r.json()).message || msg } catch {}
+    const e = new Error(msg); e.status = r.status; throw e
+  }
+  return r.status === 204 ? null : r.json()
+}
+function b64FromBytes(bytes) {
+  let s = ''
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000))
+  return btoa(s)
+}
+const b64FromText = (t) => b64FromBytes(new TextEncoder().encode(t))
+const textFromB64 = (b) => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g, '')), (c) => c.charCodeAt(0)))
+
+/** One commit containing every file in `files` ([{path, base64}]). */
+async function commitFiles(files, message) {
+  const ref = await gh(`/git/ref/heads/${BRANCH}`)
+  const head = await gh(`/git/commits/${ref.object.sha}`)
+  const tree = []
+  for (const f of files) {
+    const blob = await gh('/git/blobs', { method: 'POST', body: JSON.stringify({ content: f.base64, encoding: 'base64' }) })
+    tree.push({ path: f.path, mode: '100644', type: 'blob', sha: blob.sha })
+  }
+  const t = await gh('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: head.tree.sha, tree }) })
+  const c = await gh('/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: t.sha, parents: [head.sha] }) })
+  await gh(`/git/refs/heads/${BRANCH}`, { method: 'PATCH', body: JSON.stringify({ sha: c.sha }) })
+  return c
+}
+
+/* ---------- auth ---------- */
+async function signIn(t, remember) {
+  token = t.trim()
+  const repo = await gh('')
+  if (!repo.permissions || !repo.permissions.push) throw new Error('This token can read the repository but cannot write to it. Give it “Contents: Read and write”.')
+  ;(remember ? localStorage : sessionStorage).setItem('gh_admin_token', token)
+  $('#login').style.display = 'none'
+  $('#app').style.display = 'block'
+  await load()
+}
+function signOut() {
+  if (dirty && !confirm('You have unsaved changes. Sign out anyway?')) return
+  try { localStorage.removeItem('gh_admin_token'); sessionStorage.removeItem('gh_admin_token') } catch {}
+  location.reload()
+}
+
+/* ---------- load / save ---------- */
+async function load() {
+  setStatus('Loading from GitHub…')
+  const f = await gh(`/contents/${CONTENT_PATH}?ref=${BRANCH}&t=${Date.now()}`)
+  data = JSON.parse(textFromB64(f.content))
+  loadedSha = f.sha
+  setDirty(false)
+  render()
+}
+function clean(v, key) {
+  if (Array.isArray(v)) return v.map((x) => clean(x))
+  if (v && typeof v === 'object') {
+    const o = {}
+    for (const [k, x] of Object.entries(v)) {
+      const c = clean(x, k)
+      if (OPTIONAL.has(k) && (c === '' || (Array.isArray(c) && c.length === 0))) continue
+      o[k] = c
+    }
+    return o
+  }
+  return typeof v === 'string' ? v.trim() : v
+}
+async function save() {
+  const btn = $('#save'); btn.disabled = true
+  try {
+    setStatus('Checking for changes made elsewhere…')
+    const remote = await gh(`/contents/${CONTENT_PATH}?ref=${BRANCH}&t=${Date.now()}`)
+    if (remote.sha !== loadedSha && !confirm('content.json changed on GitHub since you loaded it (maybe from another device or a code push). Overwrite it with your version?')) {
+      setStatus('Not saved', 'dirty'); btn.disabled = false; return
+    }
+    const what = prompt('Short note for this change (shown in GitHub history):', 'Update site content')
+    if (what === null) { setDirty(true); return }
+    setStatus('Publishing…')
+    const json = JSON.stringify(clean(data), null, 2) + '\n'
+    const c = await commitFiles([{ path: CONTENT_PATH, base64: b64FromText(json) }], `content: ${what || 'update via admin'}`)
+    data = JSON.parse(json)
+    loadedSha = (await gh(`/contents/${CONTENT_PATH}?ref=${c.sha}`)).sha
+    setDirty(false)
+    setStatus('Published ✓ — live in about a minute', 'ok')
+    toast(`Saved to GitHub. <a href="https://github.com/${OWNER}/${REPO}/commit/${c.sha}" target="_blank" rel="noopener">View commit ↗</a>`)
+    render()
+  } catch (e) {
+    setDirty(true)
+    toast('Save failed: ' + e.message, true)
+  }
+}
+
+/* ---------- UI helpers ---------- */
+function setStatus(t, cls = '') { const s = $('#status'); s.textContent = t; s.className = 'status ' + cls }
+function setDirty(d) {
+  dirty = d
+  $('#save').disabled = !d
+  if (d) setStatus('Unsaved changes', 'dirty')
+  else setStatus('All changes saved')
+}
+let toastT
+function toast(html, bad = false) {
+  const t = $('#toast'); t.innerHTML = html; t.className = bad ? 'bad' : ''; t.style.display = 'block'
+  clearTimeout(toastT); toastT = setTimeout(() => (t.style.display = 'none'), bad ? 9000 : 6000)
+}
+function el(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag)
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v)
+    else if (k === 'class') e.className = v
+    else if (k === 'text') e.textContent = v
+    else e.setAttribute(k, v)
+  }
+  for (const k of kids.flat()) if (k != null) e.append(k)
+  return e
+}
+const pretty = (k) => ({ k: 'Number', y: 'Year', for: 'Audience', cta: 'Button text', v: 'Value', linkLabel: 'Button text', href: 'URL' }[k]
+  || k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase()))
+const titleOf = (o) => (o && typeof o === 'object' ? o.title || o.name || o.label || o.value || o.code || o.k || '(untitled)' : String(o))
+const blank = (v) => (Array.isArray(v) ? [] : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).map((k) => [k, blank(v[k])])) : typeof v === 'number' ? 0 : '')
+
+/* ---------- editors ---------- */
+function scalar(obj, key, tplKey) {
+  const v = obj[key]
+  const change = (x) => { obj[key] = x; setDirty(true) }
+  let input
+  if (CHOICES[key]) {
+    input = el('select', { onchange: (e) => change(e.target.value) }, CHOICES[key].map((c) => el('option', { value: c, text: c || '(none)' })))
+    input.value = v ?? ''
+  } else if (typeof v === 'number') {
+    input = el('input', { type: 'number', oninput: (e) => change(Number(e.target.value)) }); input.value = v
+  } else if (LONG.has(key) || String(v ?? '').length > 90) {
+    input = el('textarea', { oninput: (e) => change(e.target.value) }); input.value = v ?? ''
+  } else {
+    input = el('input', { type: 'text', oninput: (e) => change(e.target.value) }); input.value = v ?? ''
+  }
+  return el('label', { class: 'f' }, el('span', { class: 'hud', text: pretty(key) }), input, HINTS[key] ? el('div', { class: 'help', text: HINTS[key] }) : null)
+}
+
+function stringList(arr, label) {
+  const wrap = el('div', { class: 'strlist' })
+  const draw = () => {
+    wrap.replaceChildren(
+      label ? el('div', { class: 'hud', style: 'margin-top:14px', text: label }) : null,
+      ...arr.map((s, i) => {
+        const inp = el('input', { type: 'text', oninput: (e) => { arr[i] = e.target.value; setDirty(true) } }); inp.value = s
+        return el('div', { class: 'sr' }, inp,
+          el('button', { class: 'small', title: 'Move up', onclick: () => { if (i) { [arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]; setDirty(true); draw() } } }, '↑'),
+          el('button', { class: 'small danger', title: 'Remove', onclick: () => { arr.splice(i, 1); setDirty(true); draw() } }, '✕'))
+      }),
+      el('button', { class: 'small add', onclick: () => { arr.push(''); setDirty(true); draw(); wrap.querySelectorAll('input')[arr.length - 1]?.focus() } }, '+ Add line'),
+    )
+  }
+  draw()
+  return wrap
+}
+
+function objectFields(obj, tplKey) {
+  const tpl = TEMPLATES[tplKey]
+  if (tpl) for (const k of Object.keys(tpl)) if (!(k in obj)) obj[k] = blank(tpl[k])
+  return Object.keys(obj).map((k) => field(obj, k, `${tplKey}.${k}`))
+}
+
+function field(obj, key, tplKey) {
+  const v = obj[key]
+  if (Array.isArray(v)) {
+    const sampleIsObj = v.length ? typeof v[0] === 'object' : !!TEMPLATES[tplKey]
+    return sampleIsObj ? el('fieldset', {}, el('legend', { class: 'hud', text: pretty(key) }), objectList(v, tplKey)) : stringList(v, pretty(key))
+  }
+  if (v && typeof v === 'object') return el('fieldset', {}, el('legend', { class: 'hud', text: pretty(key) }), objectFields(v, tplKey))
+  return scalar(obj, key, tplKey)
+}
+
+function objectList(arr, tplKey) {
+  const wrap = el('div')
+  const draw = () => {
+    wrap.replaceChildren(
+      ...arr.map((item, i) => {
+        const id = `${tplKey}#${i}`
+        const box = el('div', { class: 'item' + (open.has(id) ? '' : ' closed') })
+        const t = el('span', { class: 't', text: titleOf(item) })
+        const move = (d) => (e) => {
+          e.stopPropagation(); const j = i + d; if (j < 0 || j >= arr.length) return
+          ;[arr[i], arr[j]] = [arr[j], arr[i]]; open.clear(); setDirty(true); draw()
+        }
+        box.append(
+          el('div', { class: 'ih', onclick: () => { open.has(id) ? open.delete(id) : open.add(id); box.classList.toggle('closed') } },
+            el('span', { class: 'chev', text: '›' }), t,
+            el('button', { class: 'small', title: 'Move up', onclick: move(-1) }, '↑'),
+            el('button', { class: 'small', title: 'Move down', onclick: move(1) }, '↓'),
+            el('button', { class: 'small', title: 'Duplicate', onclick: (e) => { e.stopPropagation(); arr.splice(i + 1, 0, structuredClone(item)); open.clear(); setDirty(true); draw() } }, '⧉'),
+            el('button', { class: 'small danger', title: 'Delete', onclick: (e) => { e.stopPropagation(); if (confirm(`Delete “${titleOf(item)}”?`)) { arr.splice(i, 1); open.clear(); setDirty(true); draw() } } }, '✕')),
+          el('div', { class: 'ib', oninput: () => (t.textContent = titleOf(item)) }, objectFields(item, tplKey)),
+        )
+        return box
+      }),
+      el('button', { class: 'add', onclick: () => {
+        const tpl = TEMPLATES[tplKey] || (arr[0] ? blank(arr[0]) : { title: '' })
+        arr.push(structuredClone(tpl)); open.add(`${tplKey}#${arr.length - 1}`); setDirty(true); draw()
+      } }, '+ Add new'),
+    )
+  }
+  draw()
+  return wrap
+}
+
+/* ---------- pages ---------- */
+function render() {
+  const nav = $('#nav')
+  nav.replaceChildren(
+    ...SECTIONS.map(([k, label]) => el('button', { class: current === k ? 'on' : '', onclick: () => { current = k; open.clear(); render() } }, label)),
+    el('div', { class: 'sep' }),
+    el('button', { class: current === '_files' ? 'on' : '', onclick: () => { current = '_files'; render() } }, 'Files & CV'),
+    el('button', { class: current === '_raw' ? 'on' : '', onclick: () => { current = '_raw'; render() } }, 'Advanced (raw JSON)'),
+  )
+  const ed = $('#ed')
+  if (current === '_files') return ed.replaceChildren(...filesPage())
+  if (current === '_raw') return ed.replaceChildren(...rawPage())
+  const [key, label, help] = SECTIONS.find((s) => s[0] === current)
+  if (!(key in data)) data[key] = TEMPLATES[key] ? [] : ''
+  const v = data[key]
+  ed.replaceChildren(
+    el('h2', { text: label }), el('p', { class: 'help', text: help }),
+    Array.isArray(v) ? (typeof v[0] === 'string' || (!v.length && !TEMPLATES[key]) ? stringList(v) : objectList(v, key)) : scalar(data, key, key),
+  )
+}
+
+function rawPage() {
+  const ta = el('textarea', { class: 'mono', style: 'min-height:60vh;font-size:12.5px' }); ta.value = JSON.stringify(data, null, 2)
+  const err = el('div', { class: 'err' })
+  return [
+    el('h2', { text: 'Advanced: raw JSON' }),
+    el('p', { class: 'help', text: 'Edit everything at once. Click Apply, then Save & publish. Invalid JSON is rejected.' }),
+    ta, err,
+    el('div', { class: 'row', style: 'margin-top:12px' },
+      el('button', { class: 'primary', onclick: () => { try { data = JSON.parse(ta.value); err.textContent = ''; setDirty(true); toast('Applied. Remember to Save & publish.') } catch (e) { err.textContent = e.message } } }, 'Apply'),
+      el('button', { onclick: () => { const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })), download: 'content-backup.json' }); a.click() } }, 'Download backup')),
+  ]
+}
+
+function filesPage() {
+  const cvIn = el('input', { type: 'file', accept: 'application/pdf' })
+  const upIn = el('input', { type: 'file' })
+  const out = el('div', { class: 'help' })
+  const readB64 = async (file) => b64FromBytes(new Uint8Array(await file.arrayBuffer()))
+  const guard = (file, maxMb) => { if (!file) throw new Error('Choose a file first.'); if (file.size > maxMb * 1048576) throw new Error(`File is larger than ${maxMb} MB.`) }
+  return [
+    el('h2', { text: 'Files & CV' }),
+    el('fieldset', {}, el('legend', { class: 'hud', text: 'Replace CV (PDF)' }),
+      el('p', { class: 'help', text: 'Replaces the file behind every “Download CV” button.' }), cvIn,
+      el('button', { class: 'primary add', onclick: async () => {
+        try {
+          const f = cvIn.files[0]; guard(f, 20); setStatus('Uploading CV…')
+          const b = await readB64(f)
+          const c = await commitFiles(CV_PATHS.map((path) => ({ path, base64: b })), 'cv: replace CV PDF via admin')
+          setStatus('CV published ✓', 'ok'); toast(`CV replaced. <a href="https://github.com/${OWNER}/${REPO}/commit/${c.sha}" target="_blank" rel="noopener">View commit ↗</a>`)
+        } catch (e) { toast('Upload failed: ' + e.message, true); setStatus(dirty ? 'Unsaved changes' : 'Ready', dirty ? 'dirty' : '') }
+      } }, 'Upload CV')),
+    el('fieldset', {}, el('legend', { class: 'hud', text: 'Upload an image or file' }),
+      el('p', { class: 'help', text: 'Saved to /uploads/. Copy the address it gives you into any “link” field (for example a brochure PDF or a UPI QR image).' }), upIn,
+      el('button', { class: 'primary add', onclick: async () => {
+        try {
+          const f = upIn.files[0]; guard(f, 20); setStatus('Uploading…')
+          const name = f.name.toLowerCase().replace(/[^a-z0-9._-]+/g, '-')
+          const c = await commitFiles([{ path: `uploads/${name}`, base64: await readB64(f) }], `uploads: add ${name} via admin`)
+          out.innerHTML = `Uploaded. Address: <code>/uploads/${name}</code> (live in about a minute)`
+          setStatus(dirty ? 'Unsaved changes' : 'Upload published ✓', dirty ? 'dirty' : 'ok')
+          toast(`Uploaded /uploads/${name}. <a href="https://github.com/${OWNER}/${REPO}/commit/${c.sha}" target="_blank" rel="noopener">View commit ↗</a>`)
+        } catch (e) { toast('Upload failed: ' + e.message, true) }
+      } }, 'Upload'), out),
+  ]
+}
+
+/* ---------- boot ---------- */
+$('#signin').onclick = async () => {
+  $('#loginErr').textContent = ''
+  try { await signIn($('#tok').value, $('#remember').checked) }
+  catch (e) { $('#loginErr').textContent = e.status === 401 ? 'GitHub rejected that token. Check it was copied completely and has not expired.' : e.status === 404 ? 'This token cannot see the repository. Give it access to murushyam.github.io.' : e.message }
+}
+$('#tok').addEventListener('keydown', (e) => e.key === 'Enter' && $('#signin').click())
+$('#save').onclick = save
+$('#reload').onclick = () => { if (!dirty || confirm('Discard unsaved changes and reload?')) load().catch((e) => toast(e.message, true)) }
+$('#signout').onclick = signOut
+window.addEventListener('beforeunload', (e) => { if (dirty) { e.preventDefault(); e.returnValue = '' } })
+document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); if (dirty) save() } })
+
+let saved = null
+try { saved = localStorage.getItem('gh_admin_token') || sessionStorage.getItem('gh_admin_token') } catch {}
+if (saved) signIn(saved, !!localStorage.getItem('gh_admin_token')).catch(() => { $('#loginErr').textContent = 'Your saved sign-in expired. Paste a token again.' })
+</script>
+</body>
+</html>
