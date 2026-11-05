@@ -151,7 +151,7 @@ const TEMPLATES = {
   TOOLS: { id: '', name: '', type: '', tagline: '', capability: '', stack: [], status: '', maturity: '', demo: '', repo: '', related: [], abstract: '', highlights: [], details: '', images: [], links: [] },
   'TOOLS.related': { label: '', href: '' },
   ENGAGEMENTS: { k: '0X', title: '', for: '', body: '', bullets: [], cta: 'Get in touch', subject: '' },
-  PUBLICATIONS: { y: new Date().getFullYear(), venue: '', title: '', url: '', abstract: '', highlights: [], details: '', images: [], links: [] },
+  PUBLICATIONS: { y: new Date().getFullYear(), venue: '', title: '', url: '', quartile: '', quartileNote: '', abstract: '', highlights: [], details: '', images: [], links: [] },
   DOWNLOADS: { id: '', name: '', version: '', platform: 'Android', description: '', file: '', size: '', updated: '', notes: '' },
   'YOUTUBE.videos': { id: '', title: '' },
   'CAPABILITIES.links': { label: '', href: '' },
@@ -160,10 +160,10 @@ const TEMPLATES = {
   CUSTOM_SECTIONS: { id: 'new-section', kicker: 'New section', title: 'New section', lede: '', cards: [] },
   'CUSTOM_SECTIONS.cards': { title: '', text: '', link: '', linkLabel: '' },
 }
-const OPTIONAL = new Set(['demo', 'repo', 'related', 'lede', 'link', 'linkLabel', 'abstract', 'highlights', 'details', 'images', 'links', 'url', 'version', 'size', 'updated', 'notes'])
+const OPTIONAL = new Set(['quartile', 'quartileNote', 'demo', 'repo', 'related', 'lede', 'link', 'linkLabel', 'abstract', 'highlights', 'details', 'images', 'links', 'url', 'version', 'size', 'updated', 'notes'])
 const LONG = new Set(['lede', 'capability', 'body', 'text', 'maturity', 'detail', 'note', 'abstract', 'details', 'description', 'notes', 'tagline'])
 const UPLOADABLE = new Set(['file', 'link', 'href', 'url'])
-const CHOICES = { accent: ['canopy', 'rain', 'flare'], demo: ['', 'fts', 'qrc', 'spectral', 'vision'], platform: ['Android', 'Windows', 'macOS', 'Linux', 'Python', 'Web', 'Other'] }
+const CHOICES = { accent: ['canopy', 'rain', 'flare'], demo: ['', 'fts', 'qrc', 'spectral', 'vision'], quartile: ['', 'Q1', 'Q2', 'Q3', 'Q4'], platform: ['Android', 'Windows', 'macOS', 'Linux', 'Python', 'Web', 'Other'] }
 const HINTS = {
   id: 'Short, lowercase, no spaces (used in the page address, e.g. #shop).',
   repo: 'Full GitHub URL. Empty = no public repo.',
@@ -177,6 +177,8 @@ const HINTS = {
   images: 'Image addresses for the showcase gallery. Use Upload to add a picture.',
   file: 'Use Upload to put the file on the site, or paste a link (GitHub Release, Google Drive …).',
   url: 'Link to the paper (DOI or publisher page).',
+  quartile: 'Journal quartile shown as a coloured badge. Check SCImago (scimagojr.com) or JCR each year.',
+  quartileNote: 'Where the quartile comes from, shown on hover, e.g. “SJR 2024 · Geophysics”.',
   channelId: 'Starts with UC… (lets visitors play all uploads).',
 }
 

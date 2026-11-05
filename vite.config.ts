@@ -18,6 +18,13 @@ export default defineConfig({
           res.setHeader('Content-Type', 'application/json')
           res.end(readFileSync(resolve(__dirname, 'content.json')))
         })
+        // data/*.json is written by scripts/update-data.mjs (GitHub Actions)
+        server.middlewares.use('/data', (req, res, next) => {
+          const name = (req.url ?? '').split('?')[0].replace(/^\//, '')
+          if (!/^[\w-]+\.json$/.test(name)) return next()
+          res.setHeader('Content-Type', 'application/json')
+          res.end(readFileSync(resolve(__dirname, 'data', name)))
+        })
       },
     },
   ],

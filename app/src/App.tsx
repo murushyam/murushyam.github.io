@@ -5,6 +5,7 @@ import { reducedMotion } from './lib/env'
 import { initSmoothScroll } from './lib/scroll'
 import { BookingModal } from './ui/BookingModal'
 import { Capabilities } from './ui/Capabilities'
+import { ScholarProvider } from './ui/CitationMetrics'
 import { Console } from './ui/Console'
 import { Critters } from './ui/Critters'
 import { CustomSections } from './ui/CustomSections'
@@ -98,6 +99,7 @@ export default function App() {
       <div className="scrim" aria-hidden />
       <Loader done={ready || fallback} />
       <Hud />
+      <ScholarProvider>
       <main className={`relative z-10 ${hideUi ? 'invisible' : ''}`}>
         <Hero />
         <PhaseBanner index={1} />
@@ -115,6 +117,7 @@ export default function App() {
         <YouTubeSection />
         <ShareSection />
       </main>
+      </ScholarProvider>
       <Footer />
       <BookingModal />
       <HoverPreview />

@@ -1,0 +1,116 @@
+{
+  "source": "Google Scholar",
+  "profile": "https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en",
+  "fetchedAt": "2026-11-05T23:29:52.030Z",
+  "citations": 44,
+  "citationsSince": 44,
+  "hIndex": 3,
+  "hIndexSince": 3,
+  "i10": 2,
+  "i10Since": 2,
+  "sinceYear": 2021,
+  "byYear": [
+    {
+      "year": 2022,
+      "citations": 3
+    },
+    {
+      "year": 2023,
+      "citations": 1
+    },
+    {
+      "year": 2024,
+      "citations": 8
+    },
+    {
+      "year": 2025,
+      "citations": 16
+    },
+    {
+      "year": 2026,
+      "citations": 15
+    }
+  ],
+  "papers": [
+    {
+      "title": "Unveiling the Transparency of Prediction Models for Spatial PM2.5 over Singapore: Comparison of Different Machine Learning Approaches with eXplainable …",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:9yKSN-GCB0IC",
+      "authors": "MSS Sunder, VA Tikkiwal, A Kumar, B Tyagi",
+      "venue": "AI 4 (4), 787-811",
+      "year": 2023,
+      "citations": 19
+    },
+    {
+      "title": "Seasonal analysis of long-term (1970–2020) rainfall variability using clustering and wavelet transform approach in the Mahi River Basin, India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:d1gkVwhDpl0C",
+      "authors": "A Sharma, D Sharma, SK Panda, MSS Sunder, S Kumar Dubey",
+      "venue": "Acta Geophysica 72 (3), 1879-1894",
+      "year": 2024,
+      "citations": 13
+    },
+    {
+      "title": "Then and Now: COVID-19 Pandemic Lockdown Misfire Atmospheric Methane over India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:u5HHmVD_uO8C",
+      "authors": "M Hari, RK Sahu, MSS Sunder, B Tyagi",
+      "venue": "Aerosol and Air Quality Research 22, 210354",
+      "year": 2022,
+      "citations": 8
+    },
+    {
+      "title": "Regionalization and Trend Analysis of Seasonal Precipitation (1970-2020) using Hierarchical Clustering and Wavelet Transform Approach in the Mahi River Basin, India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:W7OEmFMy1HYC",
+      "authors": "A Sharma, D Sharma, S Sunder",
+      "venue": "",
+      "year": 2021,
+      "citations": 3
+    },
+    {
+      "title": "From flames to recovery: ecosystem resilience in Uttarakhand’s 2022 forest fires",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:eQOLeE2rZwMC",
+      "authors": "MSS Sunder, SS Mahto, B Tyagi",
+      "venue": "Mausam 76 (4), 1095-1112",
+      "year": 2025,
+      "citations": 1
+    },
+    {
+      "title": "Impacts of wildfire over land and atmosphere in Similipal Biosphere Reserve, Odisha, India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:WF5omc3nYNoC",
+      "authors": "MSS Sunder, M Kumar, B Tyagi",
+      "venue": "Physics and Chemistry of the Earth, Parts A/B/C, 104177",
+      "year": 2025,
+      "citations": 0
+    },
+    {
+      "title": "Wildfire-Induced Changes in Energy Fluxes and Environmental Variables in the Similipal Forest Reserve, Odisha, India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:Y0pCki6q_DkC",
+      "authors": "S Sunder MS, M Kumar, B Tyagi",
+      "venue": "AGU Fall Meeting Abstracts 2024, A07-72",
+      "year": 2024,
+      "citations": 0
+    },
+    {
+      "title": "Aerosol Variability Over Nigeria with a Focus on Changes After",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:2osOgNQ5qMEC",
+      "authors": "MSS Sunder, D Tharun, RK Sahu, B Tyagi",
+      "venue": "Advances in Air Quality Research in Africa: Proceedings of the First …",
+      "year": 2024,
+      "citations": 0
+    },
+    {
+      "title": "Assessment of Wildfire-Induced Changes in Energy Fluxes and Environmental Variables: A Case Study in the Similipal Forest Reserve, Odisha, India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:YsMSGLbcyi4C",
+      "authors": "S Sunder, B Tyagi",
+      "venue": "EGU24",
+      "year": 2024,
+      "citations": 0
+    },
+    {
+      "title": "Spatial variation of Radiation balance during the Dust Storm event of 2nd May 2018 over the Northern India",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O2puAlYAAAAJ&pagesize=100&citation_for_view=O2puAlYAAAAJ:u-x6o8ySG0sC",
+      "authors": "D Tharun, MSS Sunder, B Tyagi",
+      "venue": "",
+      "year": 2022,
+      "citations": 0
+    }
+  ]
+}

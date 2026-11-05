@@ -120,3 +120,40 @@ export async function fetchGitHub(signal?: AbortSignal): Promise<GitHub> {
   store.set('cen_github_v2', g)
   return g
 }
+
+/* ---------------- Google Scholar snapshot (data/scholar.json, refreshed by GitHub Actions) ---------------- */
+
+export type GScholarPaper = { title: string; url: string; authors: string; venue: string; year: number | null; citations: number }
+export type GScholar = {
+  source: string
+  profile: string
+  fetchedAt: string
+  citations: number
+  citationsSince: number
+  hIndex: number
+  hIndexSince: number
+  i10: number
+  i10Since: number
+  sinceYear: number | null
+  byYear: { year: number; citations: number }[]
+  papers: GScholarPaper[]
+  lastError?: string
+}
+
+const words = (s: string) => new Set(s.toLowerCase().replace(/<[^>]+>/g, ' ').replace(/[^a-z0-9]+/g, ' ').split(' ').filter((w) => w.length > 2).slice(0, 12))
+
+/** Finds the Scholar entry for a paper title (titles on the site are often shortened). */
+export function matchPaper(title: string, papers: GScholarPaper[] | undefined) {
+  if (!papers?.length) return null
+  const a = words(title)
+  let best: GScholarPaper | null = null
+  let score = 0
+  for (const p of papers) {
+    const b = words(p.title)
+    let hit = 0
+    for (const w of a) if (b.has(w)) hit++
+    const s = hit / Math.max(1, Math.min(a.size, b.size))
+    if (s > score) { score = s; best = p }
+  }
+  return score >= 0.6 ? best : null
+}

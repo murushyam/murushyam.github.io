@@ -1,0 +1,343 @@
+{
+  "fetchedAt": "2026-11-05T23:43:53.837Z",
+  "year": [
+    {
+      "id": "Q140352499",
+      "title": "2026 Venezuela earthquakes",
+      "deaths": 6509,
+      "date": "2026-06-24T00:00:00Z",
+      "type": "doublet earthquake",
+      "country": "Venezuela"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
+    },
+    {
+      "id": "Q140984463",
+      "title": "2026 Colombia earthquake",
+      "deaths": 294,
+      "date": "2026-08-10T00:00:00Z",
+      "type": "earthquake",
+      "country": "Colombia"
+    },
+    {
+      "id": "Q138457077",
+      "title": "2026 Zona da Mata Mineira floods",
+      "deaths": 73,
+      "date": "2026-02-01T00:00:00Z",
+      "type": "landslide",
+      "country": "Brazil"
+    },
+    {
+      "id": "Q141072401",
+      "title": "2026 Flores earthquake",
+      "deaths": 69,
+      "date": "2026-08-14T00:00:00Z",
+      "type": "earthquake",
+      "country": "Indonesia"
+    },
+    {
+      "id": "Q138100506",
+      "title": "Cyclone Gezani",
+      "deaths": 66,
+      "date": "2026-02-06T00:00:00Z",
+      "type": "tropical cyclone",
+      "country": ""
+    },
+    {
+      "id": "Q140735282",
+      "title": "2026 Kumamoto earthquake",
+      "deaths": 38,
+      "date": "2026-07-28T00:00:00Z",
+      "type": "earthquake",
+      "country": "Japan"
+    },
+    {
+      "id": "Q139890849",
+      "title": "2026 China floods",
+      "deaths": 25,
+      "date": "2026-05-01T00:00:00Z",
+      "type": "flood",
+      "country": "People's Republic of China"
+    },
+    {
+      "id": "Q140450248",
+      "title": "Severe Tropical Storm Maysak (2026)",
+      "deaths": 17,
+      "date": "2026-07-01T00:00:00Z",
+      "type": "typhoon",
+      "country": ""
+    },
+    {
+      "id": "Q141807978",
+      "title": "2026 Tibet earthquake",
+      "deaths": 16,
+      "date": "2026-10-22T00:00:00Z",
+      "type": "earthquake",
+      "country": "People's Republic of China"
+    },
+    {
+      "id": "Q140479302",
+      "title": "2026 Los Gallardos wildfire",
+      "deaths": 14,
+      "date": "2026-07-01T00:00:00Z",
+      "type": "wildfire",
+      "country": "Spain"
+    },
+    {
+      "id": "Q141062172",
+      "title": "2026 Chiba floods",
+      "deaths": 10,
+      "date": "2026-08-01T00:00:00Z",
+      "type": "flood",
+      "country": "Japan"
+    }
+  ],
+  "decade": [
+    {
+      "id": "Q116691303",
+      "title": "2023 Turkey–Syria earthquakes",
+      "deaths": 50132,
+      "date": "2023-02-06T00:00:00Z",
+      "type": "earthquake sequence",
+      "country": "Syria"
+    },
+    {
+      "id": "Q140352499",
+      "title": "2026 Venezuela earthquakes",
+      "deaths": 6509,
+      "date": "2026-06-24T00:00:00Z",
+      "type": "doublet earthquake",
+      "country": "Venezuela"
+    },
+    {
+      "id": "Q122311648",
+      "title": "Storm Daniel",
+      "deaths": 5300,
+      "date": "2023-09-01T00:00:00Z",
+      "type": "flood",
+      "country": "Libya"
+    },
+    {
+      "id": "Q133574091",
+      "title": "2025 Myanmar earthquake",
+      "deaths": 5000,
+      "date": "2025-03-28T00:00:00Z",
+      "type": "earthquake",
+      "country": "Myanmar"
+    },
+    {
+      "id": "Q40178187",
+      "title": "Hurricane Maria",
+      "deaths": 4645,
+      "date": "2017-09-16T00:00:00Z",
+      "type": "hurricane",
+      "country": "Puerto Rico"
+    },
+    {
+      "id": "Q56768333",
+      "title": "2018 Sulawesi earthquake and tsunami",
+      "deaths": 4402,
+      "date": "2018-09-28T00:00:00Z",
+      "type": "natural disaster",
+      "country": "Indonesia"
+    },
+    {
+      "id": "Q122351413",
+      "title": "2023 Marrakesh-Safi earthquake",
+      "deaths": 2945,
+      "date": "2023-09-08T00:00:00Z",
+      "type": "earthquake",
+      "country": "Morocco"
+    },
+    {
+      "id": "Q108091634",
+      "title": "2021 Haiti earthquake",
+      "deaths": 2207,
+      "date": "2021-08-14T00:00:00Z",
+      "type": "earthquake",
+      "country": "Haiti"
+    },
+    {
+      "id": "Q136033573",
+      "title": "August 2025 Afghanistan earthquake",
+      "deaths": 2200,
+      "date": "2025-08-31T00:00:00Z",
+      "type": "earthquake",
+      "country": "Afghanistan"
+    },
+    {
+      "id": "Q118316106",
+      "title": "2023 Africa floods",
+      "deaths": 2168,
+      "date": "2023-02-05T00:00:00Z",
+      "type": "flood",
+      "country": "Ethiopia"
+    },
+    {
+      "id": "Q112666390",
+      "title": "June 2022 Afghanistan earthquake",
+      "deaths": 2025,
+      "date": "2022-06-22T00:00:00Z",
+      "type": "earthquake",
+      "country": "Afghanistan"
+    },
+    {
+      "id": "Q126088978",
+      "title": "2024 Enga landslide",
+      "deaths": 2000,
+      "date": "2024-05-24T00:00:00Z",
+      "type": "landslide",
+      "country": "Papua New Guinea"
+    },
+    {
+      "id": "Q110772098",
+      "title": "2022 Africa floods",
+      "deaths": 1943,
+      "date": "2022-01-01T00:00:00Z",
+      "type": "flood",
+      "country": ""
+    },
+    {
+      "id": "Q113288859",
+      "title": "2022 Pakistan floods",
+      "deaths": 1666,
+      "date": "2022-06-14T00:00:00Z",
+      "type": "natural disaster",
+      "country": "Pakistan"
+    },
+    {
+      "id": "Q62023294",
+      "title": "Cyclone Idai",
+      "deaths": 1593,
+      "date": "2019-03-04T00:00:00Z",
+      "type": "tropical cyclone",
+      "country": "Mozambique"
+    },
+    {
+      "id": "Q126961247",
+      "title": "2024 West African floods",
+      "deaths": 1500,
+      "date": "2024-01-01T00:00:00Z",
+      "type": "flood",
+      "country": "Nigeria"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "glacier lake outburst flood",
+      "country": "Nepal"
+    },
+    {
+      "id": "Q38130629",
+      "title": "2017 South Asian floods",
+      "deaths": 1300,
+      "date": "2017-07-01T00:00:00Z",
+      "type": "flood",
+      "country": ""
+    },
+    {
+      "id": "Q136077722",
+      "title": "2025 Tarasin landslide",
+      "deaths": 1000,
+      "date": "2025-08-31T00:00:00Z",
+      "type": "natural disaster",
+      "country": "Sudan"
+    },
+    {
+      "id": "Q137143004",
+      "title": "2025 Sumatra floods and landslides",
+      "deaths": 836,
+      "date": "2025-11-01T00:00:00Z",
+      "type": "flood",
+      "country": "Indonesia"
+    },
+    {
+      "id": "Q130214931",
+      "title": "Typhoon Yagi",
+      "deaths": 784,
+      "date": "2024-08-31T00:00:00Z",
+      "type": "typhoon",
+      "country": "Philippines"
+    },
+    {
+      "id": "Q124060919",
+      "title": "2024 Noto earthquake",
+      "deaths": 732,
+      "date": "2024-01-01T00:00:00Z",
+      "type": "earthquake",
+      "country": "Japan"
+    },
+    {
+      "id": "Q55974069",
+      "title": "5 August 2018 Lombok earthquake",
+      "deaths": 555,
+      "date": "2018-08-05T00:00:00Z",
+      "type": "earthquake",
+      "country": "Indonesia"
+    },
+    {
+      "id": "Q134895752",
+      "title": "2025 Nigeria floods",
+      "deaths": 538,
+      "date": "2025-01-01T00:00:00Z",
+      "type": "flood",
+      "country": "Nigeria"
+    },
+    {
+      "id": "Q43041167",
+      "title": "2017 Iran–Iraq earthquake",
+      "deaths": 474,
+      "date": "2017-11-12T00:00:00Z",
+      "type": "natural disaster",
+      "country": "Iran"
+    },
+    {
+      "id": "Q118289190",
+      "title": "Cyclone Mocha",
+      "deaths": 463,
+      "date": "2023-05-09T00:00:00Z",
+      "type": "tropical cyclone",
+      "country": "Bangladesh"
+    },
+    {
+      "id": "Q96370224",
+      "title": "2020 East Africa floods",
+      "deaths": 453,
+      "date": "2020-03-01T00:00:00Z",
+      "type": "flood",
+      "country": "Somalia"
+    },
+    {
+      "id": "Q111598844",
+      "title": "2022 KwaZulu-Natal floods",
+      "deaths": 435,
+      "date": "2022-04-08T00:00:00Z",
+      "type": "natural disaster",
+      "country": "South Africa"
+    },
+    {
+      "id": "Q60042839",
+      "title": "2018 Sunda Strait tsunami",
+      "deaths": 429,
+      "date": "2018-12-21T00:00:00Z",
+      "type": "tsunami",
+      "country": "Indonesia"
+    },
+    {
+      "id": "Q107596384",
+      "title": "2021 Henan floods",
+      "deaths": 398,
+      "date": "2021-01-01T00:00:00Z",
+      "type": "flood",
+      "country": "People's Republic of China"
+    }
+  ]
+}

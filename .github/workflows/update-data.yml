@@ -1,0 +1,40 @@
+name: Update live data
+
+# Google Scholar metrics + climate/economy/disaster headlines → data/*.json.
+# Runs on a schedule, and on demand from the site's "Update" buttons (workflow_dispatch).
+on:
+  schedule:
+    - cron: '23 */6 * * *' # news every 6 h (Scholar is refreshed in the same run)
+  workflow_dispatch:
+    inputs:
+      what:
+        description: 'What to refresh'
+        type: choice
+        options: [all, scholar, news, disasters]
+        default: all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/update-data.mjs ${{ inputs.what || 'all' }}
+      - name: Commit changes
+        run: |
+          git config user.name "site-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "data: refresh ${{ inputs.what || 'all' }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

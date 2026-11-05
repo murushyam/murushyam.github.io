@@ -107,6 +107,7 @@ export function Hud() {
               {label}
             </a>
           ))}
+          <a href="/?page=pulse" target="_blank" rel="noopener" className="rounded-full px-4 py-1.5 text-[13px] text-[#ffb08a] transition hover:bg-white/5 hover:text-white">Climate pulse ↗</a>
         </nav>
         <div className="flex items-center gap-2">
           <button className="btn btn-primary !px-4 !py-2 !text-[13px] max-[380px]:hidden" onClick={() => emit('open-booking')}>
@@ -125,6 +126,7 @@ export function Hud() {
               {label}
             </a>
           ))}
+          <a href="/?page=pulse" target="_blank" rel="noopener" className="block rounded-xl px-4 py-3 text-[#ffb08a] hover:bg-white/5">Climate pulse ↗</a>
         </div>
       )}
 

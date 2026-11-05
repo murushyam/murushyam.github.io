@@ -52,7 +52,17 @@ export type Engagement = {
   subject: string
 }
 
-export type Publication = Showcase & { id?: string; y: number; venue: string; title: string; url?: string }
+export type Publication = Showcase & {
+  id?: string
+  y: number
+  venue: string
+  title: string
+  url?: string
+  /** journal quartile, e.g. "Q1" */
+  quartile?: string
+  /** where the quartile comes from, e.g. "JCR 2024 · Computer Science, Interdisciplinary Applications" */
+  quartileNote?: string
+}
 
 export type Download = {
   id: string
