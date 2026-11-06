@@ -102,6 +102,21 @@ All materials share the **same uniform objects**, so one write per frame updates
 - Mobile (`pointer: coarse` or < 820 px): **80 % fewer particles**, fewer trees/blades, 3-octave noise, no Bloom or god rays, capped DPR
 - drei `PerformanceMonitor` adapts DPR at runtime; `prefers-reduced-motion` disables smoothing, parallax and lightning
 - The scene chunk is lazy-loaded after the DOM paints. The HUD updates text via refs, so React never re-renders per frame.
+- **Lite version** (header button, `?lite=1`, remembered per browser, automatic on data-saver / ≤ 2 GB devices): no 3D scene, critters, smooth scroll, reveal animations or glass blur; the weather map loads on click. See [`app/src/lib/lite.ts`](app/src/lib/lite.ts).
+
+### Live data files (GitHub Actions)
+
+[`.github/workflows/update-data.yml`](.github/workflows/update-data.yml) runs [`scripts/update-data.mjs`](scripts/update-data.mjs) every 6 hours and on demand, and commits the results to `data/`:
+
+| File | Source | Used by |
+|---|---|---|
+| `data/scholar.json` | Google Scholar profile (citations, h-index, i10, per year, per paper) | Publications section, Citations tab |
+| `data/news.json` | Google News + Guardian RSS (climate, economy, disaster, India) | Climate Pulse |
+| `data/disasters.json` | Wikidata death tolls (last year, last decade, India) | Climate Pulse |
+
+A source that fails keeps its last good data and records `lastError`. Run locally with `node scripts/update-data.mjs [all|scholar|news|disasters]`. Repository setting needed once: **Settings → Actions → General → Workflow permissions → Read and write**.
+
+**Climate Pulse** (`/?page=pulse`, [`app/src/ui/Pulse.tsx`](app/src/ui/Pulse.tsx)): overview dashboard (world, India, the visitor's own place: Open-Meteo weather and AQI, GDACS/USGS events within 1,500 km, local news), then horizontally scrolling news and week / month / year / decade disaster panels. Week and month come live from GDACS and USGS; Update buttons refetch live (news via rss2json, which rate-limits bursts of new feeds).
 
 ## Integrations (set at build time)
 
@@ -129,10 +144,11 @@ The source lives in `app/`. The production bundle is written to the repository r
 
 All page text lives in [`content.json`](content.json). The site loads it at runtime, so edits go live without a rebuild.
 
-- **Admin panel:** open `https://murushyam.github.io/admin/` and sign in with a fine-grained GitHub token (repository `murushyam.github.io` only, permission **Contents: Read and write**). Each save is one commit on `main`; GitHub Pages republishes in about a minute.
+- **Admin panel:** open `https://murushyam.github.io/admin/` and sign in with a fine-grained GitHub token (repository `murushyam.github.io` only, permission **Contents: Read and write**, plus **Actions: Read and write** so the site's citation Update button can run the data workflow). Each save is one commit on `main`; GitHub Pages republishes in about a minute.
 - **Custom sections:** `CUSTOM_SECTIONS` in the admin adds new sections (heading + cards with an optional button link) above the contact console.
 - **Files:** the admin can replace the CV PDF and upload files to `/uploads/` (up to 95 MB each; larger files belong on a GitHub Release).
 - **Software & downloads:** `DOWNLOADS` entries get an Upload button that commits the APK/installer and fills in its size and date.
+- **Journal quartiles:** each publication has `quartile` (Q1–Q4) and `quartileNote` (source, e.g. "JCR 2023 · Environmental Sciences").
 - **Showcase pages:** every capability, tool and publication title shows a hover preview and opens `/?work=<kind>:<id>` in a new tab. Fill `abstract`, `highlights`, `details`, `images` and `links` in the admin to enrich them.
 - **YouTube:** `YOUTUBE` holds the channel link, channel id and featured videos.
 - Run `npm run build` after code changes only; `content.json` is never overwritten by the build.
