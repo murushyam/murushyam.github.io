@@ -1,23 +1,53 @@
 {
-  "fetchedAt": "2026-11-06T00:14:49.015Z",
+  "fetchedAt": "2026-11-06T07:03:06.429Z",
   "climate": [
+    {
+      "title": "Adaptation isn't keeping up with global warming, UN warns",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xRFRIWWxMc2xZVDRyQWZfNE9BOXc4eEJGR0xKZkphWUpHMnNpVWhUM2hCakdEQzNZdUJrZjE2V0dPN05rLXVidmptYWswR1ZFNW92WkZCZTJDZw?oc=5",
+      "source": "Phys.org",
+      "date": "2026-11-06T04:00:02.000Z"
+    },
+    {
+      "title": "UN climate talks start in the year of disasters, energy price shocks and fast rising temperatures",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQSjF2cWl4WG56SUl5TTdkTVVzTTE2VWoxR21LTnU3WmpxZjFFci1EODBYcEltbl9TcG9HVmtlc1NIZFhnYzhoS3c5d1FhSUthT3h1TFhTblVIYTMxZ2pFdElsZVJCNU9iVktkVmFkb0VZVEU5VHh5NmZ1bmdiM0tOUlI1Z0xTejJDWmQ1U1BnNzRYWnFGdjBpOXpXNFh3MVdTRmNKMFdyaHFiVF9aX0pYbExNRnhyWXZFS2JzY192em1MZ1Z2UHA5WTZSckNvNW1xSVFnc3N3VE5FVXVGY1VtWFktcVRwYXNldjUzdF9FbDlSdGJDRGJScm9waWZMbEY3X1NrUzg0QXpIS2NUSDRIMU1NOUhZb0VNQ3ZjNnVxMA?oc=5",
+      "source": "KVUE",
+      "date": "2026-11-06T02:32:02.000Z"
+    },
+    {
+      "title": "Societies May Lose Ability to Adapt to Climate Change",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQajVCWU1vanVtRHgyYjlwYWZlM2pKSlpFQ2Y5bUI5ejFrT1lEZTBFOGxYd1g0TDBLUFdlSjJEaTNralljd2M2QXFuWVo3NVZZSkVDR202djBRbktTc0dtbmZHME9McHRQOGNkMHIxR29hZm9vM3hwUEpJRVdqMTFTMjdzUmYzbzdwMFE?oc=5",
+      "source": "Mirage News",
+      "date": "2026-11-06T01:12:00.000Z"
+    },
+    {
+      "title": "Phasing out fossil fuels and tackling short-lived climate forcers can halt global warming by 2050",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXdtdHRhdmRjenNhMnMyTElfYUVtVkFqUGF4ckRtdno1c1o2UllXeFBrTU4yUVlwUGpNSW1TdnF3ODlnWGZhTENXSnpUcjJiZmZlbkNuQWI4QldVUEhGZ0lVWUVwZnczd2JRWk5JOTJUdnRzXzZiU0ZvazFoRjBIemwwZmRuUXEtaWgwYlhyVGRNQjkxZC1MSjJQTDJHZUlFWWRDUlczNU1XZWx6VDJnS2Qwem55enZTeVNiazJSdENMb09pWFNHa2pOYmVNZGFIMXVtQTYzdVU?oc=5",
+      "source": "Climate Analytics",
+      "date": "2026-11-06T01:03:04.000Z"
+    },
+    {
+      "title": "The role of short-lived climate forcers in limiting overshoot and returning warming well below 1.5°C",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZU9HWXdWaWVkMFJUMEUxWGtIMEgtdU00aHh3VWpLbUVvVllKWGRxNktXR1I4Qk5XQnFNYnc1dkluYjdsRVhtaFBPeHp6ZDNpMi1Ybm5qZnlOZkZRZFVlOWJvdGFvTkZRd21HQXEzREp4bVFaVDJubVRDbnN2NERpdWViaFNfcXJyRHZvazE4SThNR1U2eks2bHZWVktJTU5WNVF3NEtpbzJ4endEZU5yN1Qxb0FualcxaEl2bnFSWXVyLXV1Tjg5Z3hGdnN4blZUbHpKSTd3RW52UQ?oc=5",
+      "source": "Climate Analytics",
+      "date": "2026-11-06T01:02:39.000Z"
+    },
+    {
+      "title": "The worse climate change gets, the harder it becomes to stop it",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3ZjOWNYWlBweF84SEp2WVhlV09IWTBFLXpfcG1ZU24tdjJvNkFya25paF9NWXJ5bzRPemRnck55YXA3cXhhQXUtdi01MldUNHRWcGN3WEVqb3g1Q2NWOXJuZGRPazJMa2ZkOUdFV0NwQzZ0dng5ZFl5YlJ0QlljeDFxTml4Y21pV1Y3N3p0TDh0YURKX2RSQzhyazVEQQ?oc=5",
+      "source": "The Conversation",
+      "date": "2026-11-06T00:19:00.000Z"
+    },
     {
       "title": "Ancient Wyoming Ungulates Kept Similar Diets Through Rapid PETM Warming",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHBBR2s3YXNRbnAxTEhESjFiQlZkZWQ2dl9iaUFiaXpCNmxwSV93YmNRRHNiYnMxa2dwaW94M3E2VnhMX3FwMmtlak9uNG1UWVdQTWhmTVV4N21MVW5xSnZscE1PWnRNdGNTazM2V2dmYVk5QVVnOWFLYTRlc2VXc21mQ1FrTWstM1MxdEZCMFd4Y0EtRjZlTWc2MFA?oc=5",
       "source": "Bioengineer.org",
-      "date": "2026-11-05T22:50:44.000Z"
+      "date": "2026-11-05T22:50:09.000Z"
     },
     {
       "title": "COP31, global warming projections and other nature news",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXFHUHRBUVVheEV2TWlHbmZLVFUwV014dFpXdVlsTHpxTDdEZ2hsRmdBZnFENnpvbUtSX3l2bDlyckdwbHM2cS1BU2RrM1RrUFF6dF83MU00cVlTR3ZHRDBUcUptWVNLVEpwdlctZG9JV3A3bC1obkRjWTF5cFYxZU5JUlRyUXhsQzcxWDA3UHhVZF9yRHRHQmdZS1VVNmpUNEtmaU9pMHdUS1VFcmJ3?oc=5",
       "source": "World Economic Forum",
       "date": "2026-11-05T20:47:40.000Z"
-    },
-    {
-      "title": "Weaker chinooks may be causing a fascinating weather trend in southern Alberta",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81b0NFQWlPUWRMc0ZCNFJZVjYwQTR2WHEwd0tjdWY3anpQTGRSUE5oVXBmek5NNVNEYkRYVkpDVUQzQU5pTFp0QWhuTnE0SW9lVjBzSkl6UzdRYnhmZTlIN3kzUURHWTk4Z0U2V090OVctX0tVOTJ2Tw?oc=5",
-      "source": "Daily Hive",
-      "date": "2026-11-05T18:06:00.000Z"
     },
     {
       "title": "How Democrats used the midterms to turn affordability concerns into ‘green populism’",
@@ -74,12 +104,6 @@
       "date": "2026-11-05T12:25:47.000Z"
     },
     {
-      "title": "44 Global South Organisations Demand Climate Accountability, Call On Oil Majors To Pay For Damage",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSzFqcmFxMjQwMHdDRlZCSDdqUGVlRXE2OW8tYzMwc3ZWaXNJQkYxWGdMdXVvdVRRdGlHSVkyUlRodFBmMTB6SVN3ZXJERGs0WGtRZ0xkWUlSNy1aZlNpaXJjUFZBU2NzY0xaS1VWZ0t4dUgwN0FFZDlyUkI0M0pLTzBJXzNnZDVSQ0VFRjAtSnE4eFlLNGl4R0F3LU8zaU9wM3REUWZNVy1MVHdDNXQ2czFPUi1yME05TFE2eGQ5bzlCNHhab1lZaGZieHZfVzRXT1AxNkRBeldkNmFWcXRfNUJ1ZXRkUHZfYmhMMFdpdzFUTDBma1E1RUpja2NMNjNwU2ZJNNIBigJBVV95cUxPUkRXdzVudEtuOGFtMEEzeWdYMW81eTNEWUtWT3RSUE9MTnBaUHFwUHo1dG8tMm50Tko1VHhWZWtWQUdXRW1vYlBfLTRFbDRKNzBnRFQtYnVKZ1U2OGhLczZKcEhmd0RMOWszWWgyTEs3ak4zTmxxUWRTUzRJTHZ1ODh4OC1ycWVTUUxQTjlscjdPZnBIOU1uZUwzZklTd2NxQTlwTmFQdW5SVDhNV2tRUFZnZG5Uak52eWFrVWlVTHJtVF9mSlhJNjlrTzNvVXVaZ1BmTXFHRVRhVzBLVktJeXJ5VzNxSl9LbUNGeTliU0FRaWcxeFRRYURGdl9rUzVGaERGbkhRY0dFZw?oc=5",
-      "source": "ETV Bharat",
-      "date": "2026-11-05T11:43:02.000Z"
-    },
-    {
       "title": "Climate Change Increased Cyclone Arnab's Damage by 33%, Study Finds",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUh0N2wyME1ZWEd4ME1PaE90S3R2Z1o5ZEZEbkxrT1c3bTluTmZsWnk0Vzh1V25JQlRWbVJkREVMUjdfZEx0OGFyWXVYcnZuSDQxZ2FKQktDNnVpdEtrR3NOVjJ1dEtFWFp2V3hDUThma3pmU3ZfNWc0dWVQamNTankxT0pnampHTVoxd0RwLWlmNE5QTmhsSVVZeXhnbC05R1NmU0xWWHRkQ0d5d1hmNNIBtgFBVV95cUxNMHB1UkxYNXNxcFdvQjNfWmNZNTRjbTduTzV1VktNdzhZbVE1elJWVk9EVDM1eldWRWNjTHpvc2JFVXhjQ0dOZkJpVk9VRndRc3B1N2RXS1pDNThfYlA3TWxSa3Yyc3ZfeFpkSGg5TGhYbDY4akNOSzFURFZFbE1PcTZEbjBEdjI1cmZFYnRvejJ6dXA2Z05rb2FKYy1IQ3BGTDNhWU1naGtQM0pPczM1b3hVVzhWZw?oc=5",
       "source": "Deccan Chronicle",
@@ -134,12 +158,6 @@
       "date": "2026-11-05T02:07:39.000Z"
     },
     {
-      "title": "The Himalayas, Climate Justice and the COP31 Mountain Agenda",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3IzQUM0eVFoUUo0ODlRenAyRzV1bzhsMVNmTGZ2eXVOaVFoNG1tMmlXSTE4cWtzTjZ5QUdPY2JLZjBsTUxpR0ZLdHJvSkFCbjdRUmlDcVpQblhOWXlOZHk1TlhqQzVtMGdJdnBGT1docVVkU0lwQU9UUEFnVFo3RDZkTy1XbXJueVFYNTVHQXNyV09VMzVnMlgxeC0ybHRnSjhxS19GTXV2NEhpU3pvQW9KUDc?oc=5",
-      "source": "myRepublica",
-      "date": "2026-11-05T00:58:38.000Z"
-    },
-    {
       "title": "British sport under-prepared for climate risks as costs rise, report says",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDNSLXhvYWZsbkZGMXNhM19hVkdCYkFheG96M2lrSjMzZ3FwdXU2cWdSNXlIb1E1dUY4cnZvenZyaWE0d01OMy01bHRMQWlQZTVhMklNYmZCMjBldVRvNFR2LWgwRkNFUEtQbFBPNS0zQkdjaU9SeEVXUlhXOXcwcnhYaEpJWXNDWEFVcDZWTHVoQV92VExfOUZqSWZZWXBuQ3BjZks2eER1a29INWJRU0ZESE1fSTA?oc=5",
       "source": "The Straits Times",
@@ -162,27 +180,39 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5ZFREb3FKR0xvQW9FNVM4bk5Sd1RQcm13bHZScTBJWmRmM29LSWpYdnFHYTV5cTl1Y2dsR2ltbXpFVXN5OTNoVjJUX2RfdGdicWNYNjkweDZuMlZBTmszZ1lVQmdtdURsb0liXzBrdUtfdFh2cjhjQVkyRQ?oc=5",
       "source": "CBC",
       "date": "2026-11-04T15:44:44.000Z"
-    },
-    {
-      "title": "Not just global warming – surviving the climate cascade requires engineering-led adaptation",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0Z5U1Z1amhIQlNYSE9qRnAzWXJQbngzbE91eUt3T1VldWZLSXNTWGt6NEhSd1JEYnBTZ2JvenVDNHZHR2tVdF9JYmltWHVtdUEtY3dfcTYtaHE0V3RvZDJrelZ4TUJIWWRPaFNVSjduSFd6cEZoTUhoUVVVLVRfODdWUFFWdlFBdjlVN2lTa0duVGtrYUZyejF2RzM4QnFpRVQybVFla2RMcUtjT3JEWjBiOUZSb3NJazhTQzJGaTlRVVBNbGVPSzV3?oc=5",
-      "source": "Institution of Mechanical Engineers - IMechE",
-      "date": "2026-11-04T15:44:06.000Z"
-    },
-    {
-      "title": "‘Discontent and distrust’: annual social cohesion checkup shows exactly what’s making Australia angry",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/04/social-cohesion-report-australia-cost-of-living-economy-immigration-multiculturalism-ai-ntwnfb",
-      "source": "The Guardian",
-      "date": "2026-11-04T14:00:36.000Z"
-    },
-    {
-      "title": "Climate change and health: Doctor explains how extreme weather increases the risk of infections, respiratory problems and anxiety | Health",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNbkU3YUM0ZVlsT1JWaFNGWEtiR3VfS2hBbjBjZGhaVHplNS04NW54dUtoRjY4MlFOR0dDNjFzQVRNbF9UZmRITjdMZV9QTEFYSTF4aUhZSF9VWC1Ld0lUc2ttRGJhRWo4QlRMYjBpZk5sRVBlWXhZRWdRY2ZBTGk0U3JxQWdrZVVEVXlJajhLaFo1WFlTaUlhLUJrRGtWS0ludnlIT043alZUOWZaRUdpaS1VVDdabmJOWndqbXpWMXM5VzUtYUtRTjZRYnFDaGZUZVdfOHpna09HWWNCaHl0RDU2TTdONFRET29RUGJEVHVsX1VQV2hDVDhxVEp5TFQ3NUtsdzFLb2puNUhyTUNrYU1oaTBvbkNlNi1TM1VLd1FrUdIBpwJBVV95cUxPLWI0NHJ2b1lINHZDR25ROUoyQW5UakNEZE9wZUdSNDJ4NDd5Vi1NUU9UeE94RXh1aHJSeDZPMG5BS29ZSW9qN1lOdzFUVktVRl9hOUFvd2tuYkZrbWZGU0ZuTmFzMjN0cUpDcnJ1cXhENk4wRkYxWmZjZnVvQXF2dGtYWFNoUHhzNGIzMXlNX1FqR0ZCZUczdXQ2T0JqblFQeVhoSEM5X2RaempWazB6QmlNTktxUFFmazNZNm1YTWFoTnRxbE5rX0w0ZXVpeWVjV1pnc2lOc0hzeThRTkxoejliYVAzcWlIaUJ0QVFFbEstY3ZncEl4QU5PXzE5VE9sV0p1QmRlVnczU3dMOHJhbnJmcWx0cUdBLS1HNmxNSjI0MEZOZ2dr?oc=5",
-      "source": "Hindustan Times",
-      "date": "2026-11-04T12:31:55.000Z"
     }
   ],
   "economy": [
+    {
+      "title": "FG, Stakeholders Push Climate Finance, AI Adoption Among Youth",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ZQVNTQ3NqbnRZeVQ5OVBHSHRMbVY2eXpVQUhTRmt6U2RKZy1fd05hdXpNR2d4c181eHhScFI5MV95UQ?oc=5",
+      "source": "News Agency of Nigeria",
+      "date": "2026-11-06T04:52:59.000Z"
+    },
+    {
+      "title": "COP31 | From Policy Implementation to Investment: Mobilising Technology and Climate Finance for Upstream Sustainability and Decarbonization",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON0hqNzcyWk03Wk9MOENXb1QwWEVmVTB2c1ZJS0RHaUdJT295cjFxYWx6c2RYeU9wSUp3RVA2ODEySzJuRHJYRzRLNjBtcDhsdU9oYmhYQ0JSRFBDcWpDb1hxM3Z6amMzUGdTcXZ4Sno3RmJjN19Cc2p1Qng0MjFnS2xOdk0weTZGS1IzSzhVYkZqMlp2VjBlSDlyZ0RtWS1HSW9KRktXRUF6c1lIS1l6ME5fckViMl9iNlJ1U0dEejhkQzEtX0MzSDVuQWRqYkZjR0l2ZURNUElrSXBWbEZ1TDdoV0hHb0l5Rl8tLTlUTzBubFRmSWNn?oc=5",
+      "source": "Clean Air Task Force",
+      "date": "2026-11-06T04:17:51.000Z"
+    },
+    {
+      "title": "Australia developing new strategy to address climate risk at work",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNHEyUmVhM250YURma1A0S0NxNTJ3bFZqdE0ycnJfem1sbUdoVUN2YUJYcEo3U1VFdXpiMHhlVVAxZTh0Y2tKWjA2YWRLNE8xTXNwVUlpclFsdndxRXR6eW5JNnlNQTRwWFBFVXlnUzBCc0ZUYUw5VS1sTzhaNUViUlFBZ28tbGd2RFZndFdNa1lGeUJ4TmsyYXBKcjJiTGpBdlRQMnQ5ZUM1bmNlSFR0LWJFQ2hjVEpDR0xleWNYeWV1T2lmNXhRM0pDbTl0eWNaSHdES0pqTnU?oc=5",
+      "source": "Human Resources Director",
+      "date": "2026-11-06T04:13:20.000Z"
+    },
+    {
+      "title": "All Eyes On COP31 To Deliver On Existing Climate Finance Pledges Over New Ones: Experts",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLU9EUFlPYUxZMEdwQjZGeEhqRV9zU2wwNnR1UHRtWkhVbmppV2o1b05OMmlJRGNnOUdYaElHV3lPR2Y1OTQxT1F5OVNYMHF4elVlNXVyQzdUcU9hU0RBMVJZYUwwWmZRUGxiSlRFRXZQNmJMZjhtOFFUSm9ETmdBWWdDUThKSU5BZmc3LWxlVGpZSnB2T3BVR3JXMk1hLWFSZmpVYlJiLS1vU0xKbkVuZWJPc3FWWkFsYVBBdEFTMDhnRlBBeldOVVpONkdBUDDSAdQBQVVfeXFMTmh2OFlJcUVib1g4cVMtZ1RLdmwzTThXVjBvSzh1Q181OGNQY0c4bVNYSW43bFZBbnk3RWtFQ0NCVmtqSThmZmREWUgtcjZpQ0pXZUhKNU9KY0ZiWlg1YTdGMS0zTzdGX19lVmVNSmg3cDBieFlERWo2elVoaVVBeExuTjFSZDJLMXhsRHRjRlIzRkF1RU9lbjlDUGlycGZLNVd2M0VfTmIybUg2VFM1Qm5lalNlZXlLLV9RWUFQdVE2Wk9WRXE4VHYxZG5EOURLQklOQ04?oc=5",
+      "source": "News18",
+      "date": "2026-11-06T03:30:29.000Z"
+    },
+    {
+      "title": "Florida AG's First Street Suit Targets Climate Risk Scores",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPemhGVUxxZzRRcU9NWlNIbjJRZjJQOGd1QU9CUkRYMV9GQmktR1JYb3BEUmhlelFVdTlvc2xGSURkaDZGYmdPNklqOXJ5UlNiaG9kZmI3TFQtNEVNdDRmLWpEeGJaa1ZzZXJKVnBOQXZiblNCdGRDTzZtY1huaTlYLWViQS1LbVdvRDd5QjlQeDNfRTNvZVJNejJlX2w0M2lwa3RENkdOVFM3Y25rMXFRMFNiSklWWnhwV2prWF90clVSOWt5Q0V1V0dHb0zSAXNBVV95cUxNT3UtNlhwOVVfdGVkc1VVUlY1ekdLdGEwUlExVXJkZXRwZnI3ZTdQR0J3djY4NEdmWEpiejU2RGZZTWFjMTQxQWlrQ0RkZFRkbDhaYXM0aUU0UWgwa0VMaXlPWENQSGQycmxNZ0xETzFCZmFJ?oc=5",
+      "source": "Law360",
+      "date": "2026-11-06T01:34:27.000Z"
+    },
     {
       "title": "Pacific warns of debt pressure as Commonwealth looks to strengthen climate finance",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHAtUzc4NmZ3Zm8yeWdBRE9ISkRkT3V2LVlTekQzR01HbFpLeUl1TG9YN3hFVEs1X09kWlBOTG1mN21NSk5zNVNiWERJMEVKcVlpXzVPTzdnNnlQZEJwSjBlT2NDVTJwNG9OaDFxQnFQQkJDNFVRdVIwRjVsd2ZiNzdqZ0xBelBCM3cyRS0yTk5Ka01UdEN6MXV5M3k1OG1tejg0dVU2Rmk5a05FR3NnWlJWRmlIVUdYRkMxWmxkRFNqU2c?oc=5",
@@ -332,221 +362,287 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVHBnZWY2MFJpVUdGaXZDSU1mc0d6c0h6cEN3cWFsbmwta0o5ZzRmYzJ0UHlvRXpGUmRJcy1MSElwbzZ3clhIZ2JCLUZJTk54RWRDWEtHMnJ1VFNGWENBSV9FTzN2RTZ4MERxUkVMakdtRGRteTI1RjBGUGJWTGFPYVRIYXZDV19DU0g0eTZIWXRLMXp2ZGR2TTNFNVlhS1BUQ25Kb2dVWS03cGg2NGlTZUVQZkhTXzREdkpJNGFQaDNBOWc1WExkcw?oc=5",
       "source": "Korea JoongAng Daily",
       "date": "2026-11-05T04:11:04.000Z"
-    },
-    {
-      "title": "Canada’s housing strategy must protect financial security, not deepen climate risk",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakxiZUM5YUhMWk5SV3dZb05LcTctYjlnWG1xV1R6MVRrVlBiNVJvdTgwTW1JQi1xOU5oMkt5UkxDOTg1WjJkRkd4Z3dhOHRpYUFBWi1NRjU3eVNqbHFZay0xVUJCNTBXY3kxaUF6Y2taTVRkakZhSmRldjRNSDJnSkd5QVJKNkY5eGtqdU95R0ZaN2tSN0ljSUgxdTVGcHNTdVBPTW14VV9JMkhiR0pNLTZmVmFQZFlVVXY1TlhkSEF6RlE?oc=5",
-      "source": "The Hill Times",
-      "date": "2026-11-04T21:04:48.000Z"
-    },
-    {
-      "title": "Global climate finance faces an irreversible breakdown: systemic failures doomed critical progress",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wRllFYTR6Sk5BbUhfZGlEOWdhV2Q3UGVsZnNxZklVbUVaYkI1ZDljaHhSSHRpOGgzWC1uSW1CeEJwd0pBN3JLTzgzd2RQSHdtdlU5cEhKaW5OdFlrd0VvMkNVNDNfMHI1V0p2U2JrTExhd3NGcWRvZ0k1RQ?oc=5",
-      "source": "PravdaReport",
-      "date": "2026-11-04T20:10:00.000Z"
-    },
-    {
-      "title": "Planet Labs Stock And 2 US Climate Risk Analytics Shares To Watch",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbG9ONjBwYmRralpyS3k5Tkl1bjlvWW5xd0c5WjNoWEZzcEVDVVhqbGRWb0VrMHM5QURBd0Rsc3lqdUhneFdEU3VtTTJaQTl5akFaQ1FuOEdMTDZhLW9GX1ZfRWUzeHlDN2RyeTNSZnFvRFBfZDFPb19JaXFEN01vR0ZHRE5weDE2QklwbjR5VVoydENkUk1OUUIwRzB1WlZkQ3c2QWo1cjRmWmNMX0hsWDluWi1lMjgyOUpMMl9DRzl6TkhTU00wNF8zbmY1TUxfQnp2d0pWVdIB3AFBVV95cUxOOU43UW5MV1U5MW1qQ3doLW1BcWJIOTZDNTF1YlRiNnE0NlY5QzFwRWZYX3R0RFdZS1dxY3VpOGlVWlhVckF0WnB0NHN0aV9LdnZ2QXYzS1p0SU1HU2xzU2czU3JOblo4a2pUUnhTSElGNUFqY2Z5NTRvREptYkJLSFg5Qnd0alNkeUVhZmMtLWhKSnI1T0pqWmZ1N0hQYXZmVEdtMDFYMmxhZ19RRnptQmdGeTU3VWZrNlA5Q0N1LWV6cm16S0FuOHV5MmdPdlBmcWw0aEJIRmFtYjYt?oc=5",
-      "source": "Simply Wall St",
-      "date": "2026-11-04T19:22:29.000Z"
-    },
-    {
-      "title": "What the BRICS carbon market partnership needs",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2VDdmhwSmY1ZkRQTkREY0FDa2FGYXlXVWNsVjE2U3BjbDMtSkFKbzhYN0k4OW1EY0N5YUx1aFpKOVNaOFNDQmF5YVQ3Q2J3N3FxRHpCbkJmVEcwN0lLa2NRUW53SU51Z3R5RkdHc04yTndYX1FWZ2ZWejRXY0k1bGQxZ3ZzRjQ0dlpSZE91RjJCSTV6QmRZVmh4TUNmZDI2RW9BTmtvTnHSAa8BQVVfeXFMTTk0eUZrN21RTUcydHg2OHdwNEYxbTB1TGc1YTNJY3otdDlaMFR5NHNHcUthZlByRjVrbktDNXpYbWFpN3hNUS1tc1JrOV9SWjhVRm8wVTZRaWJPcDNnUmJub0Y1ZTNIdC1tWG1pQlVYX043ckc2V0c0UjQ5bVdPbUJCSmRVeVBtU3BSVFZIWEFMVDg5cDI4OUEyWjZycTdsWlQ4alZUdWRKYjVJZGFaUQ?oc=5",
-      "source": "The Hindu",
-      "date": "2026-11-04T18:38:00.000Z"
-    },
-    {
-      "title": "COP31 must deliver finance for Africa or there will be no implementation",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWJhQ2Nlb0EzSzVpUUpHdTFuT2pLZEZJR2Q3amIxXzFETnJydWpxR2dCNEhnU2R1aVd0Q0g5N01KR1U1Y3lKN2htRHh6VkVxNDJ3TlVXYU93QXA2RzR1WGFYNGFJcnRuZjduTUhscnpnQ3dCamdvS0l0SWhCX1NiV2hxbFJTWmdpRVU1SmdYMUZ6T2ZQZ0QxZjlyRGhwb0QtN2VEQkFmYVktN19OdC1kQ3ZWeExaY0Jmdmc?oc=5",
-      "source": "Climate Home News",
-      "date": "2026-11-04T17:07:36.000Z"
     }
   ],
   "disaster": [
     {
-      "title": "Urgent rescues during flash flood emergency",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1lnS2d0RmVKcTYxT0pqNlNEZ3lYOVdlNjZLdXpZWkRCSmNNZTkyMlFxMTlIWXBzeGJBVXhqNzd3X3ZvRWw3a2hQSjdyWTBMSWVxU2tMOHQwLUR0VWdSWU5HbmdOc2g3bWdYbTllM1NNYUI4Z0dYY1htMm5XcTh1VVczZ3dIMlF0blFXWmJFQjNRZk0zTWVMQlFGUDZreGVz?oc=5",
-      "source": "NBC News",
-      "date": "2026-11-06T00:08:51.000Z"
+      "title": "Matorka: Icelandic farmer enters bankruptcy following earthquake damage",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSm1uaThucDBCajNFLWFQdWs1NUN5aHFRejRoUElMbE45cnBzVzhSN0MxaE5FNFVRSVBZTkRGWXpqTHBnajVmMlBlTjF0SFl1aVhxemxDQ3B3VTNRSG1tc1E2a0I5cHBBS0tRakl0WjNmdU9DNFJZalpWS2puZmc5Tkk4QXYwWWNFTm01R3NaaUU5Ym91WU0wWjJ6dmhlNG1MOEtIVg?oc=5",
+      "source": "Salmon Business",
+      "date": "2026-11-06T06:46:58.000Z"
     },
     {
-      "title": "Flood measures fall short as water rises",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3RHdUx0a2hBbmUxSDU4Rmx5OTB4QV82REpzM0pock5fZ2tpelF3N0s5aVNZdDA5ODNzalNaOUJtV1dET2x1LUNtbTRTRHI5anhpQVAwNE5vM2tOcDFJWUcxcFFaYXhYdGh6Y3lyMkMxVi1uZjBpWHN2djBCWUlxTWFWWUZkRjNtcTVnNEd4V0hOeDhISWFFb3ZPRQ?oc=5",
-      "source": "The Star",
-      "date": "2026-11-06T00:00:26.000Z"
+      "title": "Lee Seungsoo's Table Tennis Bronze Ends 16-Year Drought",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVZ1T2plem9ERzVLUllJMlJvRmdFcXNleDZaaHp4LWRzRHpiNzJQWXB1cW4yd3RuVTlnUnI4QnFTeE5kVFliQUhmVnptR1oyblMyU0QtdGlyMDRtU015Y3A1RHhfUld5aUZqQVZvQ0R2a2EyX0xHMGhBRFA2SXRjc0JySmZIQQ?oc=5",
+      "source": "조선일보",
+      "date": "2026-11-06T06:41:01.000Z"
     },
     {
-      "title": "Red Cross opens shelter for flood victims",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PZVRGWW8yVWdWX1R2WXFFX25kUURpR3c1T1loWUljeS11ei01bWd4UFMxVTBjbzJRakpNT0h4VG91WnBPR0JIVEhuSUZKLVBtMndMSFM0YW1RQnh5TTBROHNnbEk3bm1qY25oWGRXZUZjdw?oc=5",
-      "source": "97.5 Glory FM",
-      "date": "2026-11-06T00:00:00.000Z"
+      "title": "New images show scale of devastating Dunwich Heath wildfire",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SczF5Q3k1OGcxZTE1ckZoeTQ0YTJ2U1dtTmZkcEpvRG1obDdvVTJRakFjYWY1TUpwbUFjbTBkNHlKWDNLNjUwcXd5dzVIelJGY3U4NUtFYTg1MXc?oc=5",
+      "source": "BBC",
+      "date": "2026-11-06T06:36:29.000Z"
     },
     {
-      "title": "EU Solidarity Fund awards €113m for cyclone and flood recovery in Europe",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnBORG02QVVJakZRRnF6VXptaFVHQVR4YmtMQ05yZGNkTnJtT3ZLRjh6UWxud0Fqa3M1ODhEZnNkcEZNZUQ5TGYxY0x2ai16RHl0TXhkeGxySzJ3ckdHTGVmU1FhREJqUU9fV2xjbW1rS2R5RHI4VVFqMVJ1N1NWQldXbGFDMmxLb1dYbTllTDBWRjlDR2dGenJLUkpQSUd1RWZ2d0JFQi1VUk9ITHAxalYyXy1BdU1UUHVvRWlPaw?oc=5",
-      "source": "The Brussels Times",
-      "date": "2026-11-05T23:55:15.000Z"
+      "title": "#LocalWaliDiwali: Visually Impaired Women are Making Diyas For Farmers from Drought-Affected Villages",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ1hqRDB6VFFaZkk1UWVkNTlaVTlleUltYjltMDJsMFRfaElWWU1SYUVYS2N2MkNrTWdITjZwMy14QllOMl83TzhTdjIzNHBSY2ZZaW5Ga1NSYjRVWWdOWXNGM1I4eXBXY2xaMGtfQjZfeTRya2hTRGg3Q1d6dVVtZTA1VlNla3lsWlRqSHcwTHBjd9IBkgFBVV95cUxNZ1hqRDB6VFFaZkk1UWVkNTlaVTlleUltYjltMDJsMFRfaElWWU1SYUVYS2N2MkNrTWdITjZwMy14QllOMl83TzhTdjIzNHBSY2ZZaW5Ga1NSYjRVWWdOWXNGM1I4eXBXY2xaMGtfQjZfeTRya2hTRGg3Q1d6dVVtZTA1VlNla3lsWlRqSHcwTHBjdw?oc=5",
+      "source": "Local Samosa",
+      "date": "2026-11-06T06:36:00.000Z"
     },
     {
-      "title": "What’s the deal with all the flash flooding in the Southeast this week?",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkNrQkc3N0o0dnA0bDNza0RidTZLZEVFMzRzN3ctMlpCOHBKYlpZdFFuUncwaWh6QmluR1BsSFJnZjFqR3RKYmZOcDd5MzkwUzRmOGF1ejZDM2JyWFlhWEJmQXBHUkMwa3R6TWVmdUtiUkRXWUZSRjJseXk1M2Z3NjB5SEtEX1E4QU1UUm9jSXJfOVE1Tlc3dmtMbm0zeE9Ic2dSVFdnRWVWa0lQSTBKcGtscw?oc=5",
-      "source": "The Washington Post",
-      "date": "2026-11-05T23:51:43.000Z"
+      "title": "A political earthquake and the future of the American parties",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTdNQS1XS0xCelplcUN4c01rRE5vWUhVLXI5UWF3NXJJTWEyMVV0M3ROSERzbGdQeXJZdlJIVHN3YW1LUGQ1SnVwLWxmbzNDZjBRQlo2TzdNS0VILWkzSHNJS2JVbW1XRFNhUkR4ODZIQ2RqSmZoSjFxcHpYLUg0SE9uazV3d2hZenVtUFVnVmpVbGtjdERrZ3N3SllMckFSUTlZTlhRN05LSkE?oc=5",
+      "source": "eKathimerini.com",
+      "date": "2026-11-06T06:31:57.000Z"
     },
     {
-      "title": "RAW: TN: FIREFIGHTERS ON BOAT EN ROUTE FOR FLOOD RESCUE",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlNWRnF2N1l2YlNCVTJ1UEFES05zWW1lZUN6SFZrdi1ydENzUnR5a1o5MHV3SWNXTWpPaEZUZkRQRm5OVXRIbHhKRDVOb3lzeWh1RjcwT1QzaDNld2NuaGJWUHFUSmFFQXQyTkZYVURHWUZxRUdUX2FsSWs3cHZSUW5BSmJnZC01OTVDR1dXdHhZN3JVZnNMQjB6TmhqMDFXc1NGYnRqeTZlV1JYai11aS1ZeW5kTnBKMVI4anllQ2VvNUJjMkItQWhYRUtPY3RFYzNpVGFzbUVJbV9rSTFDTmIwakRlUQ?oc=5",
-      "source": "KXLY.com",
-      "date": "2026-11-05T23:46:53.000Z"
+      "title": "Magnitude 4.2 earthquake strikes Nepal's Humla district",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDhZaDZBOHV5bVQ5X2ZtME5MUWJudXJOYXZBX1Z3cDFtVVJvb3NDT19FWTYzWkVxOGFOMDM3akR3NFdhODJuamo2TzZHMHRjTzRXSWRHM1lJSFAxYllrZFNkUTduTW4wMVdCRmZlQXAzYWpMSVFzcVp4b1pLNFRZYUJobjg1NGNGZDRNaDVXNDg1YnUtN2hEOXJ0ZzhldlRxZ1lmMnNhVnV0S2lOdG55ZzJBTkQ2Z9IBvAFBVV95cUxPLXFzM1FTZFBUcUtnYU9SNndUS2d4dVN1ZzY0a2RwUlVzQXBjbTdQMFJtN2FIWER5VnczbVJaVk1tV25lR21uZlZxU0FwSkRZVTlsYlRiSFZINXlKYTYzZnRBUjZnYTdvTUJTckZrWC11VFI2SmQtbGhCbmlqTXgzQjV6dlpWenN6RVQybGtMYnlKa2t4ZWF3SnRMQVZMeHNTMGc0NWcySmt0ZDJmVXVtT1ZQQzcwX3VibHpodg?oc=5",
+      "source": "BusinessLine",
+      "date": "2026-11-06T06:30:51.000Z"
     },
     {
-      "title": "Neelakantheswar Temple Service Committee Extends Helping Hand to Flood Victims; Relief Distributed to Over 1,500 Peoplev",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZkpSZHJXQ1V1MkZweXljQkcyOHlNWEZXREwzczBwUXhXV3NndDgyNVVwVXFSQW5zX3p4NngzcFNCVGdNWG92THJreFhOMzFHR2FOckZzY2NRdjA1U3VkTGdMMXFRM284WWt0TzlqQkRzOWoxeEU1eUsyaW5tbnJQZVZhdFM5cHZpUUJuRHBHYTFlVUNTcWhoMlBXNWNrSmJzd0VQODVCQ0JlRU80NTVlS0ZXRFZsLTJrZ2lJenozUFNiczlaelAwbFJLZ1Q4Uk53YUJ3QkFrR2pZN28?oc=5",
-      "source": "Odisha Barta",
-      "date": "2026-11-05T23:46:05.000Z"
+      "title": "Shehzad Poonawalla wins Rise & Fall 2, pledges prize money for flood relief",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZVpTaW5YckJwMk1aVkVFSjE0Zmd4dmFoN2lpQllBcVJpY0gtTC1OMTB0RDZZa1AwZTFJT1NNUFBPMnhNSktQWFhNU0d1eVJEYlR6WEFCT0VPSGw5Wm1BM1haeGhrR3hQZTJkdkNpMzlBR3hEcl9oZ3duSkFnQzJrRE45a3kwZVlZQ1o4S09HTi01aTBvVk5UZVl3Z0JrVW44RjJFYW5LWjhELW9iTGNVakV1bkpWYm5fVW5jTHpSQXdZaEpSR1FmTkhJSjVkOUdRanhoQlNKZ2luOEtRdUHSAd4BQVVfeXFMT2VaU2luWHJCcDJNWlZFRUoxNGZneHZhaDdpaUJZQXFSaWNILUwtTjEwdEQ2WWtQMGUxSU9TTVBQTzJ4TUpLUFhYTVNHdXlSRGJUelhBQk9FT0hsOVptQTNYWnhoa0d4UGUyZHZDaTM5QUd4RHJfaGd3bkpBZ0Mya0ROOWt5MGVZWUNaOEtPR04tNWkwb1ZOVGVZd2dCa1VuOEYyRWFuS1o4RC1vYkxjVWpFdW5KVmJuX1VuY0x6UkF3WWhKUkdRZk5ISUo1ZDlHUWp4aEJTSmdpbjhLUXVB?oc=5",
+      "source": "India Today",
+      "date": "2026-11-06T06:30:16.000Z"
     },
     {
-      "title": "Could Brevard’s flash flood be a sign of things to come?",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVU5uNXBxcVVKU0dQZ3U0eWgzRlk3MGNMZEVFMlc4RWZwc3FOaFMxN2tWYlpOc0E5aDhuRzV5Y2dCUXRFNWpxVk45eFRYazB2WU5GWEs3Wks5N2RCV21YTWY4QktaUE9OelRVelItdDlNUS1qT19QM2hQT2pZLWxTdkZ2cGIzYmo2R2NSQl9ReEMwb1lTME1uX2tjZDNsN2RxTXJfTg?oc=5",
-      "source": "Central Florida Public Media",
-      "date": "2026-11-05T23:32:00.000Z"
+      "title": "Cyclone Arnab Leaves Odisha Market Submerged; Traders Count Losses",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVJoTDRXNVVoSVRfTm1LWE1ORFcxY1RfLXlyY2V3bXUzZi1ZNTdiZU5pdVJmdlVfbERjbVUwaDRCSFJiN1IyRkktTzRQU1JiVVVza01SUDZneTVWX0d6VXBfVTVBOVJOcG92MXhSUEt4cUNEcGdYdDdqa2k5eEdtNGJzYlhRdl9pTVlkVU9McmpLRktPU0VZUHp1dzd1MFpK?oc=5",
+      "source": "Open Magazine",
+      "date": "2026-11-06T06:26:31.000Z"
+    },
+    {
+      "title": "4.2 Magnitude Earthquake Hits Nepal's Humla District",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTUzaGlSOHQyMXlackRSUmU2MkVfRVZad1VhS2tDU1duUVJnX3NkWVZBd0hMUXBhNG5McURyMzVYVDJPMEMtR0o5bDByQzVFX1JrWGNLMGw1eTA1T1A2al9IcDU4OHlDMXBXeUg0MlctN29pTzNBN1o0SDVGdlFhdWw5SVVscGN1ZDFKNnI5SXN5aGZuY1NoZXRyRGFpbE5fUjdrQ2lnUXd6eGfSAbABQVVfeXFMTXBoclFYRFFaVlQ3NEMxanNfSlAwamxtQmN5UndnU3Z1V0Zib3NxcUVhUF9HMkExN2lEeVRsQUxocDBBQ3k1N1ZQaEJMZktpQzhzeUs2WEVKVzgwcW8zSGlldWhVb0NOdHhMbTA5eXZadzJyWkc1RGJUX0Z1ODJyNEVBd0pQeVNpUEtTZ3hhVnJRajZBSzNmYVJxZE82SDJ6TFpnNWlJb0MzQVZ6RENJb3A?oc=5",
+      "source": "Deccan Chronicle",
+      "date": "2026-11-06T06:25:39.000Z"
+    },
+    {
+      "title": "IBC presses Quebec’s new government to release delayed flood maps",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb3h0MkxLdHZzQUpvS1dZOHI3RF9MU2FhTVhYVEQyak1PQXZZWDllaWdmNmdSMjNGMVF6eTNDY3VFRWZJQlNDdVJ4OXBGYzZFblZGLTBMQ1pRbEJidUZuU2pqWVN1MldFc0lWQXBmaVozeWI4X181T2QxUXpEbW1ydjdxYXJuSm1SM3JmblMwTW1wcnY1WHBpcUR6cHZrS0EweDE2WmNaVWg4YmxyRlpaYVJEZGdaOTNhWmQzTEZIQmR6dHYtLXNzRnBTeGtQMEs0?oc=5",
+      "source": "Insurance Business",
+      "date": "2026-11-06T06:19:44.000Z"
+    },
+    {
+      "title": "Cyclone Murasu: DMK Hits Out at TVK as 4 Kasimedu Fishermen Found Dead Off Andhra Coast - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZVhLNkZDUTNpQkkyQzY2bFVBZlN2NzJCRGJsbTlhUXR0SDMxUFR6ejAzX1ZOZlE0WFA2aV80c2ItMmkzak0takhtSDFkT3RZTFUzMklpMG15S29WSkl1WGluczVRYmNsSFRxdko4aFVUclBhNHZzLWpHaWZoLURVVmRobGI0cV90M0JOUWVLby1VYTE0R3VscnZET1IwZ1hld29ONlBBY2RlMGktblM0WkI3WllyVXp1QllYRm5wOVBxTUk1SUZNQVl1WkEwT2Y3OEFROWJHX05reXM4ZFdkMWVB0gHnAUFVX3lxTE9jbUFCTWczWi1ncmNwdWJrTTJRbGQxUS0xUHA2YmdOXzA2eGhuVl9nRHkzcTN4UExOU3AtcUIyRXNUUl9TWEs2RkpSRWZKMkpoc21HUVVCR0JnY1BZYlFpQzRHYWJMME5ueTJpR3dfU01pTWdxZWxIOC1TY2dhSDBjOUtkSHNGc3FEc0FJU3RKcmRmVXE5ZEFGek9GZTJWTE5Xbk1pZzlaM19ENUV0NVpVWXJZaS05a0pnUFppSDRyejBFWWYxa3gxd1pLRm1OSE50NUVzYmZpd2o2aXhSTzhTeHdMcWRtaw?oc=5",
+      "source": "India Today",
+      "date": "2026-11-06T06:19:07.000Z"
+    },
+    {
+      "title": "Earthquake of magnitude 3.2 hits Himachal Pradesh’s Chamba",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRExaZlpyNUZwdUFSMkI0U0VickRycmZFNDI0VWQ0dW9kQTZRLWs4X3RyOG1STm4yWUhKb0JBT18zNTJyR0o3MGY5T3BFTnlReVY3WnlaWGw3V3dOSkZLZHl6RG9MT2VLY2tUUmd5am8xTVJrLWxBRE4tOW52N3M5dTZHdXk4YlpUa2VrR0RIWmlUcnRmdEVz?oc=5",
+      "source": "Punjab Newsline",
+      "date": "2026-11-06T06:10:47.000Z"
+    },
+    {
+      "title": "4.2-magnitude earthquake hits Humla",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pZUJzM0hFQWQ1QVg3QjdwN29QQ282cnhoNGVKemNvWHJSWlJLanVWcXB0cGwwWVloTVdocUNiSXlBWXFLVmRZamJHd3dPZEhIUU9kOGJWdWkwQW84U3hpMGNZZUttTDFkRDdVZFRzMA?oc=5",
+      "source": "OnlineKhabar English News",
+      "date": "2026-11-06T06:05:01.000Z"
+    },
+    {
+      "title": "A wildfire killed their loved ones in Spain. These British families demand to know why",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51Q3hSTmg1Mk1kZ3VSSjZXOGRobi0wN2JHc1JnOElGOFhfOElRLV96RHh5dVVEN2swS1pnWWNmbzNkbDcxUEI5TENCb3pIVTJSVWt1b01jSDFuQnUtNVE?oc=5",
+      "source": "BBC",
+      "date": "2026-11-06T06:00:46.000Z"
+    },
+    {
+      "title": "Villagers put entire village up for sale due to severe drought!",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ1R4VWlmd3dQRkotOVFOZXpDUS1pTUNTdlZvemQ1SmlHNW5Sa0h4RmlSMGtEN3hZNUk1SVVJb2xoQVFENjJCTWNvXzhhXzBiaE5wS3NWM28tMlR6Skh0YjhpNE5NQnBvX2JHY0tjMUx5YUl5bDdSVGhLUHlRRHVaeno0T0dHSlFGRlUxMm5jcUJadnVVRGFtRGdIZFBQWGtUMWJPdUdzUHFmaU1MT0c0LXdtSGZfakZBMGRKbA?oc=5",
+      "source": "Udayavani",
+      "date": "2026-11-06T05:54:52.000Z"
+    },
+    {
+      "title": "Ganjam Collector inspects flood-affected paddy fields, directs officials to expedite damage assessment",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHZRUW9PaU13dnE0TGxvbGRvZ3BycDRBYzdYU3lidC1TcTBWVUs3T2pMaU9FWVFiSng1WWhfRFRHdFFkUGRqWVB5NEtfcXFyV2VGTjVSNmwySmdhV19LOUlTWUVtRFNnQy1URlo5ZHhKdS1sd3Y5elFrdVRzQWtNZ18yVE80MjZma2xyQ3NEaFRkdlZVNDdkLWs2X2k2MkpNTk9FeS1wdHZWUU5sV0lsaFU5LWpJYWVfd0hYOWowaV92Y0JoQl8xXw?oc=5",
+      "source": "prameyanews.com",
+      "date": "2026-11-06T05:48:33.000Z"
+    },
+    {
+      "title": "Selangor to ensure flood mitigation measures are implemented in development projects",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Pa00wREUtNWN0Uy1YTkdWNDluR25aUTBuU1JGOEl4V20yN3VnUExtOFNuSmRyeVBhQWlmTTBud2phbXpnbHRFRmZDWHFSWkYt?oc=5",
+      "source": "The Edge Malaysia",
+      "date": "2026-11-06T05:45:27.000Z"
+    },
+    {
+      "title": "5.0 magnitude earthquake strikes south of Alaska",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kUjdJOFE4QmE4dkhmVU9hWVltWmpfWDFtREhvV2VDZ0pIS2R0RnJVeUdNdjFFb1pMYktFR25zdlFkM2ZhUThTbVdmbzR5bERxOURhTkpJZWZHb1JwTlRaN3F4MWxHNWVJYmZnUHZXcmdxdUItRXRv?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "date": "2026-11-06T05:39:32.000Z"
+    },
+    {
+      "title": "Thursday Evening Forecast - Increasing winds and rain as a tropical cyclone develops south of the islands Friday",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRWgxaWZQM2ZLR3lPNVNRUXVybVpzemE4SXpSdkFUdFNwdFJXM1MzTHRBSWxLUUdsbHFIcXB5aG8tSFlacExXQThFakVfTFhNckdYLUhkb21BblpQenFGcFVwbHFjcTV4VU02U0xYMHVUMzVOYkRxeUNPQjEzNFZ1R0ktWHpBdm9XdWxYdzlqeTBVcXdkRGtuOTlFb0sxd2lIUnZaaEVSMHJPb1pfaF9RcGZ1OUI5bU5qeW1odVliNkNGTGpkbWJsel8tcjZJVjYxMzk0UFJOTFJmUjlPWnlicXNYNjY0VkRSNzJvZzRjTHdXU3lMckstRDQyQ0RFaFhMdGlOYzJ0Vy1odw?oc=5",
+      "source": "KITV",
+      "date": "2026-11-06T05:34:55.000Z"
+    },
+    {
+      "title": "Cyclone Arnab damages Aska market, affects Ganjam residents in Odisha",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTdDUGhkNlp4Ylp0c2dtTXFVR1h2RlJPRmJCOE84RGJwNWNMU2F5ZWs1bFltZlFpQUxkSHZRTjg4bzlkN0pwem0tNG14UFJRcmcyY0FVS3BxYU1XMzFDeTN3S0p0S3F3elNuMXhkcEJnYVFSQldSVHN5b0pTTjVkQ194R0k4aS15a0ZNWkMtSDl6X0tyMEJhdmY5ZjVNZw?oc=5",
+      "source": "The News Mill",
+      "date": "2026-11-06T05:32:56.000Z"
+    },
+    {
+      "title": "Cyclone Murasu: 8 dead, CM Naidu estimates damages at Rs 1919 cr in Andhra",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVhhaDlScEdKcnZfcy1SQU1GQnJDSG9FVVZkNjhaUURGVkplczd3LUN6SzV4LTBOOGwyNmlzaXdjTjNwYVp1WkQ0ZERGNDV0YzhQN0s4TlpZYkh3SlJhclYydXZaaDk5NEdZVFBZZGpkcFZLOFRMUWxSR3BsRkllYTZWSHdlOHhiRGYtMEw3ZmUtTVVjV2VKUW1JM0k0dUFuUVlObkRtNi1pWFdiMzN0T0wtRWo4RXN00gHGAUFVX3lxTE1mTUR1VlUwSzh1cDFLM3IwUTJCeGlETFh1d2lUS3Q5ZVNWeU1vdHJNSXYzbXZjNmRxeXpTbFhubmZqLWFiREdFUEFyMVZiRjdkVXV5X3pRZ0k1LTBEN3RLWlRfenpIM1hVdEhSd2pxOWt3WXBHSHJWNXA0TEhoX2M4OHhxamFESVRpQXQwdnBqTG5LOGY2TnNpQjJZWldER3lKRDdxckxBQkFtRzVzdC1WNmJBNTRZekh2M0tqUl9VQ2hKRENYdw?oc=5",
+      "source": "The News Minute",
+      "date": "2026-11-06T05:32:07.000Z"
+    },
+    {
+      "title": "4.2 magnitude earthquake jolts Humla",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0WERsSEJtYzZaYmgweDJLYkh1eTRORzhPRkVURElSRFBvQl9CNWxoYnczYlI4c21HNGhQRWpRMkFEUnJUbTUtQ3BEazhRWGFTRGZnN2RwMmZjMnZMdkRrZ1FRakFyMjdQSFlHeXE1amxlWnVGX1B5Z2w0a9IBXEFVX3lxTE5JamMtajFqRzJUMDhoMERBQi00Ylpud2ZfZTBLaHdLQUN0Sm91WEhQNWRDR2hsUnptS2hHenhHU0U4MlVVZ214OXR4OEdnQ1JWOFMwUWZ0cE81SGth?oc=5",
+      "source": "The Himalayan Times",
+      "date": "2026-11-06T05:31:18.000Z"
+    },
+    {
+      "title": "A global study found that planted forests had mixed effects on wildfire activity across temperate regions | World News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNm9XcDV3eDFyNVJuWThPbVNPQXY3UUs2QncyQ1lfV1hTcFVFalBoY0JFWTFPbUxxakpVcXBiVS04OEFhejVmTFk2QXhCM1BQZ3hoTXFyWWcxdm9wNjlkVWhyWkNPUFktSl9LN3FuOElZMkdsb0FINWxhZGhyMHFGQzNQNTJpaVNZN3JSTGJLZERVWjJXQUQwaWV1VnRleU81VmpRNElIQmRQOUltWGMtT1RMbzBOeXpOaFdkZHlEY21uS1dmNUtFRG1HQ1lZWlNSZFNpTE5KWUVMb2V0Y1BVaVVsOW1DaDZvNXNWMkdmbUdkNTB0dlMwSmI4MlnSAYICQVVfeXFMTlVsOE96SndaSWpsaDUxYXN1UlRWUkd3UnI2WDZPMXBENHRWeURxdmtOeDF4RlBNU1hhbWhMSDNsTEp4LS0xQ1R4M3VKSVJCT1o0NEtiRndDdmhGRGl6bTJPektLYmNCeE44ZnZ5alNjS3JYdFVRY3dlZV9EdzdhT2Rfd1RiNEVLSXFTOFNlQkF2MGNMcXZZNTlidmhhWVA4ajZoTGNwV0liNlk3OS1QN0NMVTFVNDhCaGhoOUlRakZIQloxMDNYNEJxMnRBazBVajFRbDU3QkkxTDhJeFJ1Qy1USDZMLV9nUkJGQ3dEQ0IwMzg2UTNvSE5BcjFzOUY5NFNn?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-11-06T05:30:52.000Z"
+    },
+    {
+      "title": "Earthquake measuring 2.4 shakes area near Tres Pinos, CA on Nov. 5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmUC04MHo2anAxaDlPV2Fzd0NDSGtDeE90a3NzU1M0UTgzY0k2YTVpYmNSdmFTNWJvaXVDeHdhTGVoZDRnbjJkSmdWTVRnMjVuUmRxOFBxcE9KSnBsSjI5clZQWmtxYk53SnhoRVN4MVFyR2xGTUw2bnNBNmE?oc=5",
+      "source": "Sacramento Bee",
+      "date": "2026-11-06T05:25:06.000Z"
+    },
+    {
+      "title": "M6.1 earthquake hits waters near Fiji Islands",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTFZxTnVnYWNNdHNGM3prdHpzblRKYWo4Ukx1RjFtUTdpTm9EdUo0RjhlRTVDM0h3cVVxNlJITkwxcDM0VUZQeVNGcFpGaEhhMXZhLWxhZDdCZWZCcDdOR2Rhd085Vkxnbkl4V1BoT2hONmM5RFQtREJLeGFRTEgwUEVFWG_SAYQBQVVfeXFMT081bGpxSEZSWmp4SHN2SlhjQnVwOG1nOVV6cU8wMU1McnNqN0JfU1B5d3ZEdUlnbUFhUFQwYjExSTg0a3ZMUjN2ZjdpYkJmQTV5U1A2MDZ6RFViOWtwM0duOTNZaFRaM3BzVmhXRlN6bnZDMklZNnFQU0JYYUJTWUhiZjJG?oc=5",
+      "source": "Qazinform",
+      "date": "2026-11-06T05:15:28.000Z"
     },
     {
       "title": "CDOT: Drivers can expect lengthy southwest Colorado detours amid flood damage",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNek1aVjZwWjdaalNWcElTZnNIc21KSXJFTy1CT0ZZLXFCWGoyOF91bjVQdmQ3akpnclk1SVFYUmZFaFVjY0RvTDdXN2NmSDAyYTNFS1BidzVPbmw2WldLTVFvNFRxZjV1cVlkSmd5YVhiN2NoLWloOWpGZVIydFhEQ3c1elFnSEV1SFI1WjRvaHJ2MldFTmJ4VzZaRVA5Y0lJUHdjS0l5XzZUOUxicnM5VThEdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaHM3NVNBVF9TbzE3SU9wQklsZmRBMldPZmI3UFlYbFh0SlByZExHS0F0emF6SGlqX0NKOURzTzhHbkticEZVVUpNZm9PYkswdnZjVlV6VEEwTXdOUVZ2dkY4YV9JbmxvQl9rR3RlLXJ3RDFZWVIwVGluWmhzc0pxUk5vLWZsZThHNGx5LTU0NzBuM1c2U3dzT0NyMzFoNXNmTFM0eHl0b0s1cXlhZ2J4NHZvaw?oc=5",
       "source": "KRQE",
-      "date": "2026-11-05T23:31:39.000Z"
+      "date": "2026-11-06T05:13:50.000Z"
     },
     {
-      "title": "State Child Rights Commission Chairperson Visits Flood-Affected Areas in Ganjam |",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzJraW94R2lYR21YNnhNMTNPOF9FSnpidnUwRWhNNHFkcXpINzFLT3RxT3NlUzY1SWw0YTAxaWNfdmNPTUVtQ0xiMGMtNWNtbUNiOGJ2SXpIR01JeHFXVUVGRllvTmltVHdsTENwQnNra1NCcjk0YWcwcUFHR2ZwU2w5TENYNmstNWdFZGFXMVNWR1gzOWYxYmNfWmlkTGg1dHVWd0k4UQ?oc=5",
-      "source": "Odisha Barta",
-      "date": "2026-11-05T23:31:19.000Z"
-    },
-    {
-      "title": "Neighbors hangs on 'little moments' after flood devastation",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYS1OSk4wcllYbUpfR09nX2NNRlNrb0RQUF96QUVfY0ZjdTJXdUs0QTNWNFFYQ3djUWl1bElyQ0s4Qm9UTWpKZGduRjNmb0VQYWViUWptZ1pGZjB2QjhBZWJabFc0Z9IBa0FVX3lxTFBFYjdIRXl6SWMtbHFNVDVQVnhEYkYwTkk4bWhhcWZESEY1Y2pnay01YnRuUXJoMUVIODh5cEI4bWViLWduaVRqMVFhNzk4YzVUSXBOVWhwdS1wUTNqeGNqQ1I2bGxxRnpsbU9j?oc=5",
-      "source": "FOX 35 Orlando",
-      "date": "2026-11-05T23:28:17.000Z"
-    },
-    {
-      "title": "Heavy rain prompts flood emergency in southeast Tennessee",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVW0zdXRsRGtqNVhzNXpXRHpQNGlfbzJxaU5iNnRYalVHYTdLQnZKdkN0Ui1PNXB2bTZoUVJ6WnFnME13T2h1eURfODR1VzRobjlRTXBmSnZSeVJoS25RMV8tandrWUpoRzlVRkVCeUo4allXUi1aSFIwb3EyTHlHNmszNnNZajl0Vy01bUhkbm4yWWZ3SzA4?oc=5",
-      "source": "WVLT",
-      "date": "2026-11-05T23:28:00.000Z"
-    },
-    {
-      "title": "First responders step in to help flood victims in southwest Colorado",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQzJYVjJLTXRzRUJVSFZqVnJ5NXptVHYtTG02ZmZaeUo5Ym9zcXVtRDlWb3h1dXJiR3lndTAxSldNSXFaX0lWb2xzY1pRd2EtSm0zeENfMzFNQWFMMW4yb0NTMTFGRThGX2VSZVdlZlhxOXFBTVZfRzJtb1FpUUtyLTJrQ0dFaHdKZGppRkFyeXR4UHlyOXJtUEtLb2oyMkhEYVR2dXFaaHpkT2tCVWxfUWp5YS1idWhJT0tDQm9WOVVQYWlDVFg0OHVBTE4yR3cwNmxUbF9ZY3JFVnFrVWl2Zkt3MzZ1eTBrd1FkNHhZdTBMaEE?oc=5",
-      "source": "9News",
-      "date": "2026-11-05T23:19:00.000Z"
-    },
-    {
-      "title": "ENC counties hit extreme drought conditions",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZV9iRXZ5UnFfckd6SVZYTDY2eFg3THNsTWpaeTlrSTBXUWxHaGJiMWFXeFlmVFRYTFFWc3JvclZTU0E0NGpiWWJpd2VpcTZ2allyXzVzS3JCT3FtU19CQjd0X3pjbHdsYnVHRlh1SGpubk1nTjVtTktKNk5YNUI0NHlwSlY5ZWl0b3c?oc=5",
-      "source": "WITN",
-      "date": "2026-11-05T23:19:00.000Z"
-    },
-    {
-      "title": "Coastal flood advisory active from Friday to Monday",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xYzBYRi12SURDRUpZLXNLcGw3TlVZVk1Ea3dpS3JXUGNuckRLTnRXUDNZdEsxcUJMRUdsRkdxYm5ENktjS3JTUk83dmNoSGVidUU0VWhBeE9HMTIzSkZNX3ZUbVljem04MTV2ajZTQQ?oc=5",
+      "title": "Earthquake shakes area close to Livermore, CA: 2.2 magnitude detected on Nov. 5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtU1BZdmFUVlZpZzl4NnMtNExtbDlaaHl3anl3S0J6MFVuNG1ybTd4UDB2R2x2dFZidkJhZUpXYnU4dS15Q3Q3WE50TEppZlY3UVhmMWgxOGhjY2hma2dObTJpc2hEUUJuSG1oeG9mWURtTTFta25ENVRrTDI?oc=5",
       "source": "Sacramento Bee",
-      "date": "2026-11-05T23:10:14.000Z"
+      "date": "2026-11-06T04:57:09.000Z"
     },
     {
-      "title": "Nov. 05: What Democrats’ Landslide Means for the Middle East and Ukraine; And, Will Trump Fire Hegseth?",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzd5cGNIMEtqLU5IN1JpU0FCTGlwejZNZ1NCdFJ2aXBBN0toQUl0N0hRV1B5YVdvTUNOUlpCSkJyREROU3F2Rk1WMlp6dFllSGNXNzJQNjBMbV9Rc1hxT01LbjY3el9LZ3R1d3lmMlA2dngxeWRJaU9uX1VITnlrN041MUpySmJsYkNxemQ2N0k3NEppU05UVTluVl9XQVA5QTh5VTVOOTAxZFlKcmF3bWRLd2RySE5XYU4zRHB4NEVzZ3E0V3lDd2RjLVZyemVLOF9GWV9fZw?oc=5",
+      "title": "Flood relief row: IAS officer files complaint against Odisha BJP MLA, seeks police protection | India News",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONmdJWXQxWUJadVNydU9VMVNFcjBTbXBmd3NpVDJRdER1ckhST0dMbnJNdUlSWjJLZE1aV3F0MF9mUHpCQ2F0WmJSZENidHJKMGVsbzZuanBESmZpZzMzcHUtNEdwb2dSYnFMMGphdnhjNlR1NjJaMXdCek1RUTZ3V0tQMVgwYVJMM0t6MDBfN1QzU3RoR1RSQjlxdk8zOVN3ZFVVby1DZ0RBNU1GclB3Y2RyLU9lSm1ZUVBIcmxQMzF3Y2pRX3lOckR1YWpvUVh2NHQ3TmdiT2pRZHZ1VUtmZk8ybXRDTDhfTGfSAe8BQVVfeXFMTlFCdXJnNDFGRFZ1X1F2bFBCYjZPZ3ZIWGtaajRseDBkN2FpdWw1czFzdlRUSHd3YnFhYzJfeG5naE1URHpfM2JWb2Q3bHN4LXQwcFNIWVZycG1DMnRfWXBfcHZQLUw2a3A0eVdOeGZDaHgtSUt0SWdmSDljS01KNWJzRmw2amFCWmc4bG1MOFZtVzhlZTlxMEk1bVo4VHVKQVZEd09QeG45Qm42VV9jeXZQODNMZm1tcko4Ql9uRGVsNlhYWFRydmsyMFFhTFNRZVpYZW12TDl3Ym5jNHF3cDBwWDFaYlBnN1ZrT1lnU2c?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-11-06T04:51:08.000Z"
+    },
+    {
+      "title": "Stocks plunge as election outcome and AI worries crush tech shares",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOTNfLWhKbG1YQW94UmZzUGpiYlNJUlNhZWstcGdKNE9mVnRlWDhTcE1FSW9iZkpwTDI3S1R2QWNoTFhndEN4bFpwMXQwQ1paZDlNbXNxSlBRNVh5MlVKOVNKMHowZVNiN00xX2FfcHVyeFBIVzhaVF96azRNWE5VZ1VndXItWmdwelE?oc=5",
       "source": "NBC News",
-      "date": "2026-11-05T23:09:06.000Z"
+      "date": "2026-11-06T04:46:02.000Z"
     },
     {
-      "title": "Earthquake jolts Kashmir",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ycHIxajdicDNOcU10RXhyR3Zwa3VwNlAtS0lpMU40aG5CMU5rbzRKcl81R1R4NXpFX0lxcGVoRFR0VjV0bWhuZTJTLVprOWRDaHZXRjc5OTg2Z3dnY1owUXR2bEdQS3VXR1ZUVFBXd9IBb0FVX3lxTE9ycHIxajdicDNOcU10RXhyR3Zwa3VwNlAtS0lpMU40aG5CMU5rbzRKcl81R1R4NXpFX0lxcGVoRFR0VjV0bWhuZTJTLVprOWRDaHZXRjc5OTg2Z3dnY1owUXR2bEdQS3VXR1ZUVFBXdw?oc=5",
-      "source": "Daily Excelsior",
-      "date": "2026-11-05T22:57:10.000Z"
-    },
-    {
-      "title": "Hassan Drought Crisis Deepens as Farmers Await Rs 375 Crore Aid",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWo4QVJHY1B1YVR6czh2eXo1S3V3eHlMbGxxVkdmb2hrbk9ibHc2bGYxOXZkMVppMmYwR1Rhb25Rczlsb1FKcmExYkV4MWlyU0VCMklMbEYtSjNRcDRJQ3d6UVFBUHAxakxHRHlKS25GaWxjX0UtM0RCek1jcjN2YlUzbW1RaEhFOWNNQzQzZw?oc=5",
-      "source": "urbanacres.in",
-      "date": "2026-11-05T22:56:27.000Z"
-    },
-    {
-      "title": "McCaysville flood smashed storefront facade",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fdS1XSExxdlNtaGN3WkZlTUJtYnVnYjJtZEJpWVY3emEzR0ptYVZFdk1KdDhINDc0RG44OXE2bm9wMEZOdUloMVlTT3QyNUZFdlpfcUhPd0ZRd1BrdHNGd3JLbmnSAWpBVV95cUxObENOU2d3NUs4WHZKdWZkalVZU3dmOUtsQzA4TDJRNWFCMkhYamhwZTl5eUJ5MkFaT3JJMGgxX3lhaE5Td0ZZeFk0cERoTlFNYnR4djBqSG51RGNMeWFTY1JwLThDbXNsbjl3?oc=5",
-      "source": "FOX 5 Atlanta",
-      "date": "2026-11-05T22:55:14.000Z"
-    },
-    {
-      "title": "Update: Earthquake shakes region close to Alberto Oviedo Mota, B.C., MX on Nov. 5 - 2.3 magnitude detected",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12U3VISVJXOU5tSy1YOHhHYmNxN3ZFY1V0eW0yRDB1SGt1Ukd5emtCTHVJcGhqTDE4YThpazFtY3pNdXZHUXdQWi1uVUlxR1RMNWRSbTlfVDh2VWRwU3JrWVBHT2pybVEwYl81SzFqUTdGMWVWdVhBVjBGU1k?oc=5",
-      "source": "Sacramento Bee",
-      "date": "2026-11-05T22:53:07.000Z"
-    },
-    {
-      "title": "McCaysville flood forces dozens of home rescues",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LWVZZanYwV2RGYUlxUnRUR3g5NUJxN3JtNklDd2NsZGFBRkZLRVVOYzE4Z0Y0bEJlLUwtX2c4TWwySnlLd0Y1ZVNWemk5VHB5Tlo4cHB5WDVYb045TmhYb0VjcXA?oc=5",
-      "source": "FOX 5 Atlanta",
-      "date": "2026-11-05T22:48:40.000Z"
-    },
-    {
-      "title": "Expect lengthy Southwest Colorado detours due to flood damage",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZW9QcTh3UjNHT3pHYl9oVW43eVQzdWFFOHJXbVlhd2ExM1NYYzFYZVBSdzN1NmxTZEkwQ2drVHgwVFZXYzl6Q3RVMVJsekpLand3ODhydmZobWJvUUdGSUotT2N0d0ljV0xIRksyRy04TThtSUJYQ1g1Ujhic203bnVlaTI3NlNLTTRjanVYWW9kRWM?oc=5",
-      "source": "Ark Valley Voice",
-      "date": "2026-11-05T22:48:30.000Z"
-    },
-    {
-      "title": "Convoy of Hope deploys flood relief supplies to Georgia, Tennessee amid record disaster response year",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGZLQ09OVG9Fb3ZXZUQ2VlUxcFBFd2dOYVRnN0VHYmozRXVOemNObG9XdWZmdEI0MUpjWGp0VzZaVEdHOGRZLXFlY0wwZC1VMHZfTzFlMEtWZDdnTkVvOG1UbGdOemRkMTgycFJobThQX0RfNFRKTW0zSTdKRjVEM210MkFoMVVDMmN2TTM4Xy1YaW9qWF9GZjltazlwNnZuYjJNSUJDczJjT0VvUGdKQ0pWTDd3TGJJRGRnM1pRZDI5eFZ5cFZJWlZfanE?oc=5",
-      "source": "KY3",
-      "date": "2026-11-05T22:44:00.000Z"
-    },
-    {
-      "title": "Amravati Flood Relief: Maharashtra Clears Rs44 Crore for Farmers",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnZSTmtnU0V0c2gxcG5ZdXFOYzU3RkZLVVVjdjg1M0RLTWo1ZXJHUmZ6X2JUektrb1picmdycU8taVl2UFg0dUo3RmdmaE12MV9adWNKbEF0RG5Wa3g2bTh4TzEzSFpXR2FTZUhVZG43VHJycV91MlBaSkI5MUtLQ1djZmZUeGJ6cU85V1p1cw?oc=5",
-      "source": "urbanacres.in",
-      "date": "2026-11-05T22:43:18.000Z"
-    },
-    {
-      "title": "Sedona Speeds Up Permits for Flood-Damaged Homes",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHFZWFN1Ri1QNTVCOXk0SVFhVmxnbTBEbXFFVTRnU0pCMkhVVFJyYnBqSXRqX1hhNE11RE5YSld2X19tUnF2ZnY4aXh2WHQzblZFVFNOcjZiWGwyMThHQ0J0c29kZ3czS2NtUTRfZVAtTk5sVGt6a2xjOTdISjJSN1lITjFLVklqTmZUZQ?oc=5",
-      "source": "Signals AZ",
-      "date": "2026-11-05T22:30:41.000Z"
-    },
-    {
-      "title": "Yavapai County Waives Fees for Flood-Damaged Properties",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmlsQWY5MVptSkl6ampXZ20xZXVFWTZWTmQxMHlYbjBtb2xVdS04TE5BeWI3OVVram56WjFBX1N6aGlhM0F4UDZYTTNNdHJCeWRNYnJzWFNJUUhobHZTb3VLeGFoODhUd082TkxHaEc1SGJQX2g1OTZYdnVBc1hUSHhxQmcwdl8xN2VFbDVSdFQ2SDNNUUE?oc=5",
-      "source": "Signals AZ",
-      "date": "2026-11-05T22:29:45.000Z"
-    },
-    {
-      "title": "Arkansas Farmers Wrap Up Harvest Amid Drought Concerns and Mixed Crop Yields",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkF5MDJJMDNQU2lNUzFfbEE2cll6OE50Z3FHdTMzbUpWaTd3eEhhaHc1N3U5d0ZKNGJQakFTWFp2Z0c0TThrb29IYU1xeEw0QVRKRXV1MUFyblNWTVppSDBRNENYZW9GdWFENWtxV3h2X1JtVi1idWZBa1RKWHNUZVVLYVI5U3U2SXRLR1VIT3lSMmI4OVRkZGk3dVdtOTA?oc=5",
-      "source": "KVOM 101.7",
-      "date": "2026-11-05T22:24:29.000Z"
-    },
-    {
-      "title": "San Juan County officials release final daily flood update",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2YySGQxa2RrT3h4cktzQkRkM1gtMF9uOE1oUzBldmNFb1E3ZTFRdkNvSHRZZFBSZmxxVnpKSDA3dDNGa2ZNUExhcGlpNlZvOEtGa3gtU3hHSVNxOTJacXhBN0xRcXhRWW9lVmYyRFZobFVBZGVuQ2ZxZWFiZy1Cdno1VUhrSVNPVE9oZ2VSbk8wWjNlUTZLRTdCUTbSAaIBQVVfeXFMUFpUMWgxWHAtbndBN1dWVW9RQjBuZ0Q2bVV5WmhCYXZBZnZ4NGNGX0dpekN4Z3BKN2hKanE4S3Zsak5pYnBJX3FPeVFrbzlvQ2dGZHFMV2JkVjQtVjg4YmtRUVA3TGhpTkVzaXQ0Smlja2d2NXE4cEllU3E0NVBCZzd2NS05UnZJaHliZTM2Nlo4VnZyT2xfOFVrcHBNbmJXOE9B?oc=5",
-      "source": "KRQE",
-      "date": "2026-11-05T22:18:08.000Z"
-    },
-    {
-      "title": "Pune Migrant Workers Lose Jobs Amid Maharashtra Drought",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSldrNXpjcGR3bHdvSnkxdFNMQU1nOVFUMEQ5aThNVDZUX2xoUmduUWZSb1I4VDlkSmxzUmF6aHRQQjBvS0N3SUc2OWJfQXJHcGJXb3BuWG90Q2dMbjlEX2lLZS1jckhSOGRtWW5vX2dPdlhDU2diVFRwS1B6VGYxTVdackUtRVhpWGxzdW1n?oc=5",
-      "source": "Urban Acres",
-      "date": "2026-11-05T22:16:12.000Z"
-    },
-    {
-      "title": "DEQ encouraging water conservation in eastern Carolina as drought intensifies",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSXhBUzRLZG9hRmcwTWJycTVJVkpsX1lhTkJnVjRZNC05SEJWTjNmRkdJLWIyb3d6a0ZzQUpSOExhMkNXdmM2eFd2dDNyZGxiaG8zek92Y2lRM1FVU3BJbERRZ2FBWHlmOTZFcUVIZklVdkpSZ2JfT2VjaEg0b3VucWVxXzh2bVU4NnhQVVNmS2FHVi1LSEJmamRXMlYxdWJHdm1yX1JmMA?oc=5",
-      "source": "WITN",
-      "date": "2026-11-05T22:13:00.000Z"
+      "title": "Earthquake rattles Humla",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XZ1hiM2I5ZU4zam5ZMXZ1MTY2SkNqRF8xTDRQZnR0VE81aS1zUkpKVWZfSy1zWE9jM3JqbGZVMEt0aVdJMlRXUUJ1Qm5FWkZPdkRTQnNEX0lncWEzNXJDSmZlV1RDaG9GdDd1TFowQzA4QQ?oc=5",
+      "source": "Nepalnews.com",
+      "date": "2026-11-06T04:45:37.000Z"
     }
   ],
   "india": [
+    {
+      "title": "Cyclone Arnab Leaves Odisha Market Submerged; Traders Count Losses",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVJoTDRXNVVoSVRfTm1LWE1ORFcxY1RfLXlyY2V3bXUzZi1ZNTdiZU5pdVJmdlVfbERjbVUwaDRCSFJiN1IyRkktTzRQU1JiVVVza01SUDZneTVWX0d6VXBfVTVBOVJOcG92MXhSUEt4cUNEcGdYdDdqa2k5eEdtNGJzYlhRdl9pTVlkVU9McmpLRktPU0VZUHp1dzd1MFpK?oc=5",
+      "source": "Open Magazine",
+      "date": "2026-11-06T06:26:31.000Z"
+    },
+    {
+      "title": "Air pollution’s health risks call for stronger health preparedness and wider access to cleaner alternatives: FICCI-EY",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZy12amp5OF9hLVVOX29wSnhTb2pFYVE1NGI0VmtMUFVRTzBfM1VVN0RlQWc1SDhEYTA4eVZaaEd6dmpvQnI5WUNoUTZiUVJBUzJpRTRzZnRsM0lwVy1JNUFBNnE3SjQ0cDhCRHM0OWZIQTEwMzdGcVA4bnYxcEpBWWMtTEdvcmpYdFBtbk5pOXV5TkRualBZTlVvVmY5aWZyOFRiSTQxNVpaZzFGa2JjMS1Ua1ZyeGFTOW9xU2Q5TnJpbzBRVG1MTzBBazN6cldPYllRTTJ2dUJlc2dsbjZ5RA?oc=5",
+      "source": "India Education Diary",
+      "date": "2026-11-06T06:22:11.000Z"
+    },
+    {
+      "title": "Cyclone Murasu: DMK Hits Out at TVK as 4 Kasimedu Fishermen Found Dead Off Andhra Coast - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZVhLNkZDUTNpQkkyQzY2bFVBZlN2NzJCRGJsbTlhUXR0SDMxUFR6ejAzX1ZOZlE0WFA2aV80c2ItMmkzak0takhtSDFkT3RZTFUzMklpMG15S29WSkl1WGluczVRYmNsSFRxdko4aFVUclBhNHZzLWpHaWZoLURVVmRobGI0cV90M0JOUWVLby1VYTE0R3VscnZET1IwZ1hld29ONlBBY2RlMGktblM0WkI3WllyVXp1QllYRm5wOVBxTUk1SUZNQVl1WkEwT2Y3OEFROWJHX05reXM4ZFdkMWVB0gHnAUFVX3lxTE9jbUFCTWczWi1ncmNwdWJrTTJRbGQxUS0xUHA2YmdOXzA2eGhuVl9nRHkzcTN4UExOU3AtcUIyRXNUUl9TWEs2RkpSRWZKMkpoc21HUVVCR0JnY1BZYlFpQzRHYWJMME5ueTJpR3dfU01pTWdxZWxIOC1TY2dhSDBjOUtkSHNGc3FEc0FJU3RKcmRmVXE5ZEFGek9GZTJWTE5Xbk1pZzlaM19ENUV0NVpVWXJZaS05a0pnUFppSDRyejBFWWYxa3gxd1pLRm1OSE50NUVzYmZpd2o2aXhSTzhTeHdMcWRtaw?oc=5",
+      "source": "India Today",
+      "date": "2026-11-06T06:19:07.000Z"
+    },
+    {
+      "title": "Delhi Air Pollution: Capital Inches Towards 'Severe' AQI Ahead Of Diwali",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm9uWmNYdWo1Yjd1ODhhRk9adk1KRU4wU3hmbDlxOTdyeVBfZVJ4WlVLX3B6d3FwOVhxckhueFNTc0d3UUVtbHlBR0M4alA1TFVrYjZncE4wdG9jaGZoUEJFTjZQZFYzeTh4SmEzMjBfNlRodDRlR1gwampYcVNhLVpwUVd3SWlBeVZqSXBlQ0lsOHBFeExFMXRnaVdPTnV5Y0h2T1cxYzR4ZzTSAbMBQVVfeXFMTXVPSFU3NU1HNjJ1alVZR2dYakdFa3Z0YXdiclhQT3I1ZkpfbWRMUE45cGsydUpIMWtwWGFULWdfVWxVTWk5Wlh5akdxYVQ4T0pQR2N4djhnVXJaVHBRTGc0a0I5NWVEbjZOTDlYTXRJWl9FRkRkV3BKbzdLUl9UTnpwdEdRcWwtdjhveEJ6Ry00bVdGbURodTc5WFdvSVdaQXBjZlhUTnJEVWk1T3BaQzEzTFE?oc=5",
+      "source": "NDTV Profit",
+      "date": "2026-11-06T06:11:50.000Z"
+    },
+    {
+      "title": "India: IFC weighs $300m debt investment in Hexa Climate's renewable energy projects",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3A5Z1FJdThaY1k5Y0VmRlVLMlBKVUpsVkRjZE9DQTFmcFdCWHRnYlQ2N1NZT2lNbUFxZk00d0hDQ0tRblg5czZFbFh3emtjczFGOVZJbmJPMXdZenRRNDB2a1Z2ODJoX0hNckkxZklTMWZ0Z1NyQTRSTXdnc0MtSnlxTDF2QQ?oc=5",
+      "source": "DealStreetAsia",
+      "date": "2026-11-06T06:07:24.000Z"
+    },
+    {
+      "title": "Flood relief row: IAS officer files complaint against Odisha BJP MLA, seeks police protection | India News",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONmdJWXQxWUJadVNydU9VMVNFcjBTbXBmd3NpVDJRdER1ckhST0dMbnJNdUlSWjJLZE1aV3F0MF9mUHpCQ2F0WmJSZENidHJKMGVsbzZuanBESmZpZzMzcHUtNEdwb2dSYnFMMGphdnhjNlR1NjJaMXdCek1RUTZ3V0tQMVgwYVJMM0t6MDBfN1QzU3RoR1RSQjlxdk8zOVN3ZFVVby1DZ0RBNU1GclB3Y2RyLU9lSm1ZUVBIcmxQMzF3Y2pRX3lOckR1YWpvUVh2NHQ3TmdiT2pRZHZ1VUtmZk8ybXRDTDhfTGfSAe8BQVVfeXFMTlFCdXJnNDFGRFZ1X1F2bFBCYjZPZ3ZIWGtaajRseDBkN2FpdWw1czFzdlRUSHd3YnFhYzJfeG5naE1URHpfM2JWb2Q3bHN4LXQwcFNIWVZycG1DMnRfWXBfcHZQLUw2a3A0eVdOeGZDaHgtSUt0SWdmSDljS01KNWJzRmw2amFCWmc4bG1MOFZtVzhlZTlxMEk1bVo4VHVKQVZEd09QeG45Qm42VV9jeXZQODNMZm1tcko4Ql9uRGVsNlhYWFRydmsyMFFhTFNRZVpYZW12TDl3Ym5jNHF3cDBwWDFaYlBnN1ZrT1lnU2c?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-11-06T04:51:08.000Z"
+    },
+    {
+      "title": "Air pollution linked to over 2 million deaths in India in 2023: FICCI-EY report",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRUJIVkEyX1c5ZVFwOVl3Mmw5RWdwZzRJR1U2Z1RjZHJsdEJVNktNVnFOWVlua0xObGdxMHh2RlhLSDdvdjYzYjlmNFFFYnVKS3JGdDZac3JVTTdzbnhNc1FZbHFST1RWYVNJb3ozS1dSeHluQnhXSGJGb0M2cmRlYzBwRUNxbUU2V1A0UzMwdnFmYVpxQ1QtVnIzLUlFSUZ0NllZYjd5dUt0VWdYaXA3VFB3?oc=5",
+      "source": "Connected to India",
+      "date": "2026-11-06T04:33:31.000Z"
+    },
+    {
+      "title": "Cyclone Murasu Hits TN Fishermen; NC Faces Dissent; IAF Hands Over Land - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWlhVzdyYW1mcE1tcXA4UnpQeVM2UWVEZVRzV29YY1d2cml1bmVSYmVEWWctRC1mMnV3cTBSdEdRNjRuRGZvNXFZRzNaZzF6d3l4Q2Y3UXRTc1Q3MjhlYmhYMjc3M2lnUmJBT195dkxfcUVHVE40dVlmZXBRWDFELUJJRlUwTVdGajA4QU82SDFjc2hsWWxudkxubWRQMVJydnByVS1rTlhDdDNlMGtHdXBOVzNPV0VzZHFMdWN5akUxa0hCaUt6dnVrMNIB0AFBVV95cUxNRHhPWGQtclhNN3JXQmV6eS1zWVpYSXdGMVRMNjA3T0RMVThZbWcydk9ZQnNJQ1FuR3Zfd09CQ01CTll2VUd6d3JTTExaNHhKSmFPU24wWmp2bC1VNkVHRXV3ZkVxQlZsX0d4QUo1Y2Nta1V6Ny1MN3VTbGZtWmw0S2VtamtZSXhxLVJSNjZTeTI0R2l1TXJiMUNQQW1jWGQxNVk3V3h0cUZ6ZTItTndJMHkwckxWdXFJNnA5aG9tRWRrNW1lZTRiN2FDa1ktWHVY?oc=5",
+      "source": "India Today",
+      "date": "2026-11-06T04:09:14.000Z"
+    },
+    {
+      "title": "Electricity supply restored to 29 lakh consumers in cyclone-affected areas in Andhra | India News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVDNhLWlVaW5pUVhRZXhISThydm5LTVdNMXdJQkFiTWoza3JkQzZYd20zaUpWQzBPdmVCb0FmZFhUdWRmckktMUhKejJmZGpMV0lVbnB5LTlDYUkyT2ZacnpPNFp4TkhLa29SV0NiTkhraXVjTGVWajhYeEdvVGdwNmlFVW1lTnJ2bVZuelU4aVBjUlpvall1T01JTDB2Z0JCb3lJc0pBdWV0Ujc2MWlzdHd2NzdPSlg1OVBISmJBV1A3aEVKaENYc2QwOS00bXI1bDl1d1BPYkl6TW5maHJyONIB5gFBVV95cUxNdWRYMlQyMkJBamJ1MkdrWnNRd0czRDE1RTVkaldKUzc2VzBkeGM5dU9IQzZFM0pVRmxqY0MxRlM2OG5acy0zVjF1bW9WaTJSVlRiamVxSk1ya1llTVZpa2d0Q216dzh2eVYwekF4MHVoVG9xQmNCNUQwX0NfRTg5SGxNSGY1SjJJZV9uZFVkSGxOVDNFVFlDeDlzNWFOLWthaGVleXVtc3RicUYxbFM0NU14cnF6amFDME5FamYyUzBWZ2xuNWZ5SHFOVWl0UkpRbWJTUWZMUTVaU1Nfd1hjS3JfVzJDUQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-11-06T04:00:56.000Z"
+    },
+    {
+      "title": "Global Summit to focus on tech, climate and defence in Hyderabad",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZENVd1hEY2dOU3kzVUEyQm5FWl93SFVIck5qOW4wNW1CTmhPZlIxUGgwM2Njam5BSWlHZ1FIOGhsWlNtbVQ2RU43WWJBcjN6U3puUHNMOGlsWXV1eTBzQkR5U0dncWt3bkdIS2JxVWxxc1pia25YVVJtRWtvM0RlcmdPdHY1N2xRcWRZM0gtQXkyNzBXN0lQUDhXbllzSHNWYTA4WmNBTC1BaHQ1b3lxR05Cd24tRmIzN0hRX09ub0FUY0XSAdABQVVfeXFMTXRBWmFCMFdDVFZPMmZ4TGo5Nm9PMGgtQ3NxZmFFaFJycUJHUk5SMXMzbGF4bF92ME5KWTZpREQ2TDNaTzVRUEdPZjBXVjZwbm5ndFZQSGpEYlZidEptTk1uOGE4b2VDQWxBWDZDVzhpV18wUEE1UXBzS2NSUUNOaVZRNVJMSndxUURKa0Q5bGFSRnZFTkxLVm5VZW5ielB0RWRyTk5ZNDZCVHhUZ1J3YnNKckstZmFvZ0g3WFRKblNuaGxxT1ZEWHZqRnVlWVBPZw?oc=5",
+      "source": "The New Indian Express",
+      "date": "2026-11-06T03:51:06.000Z"
+    },
+    {
+      "title": "Cyclone Murasu: 4 Kasimedu Fishermen Dead, 5 Missing, Tamil Nadu Orders Inquiry - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWxpZ0NXM2xxR1pkQ1QxNnU1UkpaMkJ2cTF2OExaTzdueDVNX1Itb2Rpa0N0S2UwLWp4dExnVUFJeHBmOFI2RnZwREFyMEFnU3BrUVQtbXVHcGcxRVJzTzQtREdDRW9vLXB2SzZtaGRCellUbkhqM3pMcXU5R3JIX2M0OFl3Zk44cElqNkdfd296NGNYQWhGOERxMEp3ZlFfZlQtSlRjWkM1ajVYZHltSlg3MFBGMFhyNjRPQV9QMEp1RzVkUFVOYlhndnI4ZjBySHdKcdIB2gFBVV95cUxQR3FSUm9IdmoyQ0I2LTZIMENIOThUVGp5c2NUdV96ck00N2lqV1lXWDVGVFFfMEVhcnpoLWZGcWJqc2p3TWRyeWpGbVpSeTJXXzVHQ21Sak9panNkNFVyNGVMQlFFUWQ0R0ppSW92UTFObUVvNWZMMWpUN3NuZW5UT1ptVUpYYnlERUtILWJ2S1lFRUpvMndSWVRaYzVFaDRfaEU2d3ZKcmhGTHBCOEZwdlhuaVB5R2d5WlhmM2x1dlIwcjM5NXFDLUU0N2llckZoeDgwUzNlM1JWQQ?oc=5",
+      "source": "India Today",
+      "date": "2026-11-06T03:38:19.000Z"
+    },
+    {
+      "title": "Air Pollution Costs India Up To 9.5% Of GDP, 2 Million Deaths Linked: New Report Calls For Health-Led Action",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb09Ycm5QbERDTndvR2lGWFB0UzFUSGRicHNxT01WQ09GLU8xVy1oWVp5cEpHcHhhazVrOWxLQ3FCbXM3RU5oX3h5Qk9QRVRzWlRvcjhwNmtoU19VYm5wa2wtbTVfRktHQ0w3aE5OTUJjQjAxeG5KMGQ0S0tMa3hic1FzTjNCeUVMT1dKeTN6SUhtcEdxMDBaeVR2cXY2TFVGaF9rM2VxTmc5MTZqMjhzSmYyZEtQeUtIMmRtX2FYNHRGWkF2SUFJV2RnbTg2TWxaWklRSXpmNk9zUlZmVFRFcXdVcnhFaTZDZzc0UnJB?oc=5",
+      "source": "NDTV",
+      "date": "2026-11-06T03:29:51.000Z"
+    },
+    {
+      "title": "Earthquake of magnitude 5.0 jolts China's Xinjiang region",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ1dmT3NqWTdBa19Ld3F3S3dzY3M2SmVLazdRS2FTczRHMTJ1R3VrMFA2bm1Ha3lMc2xNUE1IdU0zS2Y1bEptT0R3djRYbXNzWTA5MkJpcEw3VXdZSEIzX2VBS1FkRkxoRjlHSllsd0RUaF8xR1pROFlSWjNTeU81SF9YSmpjRTVTRWwxTnZaVEhkdUp3SjhtbGxQRGs2dUZqOWF1RnhSeGRLTHJ2YkZNZU1fbjNNTmxRdXpScUdRdDZhdXUyVDJTNVdB0gHPAUFVX3lxTE9ISVM5c1Npd2cwV2RQQjFDeTNwQ2FZNEozTkdXZzZCWmdkWU4xOUpDcHBxMWphTGVpWmFrdl9TUmxubllFYUVrMXdQaTFOakpZTzlwb3QzYTBmQXRuTG9HLWV5U21aN1hLblFKbGVidjYxRFBWTkZTMk95aFM5UVdvNDFWMzBxTTlPUXYySWNBbTV1RW90XzZBM0ZPWERxYndBdUJ1QUZRcm12Z3ktTnN2dUxYdmJXdjZlMEhhXzA0MGkzQW5QVGhudXBZanlyMA?oc=5",
+      "source": "The Times of India",
+      "date": "2026-11-06T03:24:00.000Z"
+    },
+    {
+      "title": "IIT Kanpur Hosts Summit on Climate Resilience",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOME5iektuQzA5V2hvRTByWEJOY3pIbzdXNkEyajhkcVdDQXNmb1M4TWJ0Z3dlUmVZMGJ0ZURkVEplZ3pNWVpYWnR6c3paOVRTMGRuNUFjWUwySU5ubmUyZmtkdzFfWkdSOEtRSVdRcDZhYmpmVDBuX200M0FWOXRFV3VtTHlwczJEYWctTjV2RW81V24zRW9TQ0FCNHRsa1lBR1JVUGo0T0dtdlp6bW1xM2IxWGF5dVQ3dWZPamdaYmRMVWRWVktPTTNkV2Vvdw?oc=5",
+      "source": "Passionate In Marketing",
+      "date": "2026-11-06T02:38:37.000Z"
+    },
+    {
+      "title": "Delhi air pollution: AQI remains above 350 for fourth day, worse air expected on Diwali weekend; Check foreca",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVHhSMVJFbjdHa1ZMVU10NTFXeVJqT0F5SjlEeW4xM256NVFjbXFTdzVET1NjMHp0VWRpa3dFRUhuaTBlRW96cmVTMjJKblVHQVBLVWZzazd4Z3FSX1FNcGpiWDFBYmJCRzJJX0txUWxueTluUTJLNWcybE1STEVKTWR6Z05QbTJGd09DVlJUam1IX09tQXotdnpDbGYwak5iamxpalNiQjhNaml6cnpZb2xoVjFjM3R6NExKUWpVWlBIMDJGdXRvQlVQLVl1WmtUeE5MS3VRZGpyYlhaQTRiOWxmMUJfMXcwT1F6dENteEE2NFd2S2ZBeXZBLWVQbjY4V1FzclAyQdIBjAJBVV95cUxOdGQ3V1h0Qm9yRk1ubl9WbEw5RTJZNDN1dVVPbk1TMmdIb09yWXlCTEVQOVh4aTBjTTV0R2M0RDRlZlR5RUFDSms4Mms0dGd1Z0hEdmNrcGZqbTJvQ1NjUXJONURmbldhU2xNQ0RTazB3TE9jVnEtRm5aQ3lVZ3haTDFiRHVYU1J2NFNNOEk2NkxNbnFRUERMZHI1MlhJVEhWaUhYSkI1ODJiZjV3Nmx4VWtLOVVzZGpLU0RrMVJaZlQwOGl0dnZhZGN4dE5saFFXRzNieEFVM2xtazh0ZWtob0k2TUdXdzJSQ3hQRndINmo4cm1DUWRMcnVQNnVKRk4xekpOWURNeW1iSk55?oc=5",
+      "source": "India.com",
+      "date": "2026-11-06T02:37:25.000Z"
+    },
+    {
+      "title": "Cyclone Murasu: Bodies of four fishermen recovered in India",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDctdm9NQkREOUhUZG5FaC1iQXUyVndNWklTOFJfRDdyZDluRV9kSjdqSXliWklzeE43RzFiMmd5QkcwMl9USDczT09zb25EOXczSVJocU8yZHJNYnlUa0R5MWZXWjdwTDJfamJOOW95aW5iWmlSblVQQ2pMR1IyYlhxdlR5TmZiYlA1Z3Ric2FhaWEtNHI3Z0s1N0dMQ1Na?oc=5",
+      "source": "United News of Bangladesh",
+      "date": "2026-11-06T01:52:30.000Z"
+    },
     {
       "title": "3 Fishermen Found Dead After Cyclone Murasu, Anger Erupts In Chennai's Kasimedu",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2ZsVWZCdmlKQTdiLVFoSDg4eUhWU3dKckNJMkJlRlVkdjNsdzNNQ29rYWQyb2NRSU1FV1hsWURhNTcxZTBUamxpZVdlMEJSRFhKRHBINml5WVUzaWRnWU45NnltUFdoRHByOVFaVExSLUh4Wl9jOFpkOXQ1MG5rcFhpRzdZbkUtMFpUUzlrNGNPc19BNHBBU3VSdG53N1JSOVVLazNmUExNdDUyZDRvTDV5X1M3X0tOQ1HSAcIBQVVfeXFMTnJJNW9VZ3VvclFJQ1BMaXlwaG5WeGh2cXZfSVZmakpybGtKa3pCRUxjRi1fcGlOc0VVQnBBV3ctVV9zb1ZZcTRyejVnWnZDR1U4LVJQWHM2SkNYZ2FMaW1wVTJVX3BXNWszMUNDUVFaeEFIZzlVWGFkeTBOeXpMRGJCZnU2eWUtVWYtU3FFX0ZWbWo1cFNxckNXY29PMURHZEFFb2wtWDRBRkJvZUNrblJYWWJQR0dSYWd0ckl3aWthLWc?oc=5",
@@ -564,12 +660,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd2hpc0IwR3UxYXB0Q1B5d2xlbGZnSHhrT0RKQ2NXVjhGOXk5dWY3SHpIRl9kYjVFQk5VQlZwckFFY2FRVmNKZE8xTHVSZmQ3dm9pYnlVZWlpOUlBN2Z4b1pRck9kc2d5UlotTDFSZmxVMGFlNUxkQ0xJcW5PdGxWQXpxQmRVSFJpSVZjZnVsd2J4cWdqV29JVDdJUF9leEFuNUl3VGYwTld4elBjM2RIRUd5UGFXenlKdzZGeGVuLUtXNXJEN3dSV3JBUVdPTDZYb2lN0gHbAUFVX3lxTE1FeDViOHNYbE5KYVBQUHNWbDF4cHM5NDh3V3M0WkxiYTAtTVJuN2NpYUhjRjNHbkhEcHg1VnZ6WDRFbmR6eGlua3d2UHBhbHFtZzBfWVpWc2RIMmhpdzVWZ0trYjcyOENjUVZmQmluM0RCcDZXUENzeEszc2Z5M3RTTWRHMVNFT2JTd3pYNE5qM01zdXZVazRjY0FpbmZMWThabDJ4cDJSVTliLUJoMWpveExKOTNyNWxOOEpGVFBHaHZjSXdyZi11TEpYZkdWUmUyUVNyMy1fLUJlcw?oc=5",
       "source": "NDTV Profit",
       "date": "2026-11-05T17:59:41.000Z"
-    },
-    {
-      "title": "Opinion: When one cyclone follows another — gaps in India’s coastal preparedness",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVERfZUhTSGNKTmNVTWxMS1ZBOVp0TjJPekd2Y0FsajJ1aFdubW1OZ2dlNnUyaTRNcHVvYVlWRVR1MURpUmRNOWY5MFVUWC1oTVhwNjIyTWpUZlFySmlPeWlnRzFIUHcwUUo2TGxNWHlZWkxTUUxmbTBOMm05V0I2c2NUVWU3RmpUdEUtMndHQk1NSE1DaGRVMHhFcTNKM1dOY2ZLSGZn?oc=5",
-      "source": "Telangana Today",
-      "date": "2026-11-05T17:42:39.000Z"
     },
     {
       "title": "India needs health-led air pollution strategy, says FICCI-EY report",
@@ -636,96 +726,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSTN5S3BnMEFIS3pVaElPd19tSHZ1TEdteFlZbTZtMjVXYkZIVlZhNW1rcVk0YjBjYTlqWXpmR05YMWJaNm9OMG9jSkl2SEt0d3JxQkw0dGdfMUMzSTBKbFNkVXRaU3FpV2tEdW9SRmRUeDM1YjBRNlhweGNjeDA0ZGRSTzR5MVA1QWQ1Y0N1V1BsdHZLd1RVako0QjFWZzNmRUJ5dlJ5N1JzNGI2UHlHMHNjT2RVLWRYQ2ladEl1OTNNOS1ERXV2eThUZXFsVE5oY0pSMnhuWFpseHhDYnfSAeMBQVVfeXFMT3hlblN6X0tBNkVNSWdYVnNrcTF3UHRHQWEzZ2ZBM2xHNkxaMVBRMzlWT3ZEYkJJUkFOWTdlX0U2Ykg2QnVaejdQd05RdWgyVWhlZ1YzUXl6Wm1SczNCbG1TQ2pXREQtSENJcWhtbHc0dzhVOHluTklrS01pcnhwdjhKQmVPbXJnRzZDQVlSTFhVVG81UVUxalFlVEpGSGRRRk8tT0o0a0ZEWDFwNEVLbmNzQkcxcldRODU1c1NhaHNJb3lDMjdmTmZ6U2dIaUtNa1VNMHpoOU1VM3Fka0dPTExOZEU?oc=5",
       "source": "TheWire.in",
       "date": "2026-11-05T13:21:49.000Z"
-    },
-    {
-      "title": "CPI flags landslide threat in Assam’s Ledo, says coal mining waste puts 60 families at risk",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNFRxWE4yUzFlRjEyelh2QWRtazNBSlFUZ1hXUElmQktCMlhZTTRqalhDV3hrSGhnSmVxRVRnNkRhQWxOS21LNWI4WEdmSXNwdUo0UC15ZnFoakwtV1FKazdlT29pYk1iTGtFNTFqSzZvUVZQNmVvdDExRGhTQjhUckVCMW0tRmUySUpwRTZMMHNrZXRERFd5UGl1b0FPREJIVHdCWDBoWW14WnlyazFBZmN2SUJoMlR3RFpuUU8zX2xZekV3eGZqSDNVUHl4MTJrY1I4QkJ2aWxCOGNXY005TE5n0gHnAUFVX3lxTE5VTmt6aHhlVVVVLVRCemZjZEdfeVlZQ0JXbE1KajBYOVZIT0JxUjNzcjlPRXdocGFZUDd5VGdJeXNfRVBxc3pYSTZFMmVwbW9jc254TjhnRENUNi1LeURzUWp3WjJMb0d5ZENhV29zSXlBWGtLLVpXeDN5cE8zMnpLM0w5eHF1bk0tN3I1RW05b1hYNy1wR3ZEd1JIUndJV21uTHpRVDFXb3FuWXIyOW5wcEF6LVdSdjVkUUs1Uk9SOWVxS1prYTN4UzY5YjloVS1rS295T1dIYkhhc0EtWFdBakVNOFFCOA?oc=5",
-      "source": "India Today NE",
-      "date": "2026-11-05T13:13:46.000Z"
-    },
-    {
-      "title": "Odisha Demands Rs 2,526 Cr As Central Assistance Over Cyclone, Floods In Southern Districts",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUENSY2NOMVg3a2RCbm1udjhaUkdyaC1CTl92LXhvVjZXdEtya1lBekRIem1iTDFCNXBvZkVwek1XNnFDY3BCbWQtbWFaaWs0YWhJWUFqeTVMY3J2alNzdENMUjMyVGQ4VE1TRjBkeElka21PX3BJLUpBU25DSmNyRGp6Y0phVkNZa0Rtckx5S0ZlSjVtQ0JCTHVhdHhSMGpPOGpGZ0NWdkRNei1yblI5d0ZGMlF2YWZjVzFubXlVTElDSXUyVUJYenR30gHXAUFVX3lxTE56d2gwT2w2VzJpanJ3SXVhSmhCWWpWaXFiRlV1VDRIQlVvV2tqOWd4bkNnWk9UaGlLbVNCNTM0bUJpOUhFNF9HZmtIWktOMkM1dWo4ZnpfZzFHbUV6M1hmWTFtR2JTV004c0FOMXJSbjFjUDgzalltck1ta1lmNUxfcnIzelJVbHBmRk56NHQwYjQxTi1aQnB1czFhWE5VWkIxazh3ODg0bllSMDF6M0dxTXlUVWlzenNhdGJLVkNNYXE5NHhTbTR6eHphMjcydGFlQ3VCc2Zn?oc=5",
-      "source": "Outlook India",
-      "date": "2026-11-05T12:28:18.000Z"
-    },
-    {
-      "title": "Pollution Claims 4 Lives Every Minute In India: The Staggering Human And Economic Cost",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMndpN3pKbHJhcU45dU1BTnpGSUdSSFdydEpuZG40QkxCdnF5enpENXdFZzZjY1lLWk9VY291SE9NekR1OG4yUEwwSWVBYlk0SjVBbWdSZ3B6a01aeHdYanVHeVdzTGROdnZqdllVYVdKT3EtOFBCVlBGZVQ2QjRkSmVlNUR2d2VRUDRMZDBvZjRRWHVtMHJTcGxHOUlobW5QcEhTd3BiZ2NUOEVnV2NyWlUta19LY1p3ZFVvQ21aQ1M0bGdM0gHMAUFVX3lxTE5raDBnYVpQNmxjVE13SS1jTDBmTzlzVU44cWRhSUJzSG9VbWdhRjlKQTJEVXhmRzJoUmVKbVluZlM4dlBVNk5taF91STdFcFQ4WW5Ra3dkYk5LdWEwMmpRSk9McncwdktwX0x2ckVQOHNSTUtsakRKZUlBZ3pnNXpLTXh5c3VHSVJ4cHkwTGZTTnJ4c3NBWmpSNDRUdzZOWFdPVU5FcHl4elNhMThoNTVGTFp1WjJYeU51SGUzc2RzWjRRb0VDZDh2bmkyaw?oc=5",
-      "source": "NDTV",
-      "date": "2026-11-05T12:14:03.000Z"
-    },
-    {
-      "title": "OECD Model Finds India Could Gain from Carbon Pricing, but Climate Policy Abroad Also Carries Risks",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2JqNXJoU3BzbjN2cG45a05EOWh4bFFkWm5SbHpvbUxFaEFuMlViNGR0dEVaTkczSjgzWHBlM1J2ZkVDTE5hZnFMcUdySnR2VEJUNUtzaHB6eEEweDNCdy1BR0dGcUpwTDN0NUlPQWJkanphbGlNWlhqc3F5RXhrSGQyQlpJbW9mY2NSeThvaUNndGtGZGpnU0l3Y3lGY05UVWkybEQ3Slo0ZEpDUHJfS1Izb1hfUzRyaHVDazhub2JfcGc2?oc=5",
-      "source": "The Policy Edge",
-      "date": "2026-11-05T11:17:49.000Z"
-    },
-    {
-      "title": "Air pollution costs India up to 9.5% of GDP annually, FICCI-EY report flags productivity losses",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQUVrUVptVXJKS3dYTjhiTjJKOTNHNndpQkVYdjZkOGtzUkVxb0RrcVlFNEU5eEtBaF9qekpCazhCV1NFT2NjUjFvdGNhWldneDY4OHYya3RtN2FOa1NsaGw5NjNwdG94MHhRUTlBWGZ4WURNRGxTcXFpMUN0MllBQTFYQkVEOGdBNFE1eUdUSk5vYV9keG5IREdibWJVUGZQSUtJZ1lQd1BxVkh6VHA5S2lRY1ZKRWFxN1pWSUg3YmlCb01tTWMyYXl6c3N0NW9hSHNPVHltcHI0Z9IB5wFBVV95cUxNbmtNWFFOV0tZYTZiZE1wbG95VTJnZEtweHJJd0NfWGJhTWJEWlJkRGFJcm91NGVhVko2cWp3SXBYNXN0ZnNkQWpQOUtxV0ctbElpYWVvazVHUkh0bVJaMW5GZlFMVURCMDNhWndDb3VjWHFrbVEtRWRtSjkyX2J5d1E2WXRFdm02clEteDlSTnlmYjlkVkhaSEY5cGdKejM4MXNGdmxleWE4QXg4WTRPUGVjaElaUDVLYVdpRVhUUkUyWUM5a1oyUXVzanhMakNfWk5ZTlhSU3hKSC1kX3Ntb1ljSERXUms?oc=5",
-      "source": "Fortune India",
-      "date": "2026-11-05T11:17:33.000Z"
-    },
-    {
-      "title": "Preterm births in India: How climate change is driving early deliveries",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkU3cHc5SWlZX1Zfa0xvSkpQd1FscTZPSHdVampDVEs0eGNLVjdKblhjQWlQSkQ2bTcxS0RMaEZ1d082dWNNb0paZWRGbU9MSFEwZk1nTjd2VTZzWHpvLUJUTklrWGF3MG5aWjBkT21JUm9SY1pMQzhXdlJNcU9SaTZ2clF0eVVoRW9FUEVjOW1MVlpURklUZl9Hd2c1bkVWRi01a3VncWvSAbYBQVVfeXFMT3dhMGswWHpXZm85S1RVSFl2RVlzaFE3RndVXzgtTnpIVWJRWEdGeEhkbndzOTZjN0VXOHdoMGVlX3FZSk9XUU1GbGJtZUN6V3QtanFWeGV1QVQxczd6a1dqWXQtMWY2Y1RIaW1kcGRSaVRrZUs1WFhKZEk4eU8yQUtCdlRySGNyZllud0R5SmdybGVvbUJCMk8tendVejM3Tk5aRmZRUFpoZWJ0NWt6WmNKcjVfSlE?oc=5",
-      "source": "The News Minute",
-      "date": "2026-11-05T11:08:20.000Z"
-    },
-    {
-      "title": "Delhi Conducts Two Cloud Seeding Trials to Tackle Severe Air Pollution - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2ZzNkxLNVJuY0NsVVZtc1cyOG5tM1R5X1Z2M3pYaWNNY0xwelZvbXJWY1BnS3psM3kwMkVOakVxNkZNcjJUQ05hSVBzYjM1LWtXUmVMZkFVbndWampIaTM1TmJwOGc3ekN5eU1UTXVEQ2lCUG1ieHVVTGNybWUzRGFsQW1yZ3I1ZExyeFZxTzFWdUNENm4zdUc2YVlNMWR6cGZ4WUZJQmVZMS1OTWVUMUJLUjFlN3JJVlJHbTZDQ19OM1hYTTkwR3NEeHFWWk92YlI2ODdTRlBCeVdLT2oxZtIB0gFBVV95cUxOWTJMdGtwVXQwbTVaVTNBQnE5LTVvTTJTVnp5RGRuZ0x2d1ZINzJiQVQ4eHRoY1Y3Y0xpWVpNU3ZQWVFpRFB4MFRQWHJ0M01IVklCTTVNUVlRMXNCNE1WNTdMeUZ1S0JYR1JsOFVETG1lUy16Z1hDRGdYLVBJWnBQUjVDLWdlMTlXNF9WOGMzNUlzZC1kUU5BaDQycmxsSU1wMHBBV1FwVVREV0taOUdnRUpkcFBDd0xsNnJvdWFPNllSQjNRcmEwWG5iQThvdWJJc2c?oc=5",
-      "source": "India Today",
-      "date": "2026-11-05T10:58:11.000Z"
-    },
-    {
-      "title": "El Niño Favors Quieter Southwest Indian Ocean Cyclone Season",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHdJT28xWVBfZU43bTh4dUlIQWt5WFk3R2VZYU1TUXFIaHZrc3FFT09CeXJpZVJfeXVWWWpTbFAwQ3hvUk1ZZHBZTWtIeXZxRDV0ekVNUEpBMV9TWW1xLU1nZzduQzRzZjNUYm4yWUVMbUp6aEZwMVNFZXVDWkJEZXl0dEhwWFpB?oc=5",
-      "source": "Mirage News",
-      "date": "2026-11-05T10:56:00.000Z"
-    },
-    {
-      "title": "Climate change increased tropical Cyclone Arnab’s damage by 33 per cent: Study",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDVfNU1laC10dzNEeVZua2IwV19DODVsVjczaWtQQ2hGclVIOVFBS0Fnell5S1ZoRGNPQ3VPdXJPUnBQekpHSHlEbk5QaWd4ZjEtUE1YZDFfeEpqWHNlcUgwZmNZRjRDY3BWS0ZMckt3OEh3WUQyQzlobXF6VUpwMG9iZUFxNnNuUEZqTXZuRm5mNTA4QXZ3c2laOWZ6bDdQVUk3ZExLNmN0ZHlUeE5kcGFuV1BSS0hGb3BZVXJjdEZBZE5saUHSAdMBQVVfeXFMTjZ2UkJxYnU2OVdIeVhEZ1Fhby1IQnNlMDRRYmp2UnNTalBlWV9ZYUVMb2JsMGctT3dqTXlPQjlXOXRuZEtLdVVQVER2UHZtUHdGeWE2dUtCWkl3ZlAxQUJKWlZRRy1vVFhmdEVaSGFpLXhMdDdvd1pYR2dndUZGUkd0bV9VRnF6V1FCd1NuQ1dZTVNhRHIzZFJDbkdvVmlaM2hyNnBLWUVUNmhvTXhyQloyLWRSdVZPbHAzaXNheWFtc2YzUTBsckFTczJudnAwVVYwcw?oc=5",
-      "source": "The New Indian Express",
-      "date": "2026-11-05T10:00:09.000Z"
-    },
-    {
-      "title": "Four Tamil Nadu fishermen found dead after Cyclone Murasu boat capsize",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcll1TkxuOWlRV0gyWHdVY09sMHFXODVSeWljanBhYVJrQ3pBMWc2bzE2TXZ1Y0JseHBXaDRXcmdTejlic29KZl9IRnRCODFmLUxia19DX1MwbnpSNTl4WHFyZS1GMGFiTUhyVHB0Vm9PRFVJNVhHTEJfbE03a1JTUGFtMG9LaGx5NmthZWVDVHMtVUdtMTBiSGRZVVlMa2NEdDlkalYtM295QTZPY3RMRFV2RFF5T3lrV2JsSHdrclBmckdBZF95U1UyQUVuZ9IB0wFBVV95cUxNMl94dEdUMHdReGZCQ2RzUm5VekVPRUV5cEM5dzBCTlYxN1BaeFY2dlAta3FYYW00RkpUVkRFb1pneGNod3lnSWVHUzlDVlNLeEZkRDA1Q0RIeUpkZGE4RFBaeW9vS2x5OUp6QWpSTUVjYUhJNDJHLWhHLWRTSmFneUg0Y1ozUnpDME9zRDh3ZDd3WTdKQUZYTzYxWUpDd0RrX0pDWmExMmRMWWl3QzNQcjRrWU5ObFliUXBKdXp6eUhPcnVjLXdDM1Q3YzZ3cHdOS1BZ?oc=5",
-      "source": "India Today",
-      "date": "2026-11-05T08:54:22.000Z"
-    },
-    {
-      "title": "Cyclone Murasu impact subsides across Andhra | India News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOG9pZy1GU243ZncxS2wwcEd0WnNuaXFsZS02TXcyRE5SLVB4WUc2d3RZMTFPaXFPbjlxejVYdGdRaDlDX1l6RXJIMnJfcG9Qb1A5eEtBb0Fpc1gyejJzV0dZY3F5YVpMUzhkQVMta1NNMUFsRG9JOFF6cWRvNVdaLS1OY0xIbUViU2dCVXl5ZEc3azNBNi1NM1hTdTM1N1ZnQ1lycWhWdG95T0nSAbABQVVfeXFMUFZPdFpzdlAtWjV2a3Y3Y3NGUHJic3dRdHQ0clFUeVVOYUo5Sl84LW5WdGpvSWVPaEYybUlFV05fMHpiWnB3QXItaWlEZmhNTjR3SXZ4WGUza3ZDM3ZwYkRHckRyTjBRdHROd1VnZVdnaVIxSkZkSGxNSVNoN0ViZGhTQllfVGhZbFNKNk45U0tnVENMWGhNUmNUMVJIV0VLa0tlWHdZdzVsUlpIZVFZeHI?oc=5",
-      "source": "Hindustan Times",
-      "date": "2026-11-05T08:43:22.000Z"
-    },
-    {
-      "title": "Cyclone Murasu kills 2, damages 312 houses in India's Andhra Pradesh",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTRxUThqd0l5VVBTem9ERXFjQXFGWmxlZ1JxOGFDNUtycXZHUTRreGRGZkpETGstZTlLN1duWURoXzhvZE9YNTdBLVV5ek1GT1RUYzlhd0RMd2JscURwdW5xWkMzZjAwYm0wc3FtZHNXa2VtUFp2clA4cGJKbUMxNTdUT0xHTEd2b0hnYXdR?oc=5",
-      "source": "Myanmar Digital News",
-      "date": "2026-11-05T08:42:57.000Z"
-    },
-    {
-      "title": "From stubble to power: How India can tap the potential of its surplus biomass residue",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHhFc3A0V1pMVmlNNkR0T3NqOEsxaC1FZFpGaEFoYVFfWDBVajN6dGp0aXdCclRSd2FqRUdNTy0tV2M1UGxXNGJVclN3Uldwb1V3WW1zd1RaTG9EYzBzSzF6V0NkaHBKQUNhaGJPLWd5a0t1QlByWlRSSXJnZk5OY3pqYmh3UE9rcFNZZmYtQmprRlJNMDMza3l1T0lZSjRxbDIzN1d6M1JwYTJscXhpNjFpZjFTbnZXMGdHTFgxWHp4TWp5Y1HSAdMBQVVfeXFMT1c1aDlEWWhkd1U5NV95WGtUMzBDYzU3ZERNRUZMTzBROHhEdDFmS3d1Q2hmc3B2SjRKLW1QNFhCeXBKT25BMHNNTWxFa2ZVX2tPV3F5MGRxVUlNalFQdzYyZTMtcmNrdjUxUWxtTHA5ZmpsUE5wN0hsbFoyemM3S2lEa2FjYUlMUlpPUG9mU2tiNnI5bVJ5RnNCQVhVakVOYjlOTkt4eGUyaWZseXpWdmJwenNTbkNCcjFlUmdlaDdCWEZsN3NaVTJYcURTcjZRUHczZw?oc=5",
-      "source": "Down To Earth",
-      "date": "2026-11-05T08:39:15.000Z"
-    },
-    {
-      "title": "World Landslide Forum 2026: 75+ countries to gather in India; Check exact date, venue, theme and what to...",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYkdJUEs3eWIyaUFORUdZQWlRdm9idmM2WXFiYm1PWG5GSGVfWUo1VXgyNU9PRlk3bVp3NC04bER1RTJlMnFhRUlLTVhmZTJtMHZhM241MEQ2c3JIWm9ZNXZ2MXZ4Q3hrNFJZaU1vU2RKbTFzTTRDWHlVVDlsM2NJcDg1QU16eHZmWlUwemhCNDd0RmVJY2YtV09kTGQtbl9KVzVMeDFocTZlZGVDMVdhU3VpQ2tHTzc0QnlhenotcW5XTDRpblJpd2VOVVhEV3VxaGJ0c2M2UHNzYlBlc0xfMWVsUHVRTFh5a2xQWTVxWFNyajQ1MXZCONIB_gFBVV95cUxQYXJwaDdka012eTRPMHpTOWxiYU5EbG1fZWZXSkRKM0FSUjNCWG15LS0xRFhkb2UzczFiZGVDYkFBUjZ3aS12LTNEU3BaOWszdFA0aGdJdXF5SmhHR3ZaVXpZdHNnUURFSXBtbzQxbm81cUZPaGlLTkJJa1B4WmdzR1Z4QnlQMlVvc2lTOW56NWp2V2hIb2psSFhnUS0zVWxSdTU4N0p5Wl9ObGlVbVpuOGoxUW10bEdOYmFRbTdaclo5YklxSm1YUXFIX0g4WEYyc3hxU3B0UWZ1UmhLejJGbGlEd2tzQ1BqenMyVjVZd3JCSmZndUFTdjdYT3ppdw?oc=5",
-      "source": "Moneycontrol.com",
-      "date": "2026-11-05T08:21:12.000Z"
-    },
-    {
-      "title": "Rescuer Goes Missing Amid Cyclone Murasu-Led Heavy Rain In Telangana",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUmp6cjljNDZNQ09ZYVgwS005YlZjY1ZoVFc4RkZKQmVudDlHN2s0R1BCV2JnSnBsS2dFc1FUTTdmYXNkeFJ2YXlUckNULUJETmNCbzRDZmpMT2l1bTI2MDIwUWRoY096X09nSXFuN3YxQjRMNGNNcFM2Tl9Od053b3pCQ09PdFgxN2NqSnVwaVJON3dXMzdaaHA1ZUk4d2k5bXprLTdCWUNsQ2hHajJBY0w3RHV1ek5qc3YyZGZscUlmVklhSVp0WndrVE1nTUJ0dzZQZWFn0gHeAUFVX3lxTE83VVpBUWZvY2k1dHg0ODduZ3paNnA1TXJRaTN0NWYzSUxQc256aUxYT2o2dklrSms0UXZyTXUxNlljVTN6VHJMakpUMjBEQmk4Ym5JclBBRDBkV2JrOFZaU0ZzbkU4MnBJMjhLNEhucDBXM1VHZnVMMmJndG9KX3puMGhubWJVZXVZNldxOG9oUXBHZzcwY1VjNGRaaEhEUGdDc29vYkhkZEVDbEVDWkZlU2hlYzdnM0RFMS1WajdYX29vQlJFNVV5QlZNQlZ1cnVvNTdrNGJpOGI4M1Y0UQ?oc=5",
-      "source": "NDTV",
-      "date": "2026-11-05T08:01:03.000Z"
     }
   ]
 }
