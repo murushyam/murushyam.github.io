@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { lite } from '../lib/lite'
 import { SectionHead } from './SectionHead'
 
 const WeatherHub = lazy(() => import('./weather/WeatherHub'))
@@ -12,6 +13,7 @@ export function WeatherNewsGlobe() {
   const ref = useRef<HTMLElement>(null)
   const [near, setNear] = useState(false)
   useEffect(() => {
+    if (lite) return // lite version: the map (Leaflet + globe) loads only when asked
     const io = new IntersectionObserver(([e]) => e.isIntersecting && (setNear(true), io.disconnect()), { rootMargin: '900px 0px' })
     io.observe(ref.current!)
     return () => io.disconnect()
@@ -29,7 +31,13 @@ export function WeatherNewsGlobe() {
           <WeatherHub />
         </Suspense>
       ) : (
-        <div className="mt-10 h-[72svh] min-h-[460px] rounded-2xl border border-white/10 bg-white/[0.02]" />
+        <div className="mt-10 flex h-[72svh] min-h-[460px] items-center justify-center rounded-2xl border border-white/10 bg-white/[0.02]">
+          {lite && (
+            <button className="btn btn-primary" onClick={() => setNear(true)}>
+              Load live weather map
+            </button>
+          )}
+        </div>
       )}
     </section>
   )

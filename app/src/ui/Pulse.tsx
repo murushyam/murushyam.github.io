@@ -1,37 +1,17 @@
 import { type ReactNode, useCallback, useEffect, useRef, useState } from 'react'
 import { SITE } from '../lib/config'
-import { Disaster, fetchDisasters, fetchNewsLive, Kind, loadNewsFile, News, NewsItem, NewsKey, Window, WINDOWS } from '../lib/pulse'
+import { Disaster, fetchDisasters, fetchNewsLive, Kind, loadNewsFile, News, NewsKey, wikidata, Window, WINDOWS } from '../lib/pulse'
+import { ago, KIND, LEVEL, NewsList, PulseDashboard, Skeleton } from './PulseDashboard'
 
-/* Climate & Disaster Pulse — /?page=pulse. Seven panels side by side, scrolled horizontally:
-   three live news columns, then the highest-impact disasters this week / month / year / decade. */
+/* Climate & Disaster Pulse — /?page=pulse. An overview dashboard (world, India, the visitor's own
+   place) first; below it seven panels side by side, scrolled horizontally: three live news columns
+   and the highest-impact disasters this week / month / year / decade. */
 
-const NEWS_COLS: { id: NewsKey; label: string; sub: string }[] = [
+const NEWS_COLS: { id: Exclude<NewsKey, 'india'>; label: string; sub: string }[] = [
   { id: 'climate', label: 'Climate change', sub: 'Science, policy and extreme weather' },
   { id: 'economy', label: 'Climate economy', sub: 'Finance, losses, insurance and carbon markets' },
   { id: 'disaster', label: 'Disaster news', sub: 'Floods, cyclones, quakes, fires, heat' },
 ]
-
-const KIND: Record<Kind, { code: string; label: string }> = {
-  earthquake: { code: 'EQ', label: 'Earthquake' },
-  cyclone: { code: 'TC', label: 'Cyclone / storm' },
-  flood: { code: 'FL', label: 'Flood' },
-  drought: { code: 'DR', label: 'Drought' },
-  wildfire: { code: 'WF', label: 'Wildfire' },
-  volcano: { code: 'VO', label: 'Volcano' },
-  tsunami: { code: 'TS', label: 'Tsunami' },
-  landslide: { code: 'LS', label: 'Landslide' },
-  other: { code: '··', label: 'Other' },
-}
-const LEVEL: Record<Disaster['level'], string> = { red: '#ff5a4f', orange: '#ff9a3d', yellow: '#ffd25a', green: '#5fd68a', info: '#8fc6ff' }
-
-const ago = (iso: string | null) => {
-  if (!iso) return ''
-  const m = (Date.now() - Date.parse(iso)) / 60000
-  if (m < 60) return `${Math.max(1, Math.round(m))} min ago`
-  if (m < 48 * 60) return `${Math.round(m / 60)} h ago`
-  const d = m / 1440
-  return d < 60 ? `${Math.round(d)} days ago` : new Date(iso).toLocaleDateString([], { month: 'short', year: 'numeric' })
-}
 
 type DState = { items: Disaster[]; errors: string[]; loading: boolean; at?: number }
 
@@ -45,6 +25,8 @@ export function Pulse() {
     year: { items: [], errors: [], loading: true },
     decade: { items: [], errors: [], loading: true },
   })
+  const [indiaWd, setIndiaWd] = useState<Disaster[] | null>(null)
+  const [indiaWdBusy, setIndiaWdBusy] = useState(false)
   const [active, setActive] = useState(0)
   const rail = useRef<HTMLDivElement>(null)
 
@@ -56,35 +38,49 @@ export function Pulse() {
     setDis((d) => ({ ...d, [w]: { ...r, loading: false, at: Date.now() } }))
   }, [])
 
+  const newsRef = useRef(news)
+  newsRef.current = news
   const updateNews = useCallback(async (k: NewsKey) => {
     setNewsBusy((b) => ({ ...b, [k]: true }))
     setNewsErr((e) => ({ ...e, [k]: undefined }))
     try {
-      const prev = news?.[k] ?? []
-      const items = await fetchNewsLive(k, prev)
+      const items = await fetchNewsLive(k, newsRef.current?.[k] ?? [])
       setNews((n) => ({ ...(n ?? { climate: [], economy: [], disaster: [] }), [k]: items, fetchedAt: new Date().toISOString() }))
     } catch (e) {
       setNewsErr((x) => ({ ...x, [k]: `Live feed busy (${(e as Error).message}). Showing the last saved headlines.` }))
+      if (k === 'india') setNews((n) => (n && !n.india ? { ...n, india: [] } : n))
     } finally {
       setNewsBusy((b) => ({ ...b, [k]: false }))
     }
-  }, [news])
+  }, [])
+
+  const loadIndiaWd = useCallback(async (live: boolean) => {
+    setIndiaWdBusy(true)
+    try { setIndiaWd(await wikidata('india', live)) } catch { setIndiaWd((x) => x ?? []) } finally { setIndiaWdBusy(false) }
+  }, [])
+  const updateIndia = () => { loadIndiaWd(true); updateNews('india') }
 
   const updateAll = async () => {
+    loadIndiaWd(true)
     WINDOWS.forEach((w) => loadDisasters(w.id, true))
-    for (const c of NEWS_COLS) await updateNews(c.id) // one feed at a time: rss2json rate-limits bursts
+    for (const k of ['india', ...NEWS_COLS.map((c) => c.id)] as NewsKey[]) await updateNews(k) // one feed at a time: rss2json rate-limits bursts
   }
 
   useEffect(() => {
-    loadNewsFile().then((n) => n && setNews(n))
+    loadNewsFile().then((n) => {
+      if (n) setNews(n)
+      if (!n?.india) updateNews('india') // older saved file without the India feed
+    })
     WINDOWS.forEach((w) => loadDisasters(w.id))
-  }, [loadDisasters])
+    loadIndiaWd(false)
+  }, [loadDisasters, updateNews, loadIndiaWd])
 
-  /* horizontal scrolling: arrows, keys, wheel, active chip */
+  /* horizontal scrolling: arrows, keys, active chip */
   const panels = [...NEWS_COLS.map((c) => c.label), ...WINDOWS.map((w) => w.label)]
   const go = (i: number) => {
-    const el = rail.current?.children[Math.max(0, Math.min(panels.length - 1, i))] as HTMLElement | undefined
-    el?.scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' })
+    const r = rail.current
+    const el = r?.children[Math.max(0, Math.min(panels.length - 1, i))] as HTMLElement | undefined
+    if (r && el) r.scrollTo({ left: el.offsetLeft - r.offsetLeft - parseFloat(getComputedStyle(r).paddingLeft), behavior: 'smooth' })
   }
   useEffect(() => {
     const r = rail.current!
@@ -96,42 +92,29 @@ export function Pulse() {
       if (r.scrollLeft + r.clientWidth >= r.scrollWidth - 4) i = kids.length - 1
       setActive(i)
     }
-    const onWheel = (e: WheelEvent) => {
-      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return
-      const list = (e.target as HTMLElement).closest<HTMLElement>('[data-vscroll]')
-      if (list && list.scrollHeight > list.clientHeight) {
-        const down = e.deltaY > 0
-        const canScroll = down ? list.scrollTop + list.clientHeight < list.scrollHeight - 1 : list.scrollTop > 0
-        if (canScroll) return
-      }
-      e.preventDefault()
-      r.scrollBy({ left: e.deltaY * 1.2 })
-    }
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement).closest('input, textarea')) return
       if (e.key === 'ArrowRight') { e.preventDefault(); go(active + 1) }
       if (e.key === 'ArrowLeft') { e.preventDefault(); go(active - 1) }
     }
     r.addEventListener('scroll', onScroll, { passive: true })
-    r.addEventListener('wheel', onWheel, { passive: false })
     window.addEventListener('keydown', onKey)
     return () => {
       r.removeEventListener('scroll', onScroll)
-      r.removeEventListener('wheel', onWheel)
       window.removeEventListener('keydown', onKey)
     }
   })
 
-  const anyBusy = Object.values(newsBusy).some(Boolean) || Object.values(dis).some((d) => d.loading)
+  const anyBusy = indiaWdBusy || Object.values(newsBusy).some(Boolean) || Object.values(dis).some((d) => d.loading)
 
   return (
-    <div className="flex h-[100svh] flex-col overflow-hidden bg-[radial-gradient(ellipse_at_20%_0%,#3a1d12_0%,#120c0a_40%,#05080a_100%)] text-white">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-black/40 px-4 py-3 backdrop-blur-xl sm:px-8">
+    <div className="min-h-[100svh] bg-[radial-gradient(ellipse_at_20%_0%,#3a1d12_0%,#120c0a_40%,#05080a_100%)] bg-fixed pb-8 text-white">
+      <header className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-black/60 px-4 py-3 backdrop-blur-xl sm:px-8">
         <div className="flex min-w-0 items-center gap-3">
           <a href="/" className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/15 font-mono text-[11px] hover:border-[color:var(--accent)]" title="Back to portfolio">MSS</a>
           <div className="min-w-0">
             <h1 className="truncate font-display text-[1.6rem] leading-none sm:text-[2rem]">Climate & Disaster Pulse</h1>
-            <div className="hud mt-1 !text-[9.5px]">Live · GDACS · USGS · Wikidata · Google News · The Guardian</div>
+            <div className="hud mt-1 !text-[9.5px]">Live · GDACS · USGS · Wikidata · Open-Meteo · Google News · The Guardian</div>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -142,40 +125,50 @@ export function Pulse() {
         </div>
       </header>
 
-      <nav className="no-scrollbar flex gap-1.5 overflow-x-auto px-4 py-2.5 sm:px-8" aria-label="Sections">
-        {panels.map((p, i) => (
-          <button key={p} onClick={() => go(i)}
-            className={`shrink-0 rounded-full border px-3.5 py-1.5 text-[12.5px] transition ${active === i ? 'border-[color:var(--accent)] bg-[color:var(--accent)] font-medium text-black' : 'border-white/15 text-white/70 hover:text-white'}`}>
-            {i === 3 && <span className="mr-1.5 opacity-60">|</span>}{p}
-          </button>
-        ))}
-      </nav>
+      <PulseDashboard saved={news ? [...(news.india ?? []), ...news.climate, ...news.economy, ...news.disaster] : []} dis={dis} india={news?.india} indiaWd={indiaWd} indiaBusy={!!newsBusy.india || indiaWdBusy} onIndiaUpdate={updateIndia} />
 
-      <div className="relative min-h-0 flex-1">
-        <button aria-label="Previous section" onClick={() => go(active - 1)} disabled={active === 0}
-          className="absolute left-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/60 text-lg backdrop-blur disabled:opacity-25 md:grid">←</button>
-        <button aria-label="Next section" onClick={() => go(active + 1)} disabled={active === panels.length - 1}
-          className="absolute right-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/60 text-lg backdrop-blur disabled:opacity-25 md:grid">→</button>
-
-        <div ref={rail} className="no-scrollbar flex h-full snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-4 pb-4 sm:px-8 md:px-16">
-          {NEWS_COLS.map((c) => (
-            <Panel key={c.id} title={c.label} sub={c.sub} busy={!!newsBusy[c.id]} onUpdate={() => updateNews(c.id)}
-              meta={news?.fetchedAt ? `Headlines ${ago(news.fetchedAt)}` : ''} error={newsErr[c.id]}>
-              {news ? <NewsList items={news[c.id]} /> : <Skeleton />}
-            </Panel>
-          ))}
-          {WINDOWS.map((w) => {
-            const d = dis[w.id]
-            return (
-              <Panel key={w.id} title={w.label} sub={w.sub} busy={d.loading} onUpdate={() => loadDisasters(w.id, true)} accent
-                meta={d.at ? `Checked ${new Date(d.at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}` : ''}
-                error={d.errors.length ? `Note: ${d.errors.join(' · ')}` : undefined}>
-                {d.loading && !d.items.length ? <Skeleton /> : <DisasterList items={d.items} />}
-              </Panel>
-            )
-          })}
+      <section aria-labelledby="pulse-feeds" className="mt-8">
+        <div className="flex flex-wrap items-end justify-between gap-2 px-4 sm:px-8 md:px-16">
+          <div>
+            <div className="hud !text-[9.5px]">Scroll sideways →</div>
+            <h2 id="pulse-feeds" className="font-display text-[1.9rem] leading-none">Headlines & biggest disasters</h2>
+          </div>
         </div>
-      </div>
+        <nav className="no-scrollbar flex gap-1.5 overflow-x-auto px-4 py-3 sm:px-8 md:px-16" aria-label="Sections">
+          {panels.map((p, i) => (
+            <button key={p} onClick={() => go(i)}
+              className={`shrink-0 rounded-full border px-3.5 py-1.5 text-[12.5px] transition ${i === 3 ? 'ml-3' : ''} ${active === i ? 'border-[color:var(--accent)] bg-[color:var(--accent)] font-medium text-black' : 'border-white/15 text-white/70 hover:text-white'}`}>
+              {p}
+            </button>
+          ))}
+        </nav>
+
+        <div className="relative h-[80svh] min-h-[520px]">
+          <button aria-label="Previous section" onClick={() => go(active - 1)} disabled={active === 0}
+            className="absolute left-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/60 text-lg backdrop-blur disabled:opacity-25 md:grid">←</button>
+          <button aria-label="Next section" onClick={() => go(active + 1)} disabled={active === panels.length - 1}
+            className="absolute right-2 top-1/2 z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-black/60 text-lg backdrop-blur disabled:opacity-25 md:grid">→</button>
+
+          <div ref={rail} className="no-scrollbar flex h-full snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-4 pb-1 sm:px-8 md:px-16">
+            {NEWS_COLS.map((c) => (
+              <Panel key={c.id} title={c.label} sub={c.sub} busy={!!newsBusy[c.id]} onUpdate={() => updateNews(c.id)}
+                meta={news?.fetchedAt ? `Headlines ${ago(news.fetchedAt)}` : ''} error={newsErr[c.id]}>
+                {news ? <NewsList items={news[c.id]} /> : <Skeleton />}
+              </Panel>
+            ))}
+            {WINDOWS.map((w) => {
+              const d = dis[w.id]
+              return (
+                <Panel key={w.id} title={w.label} sub={w.sub} busy={d.loading} onUpdate={() => loadDisasters(w.id, true)} accent
+                  meta={d.at ? `Checked ${new Date(d.at).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}` : ''}
+                  error={d.errors.length ? `Note: ${d.errors.join(' · ')}` : undefined}>
+                  {d.loading && !d.items.length ? <Skeleton /> : <DisasterList items={d.items} />}
+                </Panel>
+              )
+            })}
+          </div>
+        </div>
+      </section>
     </div>
   )
 }
@@ -200,22 +193,6 @@ function Panel({ title, sub, meta, error, busy, onUpdate, accent, children }: {
       </header>
       <div data-vscroll className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-2">{children}</div>
     </section>
-  )
-}
-
-function NewsList({ items }: { items: NewsItem[] }) {
-  if (!items.length) return <p className="p-3 text-[13px] text-white/50">No headlines right now. Try Update.</p>
-  return (
-    <ol>
-      {items.map((n) => (
-        <li key={n.link}>
-          <a href={n.link} target="_blank" rel="noopener noreferrer" className="group block rounded-xl px-3 py-2.5 transition hover:bg-white/[0.05]">
-            <div className="font-mono text-[10px] text-white/45">{[n.source, ago(n.date)].filter(Boolean).join(' · ')}</div>
-            <div className="mt-0.5 text-[14px] leading-snug text-white/90 group-hover:text-white">{n.title}</div>
-          </a>
-        </li>
-      ))}
-    </ol>
   )
 }
 
@@ -254,9 +231,3 @@ function DisasterList({ items }: { items: Disaster[] }) {
     </>
   )
 }
-
-const Skeleton = () => (
-  <div className="space-y-2 p-1">
-    {Array.from({ length: 6 }, (_, i) => <div key={i} className="h-16 animate-pulse rounded-xl bg-white/[0.04]" />)}
-  </div>
-)

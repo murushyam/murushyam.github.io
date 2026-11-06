@@ -1,4 +1,5 @@
 import * as THREE from 'three'
+import { lite } from './lite'
 
 /* ------------------------------------------------------------------------- *
  *  Global, allocation-free runtime state shared by the DOM layer and WebGL.  *
@@ -8,7 +9,7 @@ import * as THREE from 'three'
 const mq = (q: string) => typeof window !== 'undefined' && window.matchMedia(q).matches
 
 export const isMobile = mq('(pointer: coarse)') || (typeof window !== 'undefined' && window.innerWidth < 820)
-export const reducedMotion = mq('(prefers-reduced-motion: reduce)')
+export const reducedMotion = mq('(prefers-reduced-motion: reduce)') || lite
 
 export const state = {
   /** raw scroll progress 0..1 (from ScrollTrigger) */

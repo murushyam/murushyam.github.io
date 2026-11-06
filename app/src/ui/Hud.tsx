@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { computeEnv, PHASES, state } from '../lib/env'
 import { scrollToPhase, scrollToTarget } from '../lib/scroll'
 import { emit } from './bus'
+import { lite, setLite } from '../lib/lite'
 
 const ACCENTS = ['124 240 176', '255 210 122', '255 138 61', '143 198 255', '182 243 106']
 const NAV = [
@@ -110,6 +111,15 @@ export function Hud() {
           <a href="/?page=pulse" target="_blank" rel="noopener" className="rounded-full px-4 py-1.5 text-[13px] text-[#ffb08a] transition hover:bg-white/5 hover:text-white">Climate pulse ↗</a>
         </nav>
         <div className="flex items-center gap-2">
+          <button
+            className={`btn btn-ghost whitespace-nowrap !px-3 !py-2 !text-[12.5px] ${lite ? '!border-[color:var(--accent)] !text-[color:var(--accent)]' : ''}`}
+            onClick={() => setLite(!lite)}
+            aria-pressed={lite}
+            title={lite ? 'Lite version is on: no 3D forest, critters or animations. Click for the full experience.' : 'Site slow? Switch to the lite version: no 3D forest, critters or animations.'}
+          >
+            <span aria-hidden>{lite ? '✨' : '⚡'}</span>
+            <span className="max-sm:hidden">{lite ? 'Full' : 'Lite'}</span>
+          </button>
           <button className="btn btn-primary !px-4 !py-2 !text-[13px] max-[380px]:hidden" onClick={() => emit('open-booking')}>
             Book a call
           </button>

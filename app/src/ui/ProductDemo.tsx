@@ -1,3 +1,4 @@
+import { lite } from '../lib/lite'
 import { useEffect, useRef, useState } from 'react'
 import type { Tool } from '../lib/content'
 
@@ -36,7 +37,7 @@ function DemoCanvas({ draw, label }: { draw: Draw; label: string }) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       ctx.clearRect(0, 0, w, h)
       draw(ctx, w, h, (performance.now() - t0) / 1000)
-      raf = requestAnimationFrame(loop)
+      if (!lite) raf = requestAnimationFrame(loop) // lite version: one still frame
     }
     loop()
     return () => cancelAnimationFrame(raf)

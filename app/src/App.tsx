@@ -2,6 +2,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Component, lazy, ReactNode, Suspense, useEffect, useState } from 'react'
 import { reducedMotion } from './lib/env'
+import { lite } from './lib/lite'
 import { initSmoothScroll } from './lib/scroll'
 import { BookingModal } from './ui/BookingModal'
 import { Capabilities } from './ui/Capabilities'
@@ -79,7 +80,7 @@ export default function App() {
     }
   }, [])
 
-  const fallback = !webgl || sceneFailed
+  const fallback = lite || !webgl || sceneFailed
   const hideUi = new URLSearchParams(window.location.search).get('ui') === '0'
 
   return (
@@ -97,7 +98,7 @@ export default function App() {
         </SceneBoundary>
       )}
       <div className="scrim" aria-hidden />
-      <Loader done={ready || fallback} />
+      {!lite && <Loader done={ready || fallback} />}
       <Hud />
       <ScholarProvider>
       <main className={`relative z-10 ${hideUi ? 'invisible' : ''}`}>
@@ -121,7 +122,7 @@ export default function App() {
       <Footer />
       <BookingModal />
       <HoverPreview />
-      {!hideUi && <Critters />}
+      {!hideUi && !lite && <Critters />}
     </>
   )
 }

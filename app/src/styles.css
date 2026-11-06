@@ -111,3 +111,9 @@ h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; }
 
 @keyframes popin { from { opacity: 0; transform: translateY(6px) scale(.98); } }
 @keyframes ringpulse { 0% { box-shadow: 0 0 0 0 rgb(255 0 51 / .55); } 100% { box-shadow: 0 0 0 26px rgb(255 0 51 / 0); } }
+
+/* Lite mode (lib/lite.ts): everything visible at once, no GPU-heavy blur */
+html.lite .reveal { opacity: 1; transform: none; }
+html.lite .glass, html.lite .btn-ghost { backdrop-filter: none; -webkit-backdrop-filter: none; }
+html.lite .glass { background: rgb(10 18 16 / 0.92); }
+html.lite *, html.lite *::before, html.lite *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; }

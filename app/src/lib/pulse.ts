@@ -8,8 +8,8 @@
 import { readDataFile } from './live'
 
 export type NewsItem = { title: string; link: string; source: string; date: string | null }
-export type News = { fetchedAt: string; climate: NewsItem[]; economy: NewsItem[]; disaster: NewsItem[] }
-export type NewsKey = 'climate' | 'economy' | 'disaster'
+export type News = { fetchedAt: string; climate: NewsItem[]; economy: NewsItem[]; disaster: NewsItem[]; india?: NewsItem[] }
+export type NewsKey = 'climate' | 'economy' | 'disaster' | 'india'
 
 // keep in sync with FEEDS in scripts/update-data.mjs
 const gnews = (q: string) => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`
@@ -17,6 +17,7 @@ const FEEDS: Record<NewsKey, string[]> = {
   climate: [gnews('climate change OR global warming OR "extreme weather" when:3d'), 'https://www.theguardian.com/environment/climate-crisis/rss'],
   economy: [gnews('"climate finance" OR "disaster losses" OR "climate risk" OR "carbon market" OR "green economy" when:4d')],
   disaster: [gnews('flood OR cyclone OR earthquake OR wildfire OR heatwave OR landslide OR drought when:2d')],
+  india: [gnews('India (climate OR heatwave OR flood OR cyclone OR monsoon OR drought OR earthquake OR landslide OR "air pollution") when:3d')],
 }
 
 export const loadNewsFile = () => readDataFile<News>('news.json')
@@ -62,6 +63,8 @@ export type Disaster = {
   detail?: string
   deaths?: number
   mag?: number
+  lat?: number
+  lon?: number
   score: number
   url: string
   source: 'GDACS' | 'USGS' | 'Wikidata'
@@ -92,6 +95,7 @@ async function gdacs(days: number, onlyRed = false): Promise<Disaster[]> {
       const name = kind === 'drought' ? 'Drought' : String(p.name || p.description || p.eventtype).replace(/^(Tropical Cyclone|Flood|Forest fires?|Volcano)\s+(in\s+)?/i, '')
       return {
         id: `gdacs-${p.eventtype}-${p.eventid}`,
+        ...(f.geometry?.type === 'Point' ? { lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] } : {}),
         kind,
         title: kind === 'drought' ? `Drought — ${shortPlace(p.country || '')}` : `${kind === 'cyclone' ? 'Cyclone' : kind === 'flood' ? 'Flood' : kind === 'wildfire' ? 'Wildfire' : kind === 'volcano' ? 'Volcano' : ''} ${name}`.trim(),
         place: shortPlace(p.country || ''),
@@ -116,6 +120,8 @@ async function usgs(url: string): Promise<Disaster[]> {
     const level = (p.alert as Disaster['level']) || (p.mag >= 7 ? 'orange' : p.mag >= 6 ? 'yellow' : 'info')
     return {
       id: `usgs-${f.id}`,
+      lon: f.geometry.coordinates[0],
+      lat: f.geometry.coordinates[1],
       kind: (p.tsunami ? 'tsunami' : 'earthquake') as Kind,
       title: `M ${p.mag.toFixed(1)} earthquake`,
       place: p.place ?? '',
@@ -132,16 +138,17 @@ async function usgs(url: string): Promise<Disaster[]> {
 }
 
 type WdRow = { id: string; title: string; deaths: number; date: string; type: string; country: string }
-type WdFile = { fetchedAt: string; year?: WdRow[]; decade?: WdRow[] }
+type WdFile = { fetchedAt: string; year?: WdRow[]; decade?: WdRow[]; india?: WdRow[] }
 
 // keep in sync with wikidataQuery() in scripts/update-data.mjs
-function wikidataQuery(days: number, limit: number) {
+function wikidataQuery(days: number, limit: number, country?: string) {
   const from = new Date(Date.now() - days * DAY).toISOString().slice(0, 10)
   return `SELECT ?e ?eLabel (MAX(?d) AS ?deaths) (MIN(?date0) AS ?date) (SAMPLE(?tl) AS ?typeLabel) (SAMPLE(?cl) AS ?countryLabel) WHERE {
   hint:Query hint:optimizer "None" .
   { ?e wdt:P585 ?date0 } UNION { ?e wdt:P580 ?date0 }
   FILTER(?date0 >= "${from}T00:00:00Z"^^xsd:dateTime && ?date0 <= NOW())
   ?e wdt:P1120 ?d . FILTER(?d >= 10)
+  ${country ? `?e wdt:P17 wd:${country} .` : ''}
   ?e wdt:P31 ?type .
   FILTER EXISTS { VALUES ?root { wd:Q8065 wd:Q7944 wd:Q8068 wd:Q8092 wd:Q169950 wd:Q8070 wd:Q167903 } ?type wdt:P279* ?root }
   OPTIONAL { ?e wdt:P17 ?country . ?country rdfs:label ?cl FILTER(LANG(?cl)="en") }
@@ -150,11 +157,11 @@ function wikidataQuery(days: number, limit: number) {
 } GROUP BY ?e ?eLabel ORDER BY DESC(?deaths) LIMIT ${limit}`
 }
 
-async function wikidataLive(days: number, limit: number): Promise<WdRow[]> {
+async function wikidataLive(days: number, limit: number, country?: string): Promise<WdRow[]> {
   const ctl = new AbortController()
   const t = setTimeout(() => ctl.abort(), 45000)
   try {
-    const r = await fetch(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(wikidataQuery(days, limit))}`, {
+    const r = await fetch(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(wikidataQuery(days, limit, country))}`, {
       headers: { Accept: 'application/sparql-results+json' },
       signal: ctl.signal,
     })
@@ -201,11 +208,11 @@ function fromWd(row: WdRow): Disaster {
  * GitHub Actions saved in data/disasters.json and only asks Wikidata live when "Update" is clicked
  * (falling back to the saved copy if Wikidata is too slow).
  */
-async function wikidata(key: 'year' | 'decade', live: boolean, notes: string[]): Promise<Disaster[]> {
-  const [days, limit] = key === 'year' ? [365, 25] : [3653, 30]
+export async function wikidata(key: 'year' | 'decade' | 'india', live: boolean, notes: string[] = []): Promise<Disaster[]> {
+  const [days, limit, country] = key === 'year' ? [365, 25] : key === 'decade' ? [3653, 30] : [3653, 15, 'Q668']
   if (live) {
     try {
-      return (await wikidataLive(days, limit)).map(fromWd)
+      return (await wikidataLive(days as number, limit as number, country as string | undefined)).map(fromWd)
     } catch (e) {
       notes.push(`${(e as Error).message}, showing the saved list`)
     }
@@ -245,4 +252,59 @@ export async function fetchDisasters(w: Window, live = false): Promise<{ items: 
     .filter((d, _, all) => d.source !== 'USGS' || !all.some((x) => x.source === 'Wikidata' && x.kind === 'earthquake' && Math.abs(Date.parse(x.date) - Date.parse(d.date)) < 2 * DAY))
     .sort((a, b) => b.score - a.score)
   return { items, errors }
+}
+
+/* ------------------------------ your location ------------------------------ */
+
+export type Place = { name: string; region: string; country: string; lat: number; lon: number }
+
+/** Place name → coordinates (Open-Meteo geocoding, no key). */
+export async function geocode(q: string): Promise<Place> {
+  const r = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=1&language=en&format=json`)
+  const j = await r.json()
+  const g = j.results?.[0]
+  if (!g) throw new Error(`Couldn't find "${q}"`)
+  return { name: g.name, region: g.admin1 ?? '', country: g.country ?? '', lat: g.latitude, lon: g.longitude }
+}
+
+/** Browser location → nearest town (BigDataCloud client reverse-geocoding, no key). */
+export async function reverseGeocode(lat: number, lon: number): Promise<Place> {
+  const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`)
+  const j = await r.json()
+  return { name: j.city || j.locality || j.principalSubdivision || 'Your location', region: j.principalSubdivision ?? '', country: j.countryName ?? '', lat, lon }
+}
+
+export type LocalWeather = { temp: number; feels: number; rh: number; wind: number; code: number; rainToday: number; tmax: number; tmin: number; aqi?: number }
+export async function localWeather(p: Place): Promise<LocalWeather> {
+  const [w, a] = await Promise.allSettled([
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&forecast_days=1&timezone=auto`).then((r) => r.json()),
+    fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${p.lat}&longitude=${p.lon}&current=us_aqi`).then((r) => r.json()),
+  ])
+  if (w.status === 'rejected') throw w.reason
+  const c = w.value.current, d = w.value.daily
+  return {
+    temp: c.temperature_2m, feels: c.apparent_temperature, rh: c.relative_humidity_2m, wind: c.wind_speed_10m, code: c.weather_code,
+    rainToday: d.precipitation_sum[0], tmax: d.temperature_2m_max[0], tmin: d.temperature_2m_min[0],
+    aqi: a.status === 'fulfilled' ? a.value.current?.us_aqi : undefined,
+  }
+}
+
+const placeQuery = (p: Place) => {
+  const where = p.region && p.region !== p.name ? `("${p.name}" OR "${p.region}")` : `"${p.name}"`
+  return `${where} (climate OR weather OR rain OR flood OR heatwave OR cyclone OR storm OR earthquake OR drought OR wildfire OR pollution) when:14d`
+}
+/** Google News web search for the same query (opens in a new tab; always works). */
+export const placeNewsPage = (p: Place) => `https://news.google.com/search?q=${encodeURIComponent(placeQuery(p))}&hl=en-IN&gl=IN&ceid=IN:en`
+
+/** Climate / weather / disaster headlines mentioning a place, newest first. */
+export async function fetchPlaceNews(p: Place): Promise<NewsItem[]> {
+  const items = await rss(gnews(placeQuery(p)))
+  return items.sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 25)
+}
+
+export function distanceKm(a: { lat: number; lon: number }, b: { lat: number; lon: number }) {
+  const R = 6371, rad = Math.PI / 180
+  const dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2
+  return 2 * R * Math.asin(Math.sqrt(h))
 }

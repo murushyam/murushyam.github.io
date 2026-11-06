@@ -3,7 +3,7 @@
 //
 //   data/scholar.json  Google Scholar profile: totals, citations per year, every listed paper
 //   data/news.json     climate / economy / disaster headlines (Google News + Guardian RSS)
-//   data/disasters.json deadliest disasters of the last year / decade (Wikidata; too slow to query live)
+//   data/disasters.json deadliest disasters of the last year / decade, and of the decade in India (Wikidata)
 //
 // A source that fails (Scholar sometimes answers datacentre IPs with a CAPTCHA) keeps its last
 // good data and records the error, so the site never shows an empty panel.
@@ -94,6 +94,7 @@ export const FEEDS = {
   climate: [gnews('climate change OR global warming OR "extreme weather" when:3d'), 'https://www.theguardian.com/environment/climate-crisis/rss'],
   economy: [gnews('"climate finance" OR "disaster losses" OR "climate risk" OR "carbon market" OR "green economy" when:4d')],
   disaster: [gnews('flood OR cyclone OR earthquake OR wildfire OR heatwave OR landslide OR drought when:2d')],
+  india: [gnews('India (climate OR heatwave OR flood OR cyclone OR monsoon OR drought OR earthquake OR landslide OR "air pollution") when:3d')],
 }
 
 function parseRss(xml, fallbackSource) {
@@ -112,7 +113,7 @@ function parseRss(xml, fallbackSource) {
 }
 
 async function news() {
-  const out = { fetchedAt: new Date().toISOString(), climate: [], economy: [], disaster: [] }
+  const out = { fetchedAt: new Date().toISOString(), climate: [], economy: [], disaster: [], india: [] }
   for (const [k, urls] of Object.entries(FEEDS)) {
     const seen = new Set()
     for (const u of urls) {
@@ -131,13 +132,14 @@ async function news() {
 /* -------------------- deadliest disasters (Wikidata, slow) ------------------- */
 
 // keep in sync with wikidataQuery() in app/src/lib/pulse.ts
-export function wikidataQuery(days, limit) {
+export function wikidataQuery(days, limit, country) {
   const from = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10)
   return `SELECT ?e ?eLabel (MAX(?d) AS ?deaths) (MIN(?date0) AS ?date) (SAMPLE(?tl) AS ?typeLabel) (SAMPLE(?cl) AS ?countryLabel) WHERE {
   hint:Query hint:optimizer "None" .
   { ?e wdt:P585 ?date0 } UNION { ?e wdt:P580 ?date0 }
   FILTER(?date0 >= "${from}T00:00:00Z"^^xsd:dateTime && ?date0 <= NOW())
   ?e wdt:P1120 ?d . FILTER(?d >= 10)
+  ${country ? `?e wdt:P17 wd:${country} .` : ''}
   ?e wdt:P31 ?type .
   FILTER EXISTS { VALUES ?root { wd:Q8065 wd:Q7944 wd:Q8068 wd:Q8092 wd:Q169950 wd:Q8070 wd:Q167903 } ?type wdt:P279* ?root }
   OPTIONAL { ?e wdt:P17 ?country . ?country rdfs:label ?cl FILTER(LANG(?cl)="en") }
@@ -146,8 +148,8 @@ export function wikidataQuery(days, limit) {
 } GROUP BY ?e ?eLabel ORDER BY DESC(?deaths) LIMIT ${limit}`
 }
 
-async function wikidata(days, limit) {
-  const r = await fetch(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(wikidataQuery(days, limit))}`, {
+async function wikidata(days, limit, country) {
+  const r = await fetch(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(wikidataQuery(days, limit, country))}`, {
     headers: { Accept: 'application/sparql-results+json', 'User-Agent': 'murushyam.github.io data bot (https://murushyam.github.io)' },
   })
   if (!r.ok) throw new Error(`Wikidata ${r.status}`)
@@ -164,10 +166,10 @@ async function wikidata(days, limit) {
 async function disasters() {
   const prev = read('disasters.json') ?? {}
   const out = { fetchedAt: new Date().toISOString() }
-  for (const [k, days, limit] of [['year', 365, 25], ['decade', 3653, 30]]) {
+  for (const [k, days, limit, country] of [['year', 365, 25], ['decade', 3653, 30], ['india', 3653, 15, 'Q668']]) {
     let last
     for (let i = 0; i < 3 && !out[k]; i++) {
-      try { out[k] = await wikidata(days, limit) } catch (e) { last = e; await new Promise((r) => setTimeout(r, 8000)) }
+      try { out[k] = await wikidata(days, limit, country) } catch (e) { last = e; await new Promise((r) => setTimeout(r, 8000)) }
     }
     if (!out[k]) {
       if (!prev[k]) throw last
