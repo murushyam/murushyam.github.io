@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-08T13:44:08.667Z",
+  "fetchedAt": "2026-11-08T22:16:57.057Z",
   "year": [
     {
       "id": "Q140352499",
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Uganda"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Pakistan"
     },
     {
@@ -217,7 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Malawi"
+      "country": "Mozambique"
     },
     {
       "id": "Q126961247",
@@ -232,7 +232,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
+      "type": "flash flood",
       "country": "Nepal"
     },
     {
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Uganda"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Myanmar"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
@@ -370,7 +370,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Bangladesh"
     },
     {
@@ -402,7 +402,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "India"
     },
     {
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Oman"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
