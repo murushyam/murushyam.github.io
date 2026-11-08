@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-08T06:21:26.084Z",
+  "fetchedAt": "2026-11-08T13:44:08.667Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Uganda"
     },
     {
       "id": "Q112666390",
@@ -217,15 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
-      "country": "People's Republic of China"
+      "country": "Malawi"
     },
     {
       "id": "Q126961247",
@@ -233,7 +225,15 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Niger"
+      "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Vietnam"
+      "country": "Philippines"
     },
     {
       "id": "Q124060919",
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Uganda"
     },
     {
       "id": "Q111598844",
@@ -336,7 +336,7 @@
       "title": "2021 Henan floods",
       "deaths": 398,
       "date": "2021-01-01T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
+      "type": "flood",
       "country": "People's Republic of China"
     }
   ],
