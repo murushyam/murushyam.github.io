@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-07T22:04:08.398Z",
+  "fetchedAt": "2026-11-08T06:21:26.084Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "national level-II emergency response for disaster relief",
       "country": "Nepal"
     },
     {
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "tsunami",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -177,14 +177,14 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Somalia"
     },
     {
       "id": "Q112666390",
       "title": "June 2022 Afghanistan earthquake",
       "deaths": 2025,
       "date": "2022-06-22T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Afghanistan"
     },
     {
@@ -225,7 +225,7 @@
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
       "type": "flash flood",
-      "country": "Nepal"
+      "country": "People's Republic of China"
     },
     {
       "id": "Q126961247",
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Niger"
     },
     {
       "id": "Q38130629",
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
@@ -313,14 +313,14 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Uganda"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "South Africa"
     },
     {
@@ -336,7 +336,7 @@
       "title": "2021 Henan floods",
       "deaths": 398,
       "date": "2021-01-01T00:00:00Z",
-      "type": "flood",
+      "type": "national level-II emergency response for disaster relief",
       "country": "People's Republic of China"
     }
   ],
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
