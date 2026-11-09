@@ -90,7 +90,7 @@ function run(raw: string): Line[] | 'clear' {
           <span>email    <A href={`mailto:${SITE.email}`}>{SITE.email}</A></span>
           <span>inst     <A href={`mailto:${SITE.instEmail}`}>{SITE.instEmail}</A></span>
           <span>orcid    <A href={SITE.links.orcid}>0000-0002-9964-6199</A></span>
-          <span>linkedin <A href={SITE.links.linkedin}>shyam-sunder-ms-797423a9</A></span>
+          <span>linkedin <A href={SITE.links.linkedin}>ms-shyam-sunder-797423a9</A></span>
           <span>scholar  <A href={SITE.links.scholar}>Google Scholar</A></span>
         </div>,
       ),

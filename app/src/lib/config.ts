@@ -19,7 +19,7 @@ export const SITE = {
   instEmail: '521er1012@nitrkl.ac.in',
   cv: '/cv/MS_Shyam_Sunder_CV.pdf',
   links: {
-    linkedin: 'https://www.linkedin.com/in/shyam-sunder-ms-797423a9/',
+    linkedin: 'https://www.linkedin.com/in/ms-shyam-sunder-797423a9/',
     orcid: 'https://orcid.org/0000-0002-9964-6199',
     scholar: 'https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en',
     github: 'https://github.com/murushyam',
