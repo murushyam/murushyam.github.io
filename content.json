@@ -97,6 +97,30 @@
   ],
   "TOOLS": [
     {
+      "id": "climate-kernel-emulator",
+      "name": "Climate kernel emulator",
+      "type": "Python research framework",
+      "tagline": "Lightweight, interpretable emulator of the global forced climate response",
+      "capability": "Emulates annual-mean surface temperature and precipitation under greenhouse-gas and aerosol forcings, using parametric nonlocal integration kernels (after Ferretti et al. 2026), a small local nonlinear predictor and a closed-form spatial anchor, with attribution-agreement checks (integrated gradients versus LRP). Evaluated on the ClimateBench v1.0.0 protocol and designed for a 2 GB GPU or CPU.",
+      "stack": [
+        "PyTorch",
+        "Hydra",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "status": "Open source · MIT",
+      "maturity": "In development (2026–present); paper in preparation. A working prototype has held-out SSP245 benchmark results on a 24×36 grid; precipitation total NRMSE improves from 2.845 (pattern scaling) to 2.619 with mixture-of-Gaussian kernels. Independent reproduction, matched ablations and physical validation are planned. The figure is preliminary.",
+      "repo": "https://github.com/murushyam/climate-kernel-emulator",
+      "images": [
+        "/images/climate-kernel-emulator/fig1_nrmse_ablation.png"
+      ],
+      "highlights": [
+        "Parametric nonlocal kernels, a local nonlinear predictor and a closed-form spatial anchor",
+        "ClimateBench v1.0.0 evaluation; designed for a 2 GB GPU or CPU (PyTorch, Hydra, pytest, GitHub Actions CI)",
+        "Preliminary: precipitation total NRMSE improves from 2.845 (pattern scaling) to 2.619 on a held-out SSP245 24×36-grid benchmark"
+      ]
+    },
+    {
       "id": "acid-fts",
       "name": "ACID-FTS",
       "type": "Python research framework",
