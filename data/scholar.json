@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en",
-  "fetchedAt": "2026-11-09T06:55:14.616Z",
+  "fetchedAt": "2026-11-11T06:49:37.921Z",
   "citations": 45,
   "citationsSince": 45,
   "hIndex": 3,
@@ -24,11 +24,11 @@
     },
     {
       "year": 2025,
-      "citations": 16
+      "citations": 17
     },
     {
       "year": 2026,
-      "citations": 16
+      "citations": 15
     }
   ],
   "papers": [
@@ -112,6 +112,5 @@
       "year": 2022,
       "citations": 0
     }
-  ],
-  "lastError": "2026-11-10T19:52:42.114Z 403 Forbidden for https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en&cstart=0&pagesize=100"
+  ]
 }
