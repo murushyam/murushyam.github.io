@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-11T06:49:39.774Z",
+  "fetchedAt": "2026-11-11T19:44:30.511Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -86,7 +86,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "forest fire",
+      "type": "wildfire",
       "country": "Spain"
     },
     {
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Egypt"
     },
     {
       "id": "Q133574091",
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -217,14 +217,14 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Malawi"
+      "country": "Mozambique"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
+      "type": "flash flood",
       "country": "Nepal"
     },
     {
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Ghana"
+      "country": "Nigeria"
     },
     {
       "id": "Q38130629",
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -313,14 +313,14 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "South Africa"
     },
     {
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Sri Lanka"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
@@ -379,7 +379,7 @@
       "deaths": 106,
       "date": "2020-05-16T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Sri Lanka"
+      "country": "Bangladesh"
     },
     {
       "id": "Q100606487",
