@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-12T07:27:05.369Z",
+  "fetchedAt": "2026-11-12T20:10:00.219Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -184,7 +184,7 @@
       "title": "June 2022 Afghanistan earthquake",
       "deaths": 2025,
       "date": "2022-06-22T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Afghanistan"
     },
     {
@@ -217,14 +217,14 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Madagascar"
+      "country": "Malawi"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
