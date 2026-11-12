@@ -39,7 +39,7 @@ export function Hero() {
           </a>
         </div>
 
-        <h1 className="font-display text-[clamp(2.5rem,6.8vw,6.4rem)] leading-[0.94] tracking-[-0.02em]">
+        <h1 className="font-hero text-[clamp(2.5rem,6.8vw,6.4rem)] leading-[0.94] tracking-[-0.02em]">
           <span className="block overflow-hidden"><span data-hero-line className="block">Welcome to my Portfolio.</span></span>
           <span className="block overflow-hidden"><span data-hero-line className="block italic text-[color:var(--accent)]">I am M. S. Shyam Sunder</span></span>
         </h1>

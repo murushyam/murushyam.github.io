@@ -5,6 +5,7 @@ export default {
     extend: {
       fontFamily: {
         display: ['"Instrument Serif"', 'Georgia', 'serif'],
+        hero: ['Inter', 'system-ui', 'sans-serif'],
         sans: ['"Inter Tight"', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },

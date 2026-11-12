@@ -24,11 +24,11 @@ export type CritterSettings = {
   fire: 'auto' | 'on' | 'off'
 }
 
-const KEY = 'cen-critters-v1'
+const KEY = 'cen-critters-v2'
 const DEFAULTS: CritterSettings = {
   show: !reducedMotion,
-  pandas: isMobile ? 2 : 4,
-  butterflies: isMobile ? 5 : 9,
+  pandas: isMobile ? 0 : 1,
+  butterflies: isMobile ? 1 : 2,
   colours: 5,
   hue: 0,
   size: isMobile ? 24 : 28,
