@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-13T19:54:03.804Z",
+  "fetchedAt": "2026-11-14T06:46:17.514Z",
   "year": [
     {
       "id": "Q140352499",
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Egypt"
+      "country": "Libya"
     },
     {
       "id": "Q133574091",
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "tsunami",
       "country": "Indonesia"
     },
     {
@@ -217,7 +217,15 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
+      "country": "Madagascar"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flash flood",
+      "country": "Nepal"
     },
     {
       "id": "Q126961247",
@@ -226,14 +234,6 @@
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
       "country": "Ghana"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
-      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Oman"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
