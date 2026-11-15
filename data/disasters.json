@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-15T06:50:53.431Z",
+  "fetchedAt": "2026-11-15T18:58:59.116Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
+      "type": "glacier lake outburst flood",
       "country": "Nepal"
     },
     {
@@ -340,6 +340,7 @@
       "country": "People's Republic of China"
     }
   ],
+  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
@@ -347,7 +348,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
