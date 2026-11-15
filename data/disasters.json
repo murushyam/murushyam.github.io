@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-14T22:37:43.528Z",
+  "fetchedAt": "2026-11-15T06:50:53.431Z",
   "year": [
     {
       "id": "Q140352499",
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Rwanda"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -232,7 +232,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Myanmar"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
