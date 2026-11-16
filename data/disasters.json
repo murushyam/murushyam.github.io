@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T06:51:13.610Z",
+  "fetchedAt": "2026-11-16T22:22:25.957Z",
   "year": [
     {
       "id": "Q140352499",
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Egypt"
+      "country": "Libya"
     },
     {
       "id": "Q133574091",
@@ -184,7 +184,7 @@
       "title": "June 2022 Afghanistan earthquake",
       "deaths": 2025,
       "date": "2022-06-22T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Afghanistan"
     },
     {
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "Nepal"
-    },
-    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
       "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "glacier lake outburst flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -313,14 +313,14 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Rwanda"
     },
     {
       "id": "Q111598844",
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "South Africa"
     },
     {
