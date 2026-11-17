@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-17T08:10:37.246Z",
+  "fetchedAt": "2026-11-17T21:07:10.833Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -184,8 +184,8 @@
       "title": "June 2022 Afghanistan earthquake",
       "deaths": 2025,
       "date": "2022-06-22T00:00:00Z",
-      "type": "earthquake",
-      "country": "Afghanistan"
+      "type": "natural disaster",
+      "country": "Pakistan"
     },
     {
       "id": "Q126088978",
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -217,14 +217,14 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Malawi"
+      "country": "Madagascar"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "national level-II emergency response for disaster relief",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Ghana"
+      "country": "Nigeria"
     },
     {
       "id": "Q38130629",
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Sri Lanka"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
