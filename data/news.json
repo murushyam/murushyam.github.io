@@ -727,5 +727,6 @@
       "source": "The Indian Express",
       "date": "2026-11-19T08:57:56.000Z"
     }
-  ]
+  ],
+  "lastError": "2026-11-20T07:31:27.248Z 429 Too Many Requests for https://news.google.com/rss/search?q=%22climate%20finance%22%20OR%20%22disaster%20losses%22%20OR%20%22climate%20risk%22%20OR%20%22carbon%20market%22%20OR%20%22green%20economy%22%20when%3A4d&hl=en-IN&gl=IN&ceid=IN:en"
 }

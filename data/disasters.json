@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-19T20:49:52.247Z",
+  "fetchedAt": "2026-11-20T07:31:27.249Z",
   "year": [
     {
       "id": "Q140352499",
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Turkey"
     },
     {
       "id": "Q133574091",
@@ -184,7 +184,7 @@
       "title": "June 2022 Afghanistan earthquake",
       "deaths": 2025,
       "date": "2022-06-22T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Afghanistan"
     },
     {
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -225,14 +225,14 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Ghana"
+      "country": "Nigeria"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Kenya"
     },
     {
       "id": "Q111598844",
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
@@ -379,7 +379,7 @@
       "deaths": 106,
       "date": "2020-05-16T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Sri Lanka"
     },
     {
       "id": "Q100606487",
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
