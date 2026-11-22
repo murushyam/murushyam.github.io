@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-22T07:08:23.489Z",
+  "fetchedAt": "2026-11-22T19:52:10.375Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
+      "type": "flash flood",
       "country": "Nepal"
     },
     {
@@ -86,7 +86,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "wildfire",
+      "type": "forest fire",
       "country": "Spain"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Somalia"
     },
     {
       "id": "Q112666390",
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "Nepal"
-    },
-    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "glacier lake outburst flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -320,7 +320,7 @@
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "South Africa"
     },
     {
@@ -445,5 +445,6 @@
       "type": "flood",
       "country": "India"
     }
-  ]
+  ],
+  "lastError": "india: Wikidata 504"
 }
