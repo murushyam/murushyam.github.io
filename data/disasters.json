@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-22T19:52:10.375Z",
+  "fetchedAt": "2026-11-23T07:54:57.435Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -86,7 +86,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "forest fire",
+      "type": "wildfire",
       "country": "Spain"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Rwanda"
     },
     {
       "id": "Q112666390",
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -217,7 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
+      "country": "Madagascar"
     },
     {
       "id": "Q126961247",
@@ -225,14 +225,14 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Ghana"
+      "country": "Niger"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -313,14 +313,14 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Rwanda"
     },
     {
       "id": "Q111598844",
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "South Africa"
     },
     {
@@ -370,7 +370,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Bangladesh"
     },
     {
@@ -402,7 +402,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "India"
     },
     {
@@ -445,6 +445,5 @@
       "type": "flood",
       "country": "India"
     }
-  ],
-  "lastError": "india: Wikidata 504"
+  ]
 }
