@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-24T10:08:19.067Z",
+  "fetchedAt": "2026-11-24T22:37:31.177Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Egypt"
     },
     {
       "id": "Q133574091",
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Rwanda"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q126961247",
-      "title": "2024 West African floods",
-      "deaths": 1500,
-      "date": "2024-01-01T00:00:00Z",
-      "type": "flood",
-      "country": "Ghana"
-    },
-    {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
       "type": "glacier lake outburst flood",
       "country": "Nepal"
+    },
+    {
+      "id": "Q126961247",
+      "title": "2024 West African floods",
+      "deaths": 1500,
+      "date": "2024-01-01T00:00:00Z",
+      "type": "flood",
+      "country": "Ghana"
     },
     {
       "id": "Q38130629",
@@ -320,7 +320,7 @@
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "South Africa"
     },
     {
@@ -340,7 +340,6 @@
       "country": "People's Republic of China"
     }
   ],
-  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
@@ -348,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
@@ -436,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
