@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-24T00:06:44.922Z",
+  "fetchedAt": "2026-11-24T10:08:19.067Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -340,6 +340,7 @@
       "country": "People's Republic of China"
     }
   ],
+  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
