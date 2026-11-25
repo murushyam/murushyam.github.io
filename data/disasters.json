@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-11-24T22:37:31.177Z",
+  "fetchedAt": "2026-11-25T08:53:24.204Z",
   "year": [
     {
       "id": "Q140352499",
       "title": "2026 Venezuela earthquakes",
-      "deaths": 6509,
+      "deaths": 120000,
       "date": "2026-06-24T00:00:00Z",
       "type": "doublet earthquake",
       "country": "Venezuela"
@@ -100,20 +100,20 @@
   ],
   "decade": [
     {
+      "id": "Q140352499",
+      "title": "2026 Venezuela earthquakes",
+      "deaths": 120000,
+      "date": "2026-06-24T00:00:00Z",
+      "type": "doublet earthquake",
+      "country": "Venezuela"
+    },
+    {
       "id": "Q116691303",
       "title": "2023 Turkey–Syria earthquakes",
       "deaths": 50132,
       "date": "2023-02-06T00:00:00Z",
       "type": "earthquake sequence",
       "country": "Syria"
-    },
-    {
-      "id": "Q140352499",
-      "title": "2026 Venezuela earthquakes",
-      "deaths": 6509,
-      "date": "2026-06-24T00:00:00Z",
-      "type": "doublet earthquake",
-      "country": "Venezuela"
     },
     {
       "id": "Q122311648",
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Somalia"
     },
     {
       "id": "Q112666390",
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
-      "country": "Nepal"
-    },
-    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
       "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Uganda"
     },
     {
       "id": "Q111598844",
@@ -445,5 +445,6 @@
       "type": "flood",
       "country": "India"
     }
-  ]
+  ],
+  "lastError": "india: Wikidata 504"
 }
