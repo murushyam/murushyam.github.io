@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T08:08:06.269Z",
+  "fetchedAt": "2026-11-28T20:22:29.156Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -217,7 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Madagascar"
+      "country": "Mozambique"
     },
     {
       "id": "Q126961247",
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
       "type": "flood",
-      "country": "People's Republic of China"
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Myanmar"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
