@@ -205,7 +205,7 @@
         "HYSPLIT",
         "Mixed-effects models"
       ],
-      "status": "Open source · proposal stage",
+      "status": "Proposal · MIT",
       "maturity": "ACP proposal. Status: proposal stage; analysis code to follow.",
       "repo": "https://github.com/murushyam/biomass-burning-hygroscopicity-india"
     },
