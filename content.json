@@ -14,7 +14,7 @@
     {
       "value": "MIT",
       "label": "Open-source research code",
-      "detail": "PACI-ICPDA (ACID-FTS) · kernel-fire-precursors"
+      "detail": "ACID-FTS · kernel-fire-precursors · Wildfire Flux Explorer"
     },
     {
       "value": "★",
@@ -97,6 +97,38 @@
   ],
   "TOOLS": [
     {
+      "id": "wildfire-flux-explorer",
+      "name": "Wildfire Flux Explorer",
+      "type": "Live Web App + Android APK",
+      "tagline": "Interactive hand-gesture controlled 3D visualization of wildfire impacts on atmosphere-biosphere fluxes",
+      "capability": "Explores pre-fire, during-fire and post-fire phases of energy and environmental fluxes (SH, LH, ET, GPP, VPD, AOD) and 7 vertical ecosystem strata over Indian forest ecosystems (Similipal, Bandhavgarh, Chamba). Use it with the camera (2-stage hand and gesture detection via MediaPipe) or without it (touch, mouse, keyboard), plus voice actions and an audio briefing; the strata can be taken apart layer by layer. Hand tracking runs locally on the device.",
+      "stack": [
+        "Three.js",
+        "WebGL / GLSL",
+        "MediaPipe Tasks Vision",
+        "Web Speech API"
+      ],
+      "status": "Open source · MIT",
+      "maturity": "The numbers in data/sites.json are EXAMPLE placeholders for UI development, not observations. Published Similipal findings are shown separately in the HUD, with citations.",
+      "repo": "https://github.com/murushyam/wildfire-flux-explorer",
+      "related": [
+        {
+          "label": "Live demo",
+          "href": "https://murushyam.github.io/wildfire-flux-explorer/"
+        }
+      ],
+      "images": [
+        "/images/wildfire-flux-explorer/wildfire-flux-explorer.gif",
+        "/images/wildfire-flux-explorer/screenshot.png"
+      ],
+      "highlights": [
+        "Pre-fire, during-fire and post-fire phases over Similipal, Bandhavgarh and Chamba",
+        "7-layer take-apart architecture, from the free troposphere to mineral soil",
+        "With Camera (MediaPipe hand gestures) or Without Camera (touch, mouse, keyboard), plus voice actions; Platform: Web | Android",
+        "The numbers in data/sites.json are EXAMPLE placeholders, not observations"
+      ]
+    },
+    {
       "id": "climate-kernel-emulator",
       "name": "Climate kernel emulator",
       "type": "Python research framework",
@@ -134,9 +166,9 @@
         "Conformal prediction"
       ],
       "status": "Open source · MIT",
-      "maturity": "Doctoral research code (repository: PACI-ICPDA), presented at ONCE-2026.",
+      "maturity": "Doctoral research code (repository: acid-fts, formerly PACI-ICPDA), presented at ONCE-2026.",
       "demo": "fts",
-      "repo": "https://github.com/murushyam/PACI-ICPDA",
+      "repo": "https://github.com/murushyam/acid-fts",
       "related": [
         {
           "label": "FWI forecasting — Hérault",
@@ -160,6 +192,38 @@
       "status": "Open source · in development",
       "maturity": "Core modules work; no results are claimed yet.",
       "repo": "https://github.com/murushyam/kernel-fire-precursors"
+    },
+    {
+      "id": "bb-hygroscopicity-india",
+      "name": "Biomass-burning aerosol hygroscopicity over India",
+      "type": "Research proposal + code scaffold",
+      "tagline": "Does the hygroscopicity of biomass-burning aerosol over India change with altitude?",
+      "capability": "A constraint from CALIOP and ERA5 humidograms, 2006 to 2023, with its CCN implications. The proposal sets out a pre-specified analysis of the CALIOP version 5.00 level 2 aerosol record over India: layers are co-located with ERA5 humidity, smoke is identified by independent fire exposure from active-fire detections and HYSPLIT back trajectories, and the Hänel exponent γ is converted to a lidar-effective hygroscopicity κ_L and propagated to critical dry diameter. All inputs are public.",
+      "stack": [
+        "CALIOP V5.00",
+        "ERA5",
+        "HYSPLIT",
+        "Mixed-effects models"
+      ],
+      "status": "Open source · proposal stage",
+      "maturity": "ACP proposal. Status: proposal stage; analysis code to follow.",
+      "repo": "https://github.com/murushyam/biomass-burning-hygroscopicity-india"
+    },
+    {
+      "id": "heatwave-warm-layer-depth",
+      "name": "How deep does a heatwave reach?",
+      "type": "Research proposal",
+      "tagline": "Warm-layer depth timing, heat-dome control and a physics-constrained spatial-attention model for 1 km reconstruction",
+      "capability": "Tests whether persistent heat-dome circulation produces deeper surface-connected warm layers whose maximum depth leads or coincides with the surface temperature peak, across Hyderabad and Delhi (India), Austin, Prague and Seattle. Warm-layer depth is to be measured from ERA5 and checked against IGRA radiosondes, and a Physics-Constrained Spatial-Attention Network (PC-SAN) for 1 km reconstruction is to be benchmarked against four baselines.",
+      "stack": [
+        "ERA5",
+        "IGRA radiosondes",
+        "WRF",
+        "Spatial attention"
+      ],
+      "status": "Research proposal",
+      "maturity": "Finalized research proposal, ready for implementation and manuscript preparation.",
+      "repo": "https://github.com/murushyam/heatwave-warm-layer-depth"
     },
     {
       "id": "qrc",
