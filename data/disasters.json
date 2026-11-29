@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:22:29.156Z",
+  "fetchedAt": "2026-11-29T07:44:08.956Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Egypt"
+      "country": "Libya"
     },
     {
       "id": "Q133574091",
@@ -225,7 +225,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Ghana"
+      "country": "Nigeria"
     },
     {
       "id": "Q141182413",
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
@@ -320,7 +320,7 @@
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "South Africa"
     },
     {
