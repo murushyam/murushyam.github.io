@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T20:43:11.211Z",
+  "fetchedAt": "2026-11-30T08:45:42.117Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -340,6 +340,7 @@
       "country": "People's Republic of China"
     }
   ],
+  "lastError": "india: Wikidata 502",
   "india": [
     {
       "id": "Q118289190",
