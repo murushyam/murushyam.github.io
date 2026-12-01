@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T08:45:42.117Z",
+  "fetchedAt": "2026-12-01T02:43:43.135Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "tsunami",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "Nepal"
-    },
-    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Cameroon"
+      "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flash flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -265,7 +265,7 @@
       "deaths": 784,
       "date": "2024-08-31T00:00:00Z",
       "type": "typhoon",
-      "country": "Philippines"
+      "country": "Vietnam"
     },
     {
       "id": "Q124060919",
@@ -340,7 +340,6 @@
       "country": "People's Republic of China"
     }
   ],
-  "lastError": "india: Wikidata 502",
   "india": [
     {
       "id": "Q118289190",
@@ -371,7 +370,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Bangladesh"
     },
     {
@@ -403,7 +402,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "India"
     },
     {
@@ -436,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Oman"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
