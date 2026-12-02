@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T02:43:43.135Z",
+  "fetchedAt": "2026-12-02T03:08:49.120Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Kenya"
     },
     {
       "id": "Q111598844",
@@ -370,7 +370,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Bangladesh"
     },
     {
@@ -402,7 +402,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "India"
     },
     {
