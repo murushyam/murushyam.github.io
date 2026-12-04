@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T07:53:57.066Z",
+  "fetchedAt": "2026-12-04T08:04:12.890Z",
   "year": [
     {
       "id": "Q140352499",
@@ -177,7 +177,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Somalia"
     },
     {
       "id": "Q112666390",
@@ -232,7 +232,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Ethiopia"
     },
     {
       "id": "Q111598844",
@@ -340,7 +340,6 @@
       "country": "People's Republic of China"
     }
   ],
-  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
@@ -371,7 +370,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Bangladesh"
     },
     {
@@ -403,7 +402,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "India"
     },
     {
