@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T08:06:10.425Z",
+  "fetchedAt": "2026-12-05T20:43:55.207Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
+    },
+    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
-      "country": "Nepal"
+      "country": "Ghana"
     },
     {
       "id": "Q38130629",
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
@@ -340,7 +340,6 @@
       "country": "People's Republic of China"
     }
   ],
-  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
@@ -348,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Sri Lanka"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
@@ -380,7 +379,7 @@
       "deaths": 106,
       "date": "2020-05-16T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Sri Lanka"
+      "country": "Bangladesh"
     },
     {
       "id": "Q100606487",
@@ -436,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Oman"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
