@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:01:34.559Z",
+  "fetchedAt": "2026-12-05T08:06:10.425Z",
   "year": [
     {
       "id": "Q140352499",
@@ -340,6 +340,7 @@
       "country": "People's Republic of China"
     }
   ],
+  "lastError": "decade: Wikidata 504",
   "india": [
     {
       "id": "Q118289190",
@@ -347,7 +348,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Sri Lanka"
     },
     {
       "id": "Q128098219",
@@ -370,7 +371,7 @@
       "title": "2022 India–Bangladesh floods",
       "deaths": 116,
       "date": "2022-05-23T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Bangladesh"
     },
     {
@@ -379,7 +380,7 @@
       "deaths": 106,
       "date": "2020-05-16T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Sri Lanka"
     },
     {
       "id": "Q100606487",
@@ -402,7 +403,7 @@
       "title": "2021 Uttarakhand glacial outburst flood",
       "deaths": 70,
       "date": "2021-02-07T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "India"
     },
     {
@@ -435,7 +436,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
@@ -445,6 +446,5 @@
       "type": "flood",
       "country": "India"
     }
-  ],
-  "lastError": "india: Wikidata 502"
+  ]
 }
