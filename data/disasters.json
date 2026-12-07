@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T20:44:55.705Z",
+  "fetchedAt": "2026-12-07T08:38:44.649Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -121,7 +121,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Egypt"
     },
     {
       "id": "Q133574091",
@@ -217,15 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Malawi"
-    },
-    {
-      "id": "Q126961247",
-      "title": "2024 West African floods",
-      "deaths": 1500,
-      "date": "2024-01-01T00:00:00Z",
-      "type": "flood",
-      "country": "Niger"
+      "country": "Mozambique"
     },
     {
       "id": "Q141182413",
@@ -234,6 +226,14 @@
       "date": "2026-08-26T00:00:00Z",
       "type": "flood",
       "country": "Nepal"
+    },
+    {
+      "id": "Q126961247",
+      "title": "2024 West African floods",
+      "deaths": 1500,
+      "date": "2024-01-01T00:00:00Z",
+      "type": "flood",
+      "country": "Nigeria"
     },
     {
       "id": "Q38130629",
@@ -256,7 +256,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
