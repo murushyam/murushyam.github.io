@@ -1,9 +1,9 @@
 {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en",
-  "fetchedAt": "2026-12-06T20:44:55.088Z",
-  "citations": 46,
-  "citationsSince": 46,
+  "fetchedAt": "2026-12-08T18:51:14.819Z",
+  "citations": 45,
+  "citationsSince": 45,
   "hIndex": 3,
   "hIndexSince": 3,
   "i10": 2,
@@ -28,7 +28,7 @@
     },
     {
       "year": 2026,
-      "citations": 16
+      "citations": 15
     }
   ],
   "papers": [
@@ -38,7 +38,7 @@
       "authors": "MSS Sunder, VA Tikkiwal, A Kumar, B Tyagi",
       "venue": "AI 4 (4), 787-811",
       "year": 2023,
-      "citations": 21
+      "citations": 20
     },
     {
       "title": "Seasonal analysis of long-term (1970–2020) rainfall variability using clustering and wavelet transform approach in the Mahi River Basin, India",
@@ -112,6 +112,5 @@
       "year": 2022,
       "citations": 0
     }
-  ],
-  "lastError": "2026-12-08T02:21:51.795Z 403 Forbidden for https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en&cstart=0&pagesize=100"
+  ]
 }
