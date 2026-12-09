@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T18:51:15.403Z",
+  "fetchedAt": "2026-12-09T11:44:01.772Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "tsunami",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -217,7 +217,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Madagascar"
+      "country": "Malawi"
     },
     {
       "id": "Q126961247",
@@ -232,7 +232,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -248,7 +248,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Iran"
     },
     {
@@ -313,7 +313,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Ethiopia"
     },
     {
       "id": "Q111598844",
@@ -347,7 +347,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
