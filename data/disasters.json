@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T23:11:47.249Z",
+  "fetchedAt": "2026-12-11T15:27:09.160Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -70,7 +70,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -86,7 +86,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "forest fire",
+      "type": "wildfire",
       "country": "Spain"
     },
     {
@@ -144,7 +144,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "tsunami",
       "country": "Indonesia"
     },
     {
@@ -208,7 +208,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -220,20 +220,20 @@
       "country": "Mozambique"
     },
     {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "Nepal"
-    },
-    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "glacier lake outburst flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -296,7 +296,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Iran"
     },
     {
@@ -320,7 +320,7 @@
       "title": "2022 KwaZulu-Natal floods",
       "deaths": 435,
       "date": "2022-04-08T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "South Africa"
     },
     {
@@ -435,7 +435,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
