@@ -1,7 +1,7 @@
 {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en",
-  "fetchedAt": "2026-12-10T23:11:46.653Z",
+  "fetchedAt": "2026-12-14T14:34:38.832Z",
   "citations": 46,
   "citationsSince": 46,
   "hIndex": 3,
@@ -112,6 +112,5 @@
       "year": 2022,
       "citations": 0
     }
-  ],
-  "lastError": "2026-12-13T21:58:41.380Z 403 Forbidden for https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en&cstart=0&pagesize=100"
+  ]
 }

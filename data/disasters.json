@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T21:58:41.904Z",
+  "fetchedAt": "2026-12-14T14:34:39.344Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -48,6 +48,14 @@
       "date": "2026-02-06T00:00:00Z",
       "type": "tropical cyclone",
       "country": ""
+    },
+    {
+      "id": "Q142564030",
+      "title": "2026 Huining earthquake",
+      "deaths": 61,
+      "date": "2026-12-14T00:00:00Z",
+      "type": "earthquake",
+      "country": "People's Republic of China"
     },
     {
       "id": "Q140735282",
@@ -121,7 +129,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Egypt"
     },
     {
       "id": "Q133574091",
@@ -144,7 +152,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -177,7 +185,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -225,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Niger"
     },
     {
       "id": "Q141182413",
@@ -256,7 +264,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -296,7 +304,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Iran"
     },
     {
@@ -313,7 +321,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Uganda"
     },
     {
       "id": "Q111598844",
