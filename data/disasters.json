@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T14:34:39.344Z",
+  "fetchedAt": "2026-12-15T14:12:54.185Z",
   "year": [
     {
       "id": "Q140352499",
@@ -78,7 +78,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -152,7 +152,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -185,7 +185,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -228,20 +228,20 @@
       "country": "Mozambique"
     },
     {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flash flood",
+      "country": "Nepal"
+    },
+    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Niger"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "Nepal"
+      "country": "Nigeria"
     },
     {
       "id": "Q38130629",
@@ -264,7 +264,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -321,7 +321,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Uganda"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
@@ -355,7 +355,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Myanmar"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
