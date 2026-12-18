@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T13:04:36.064Z",
+  "fetchedAt": "2026-12-18T22:13:19.694Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -152,7 +152,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "tsunami",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -233,7 +233,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Cameroon"
+      "country": "Ghana"
     },
     {
       "id": "Q141182413",
@@ -256,7 +256,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -321,7 +321,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Uganda"
+      "country": "Kenya"
     },
     {
       "id": "Q111598844",
@@ -387,7 +387,7 @@
       "deaths": 106,
       "date": "2020-05-16T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Sri Lanka"
     },
     {
       "id": "Q100606487",
@@ -443,7 +443,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Oman"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
