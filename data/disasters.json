@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T05:29:34.512Z",
+  "fetchedAt": "2026-12-19T12:35:10.164Z",
   "year": [
     {
       "id": "Q140352499",
@@ -256,7 +256,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "landslide",
+      "type": "natural disaster",
       "country": "Sudan"
     },
     {
@@ -321,7 +321,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
@@ -348,7 +348,6 @@
       "country": "People's Republic of China"
     }
   ],
-  "lastError": "decade: Wikidata 500",
   "india": [
     {
       "id": "Q118289190",
@@ -444,7 +443,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Pakistan"
+      "country": "Oman"
     },
     {
       "id": "Q136357421",
