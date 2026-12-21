@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:56:37.838Z",
+  "fetchedAt": "2026-12-21T15:51:35.546Z",
   "year": [
     {
       "id": "Q140352499",
@@ -106,6 +106,7 @@
       "country": "Japan"
     }
   ],
+  "lastError": "india: Wikidata 403",
   "decade": [
     {
       "id": "Q116691303",
