@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:51:12.783Z",
+  "fetchedAt": "2026-12-22T14:24:50.962Z",
   "year": [
     {
       "id": "Q140352499",
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -152,7 +152,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "tsunami",
       "country": "Indonesia"
     },
     {
@@ -185,7 +185,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -228,20 +228,20 @@
       "country": "Madagascar"
     },
     {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
+    },
+    {
       "id": "Q126961247",
       "title": "2024 West African floods",
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Niger"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
-      "country": "Nepal"
+      "country": "Nigeria"
     },
     {
       "id": "Q38130629",
@@ -304,7 +304,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Iran"
     },
     {
@@ -344,7 +344,7 @@
       "title": "2021 Henan floods",
       "deaths": 398,
       "date": "2021-01-01T00:00:00Z",
-      "type": "National level-III emergency response for disaster relief",
+      "type": "flood",
       "country": "People's Republic of China"
     }
   ],
@@ -453,5 +453,6 @@
       "type": "flood",
       "country": "India"
     }
-  ]
+  ],
+  "lastError": "india: Wikidata 500"
 }
