@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T23:22:09.644Z",
+  "fetchedAt": "2026-12-23T06:18:52.520Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "national level-II emergency response for disaster relief",
       "country": "Nepal"
     },
     {
@@ -30,7 +30,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "landslide",
+      "type": "flood",
       "country": "Brazil"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -94,7 +94,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "wildfire",
+      "type": "forest fire",
       "country": "Spain"
     },
     {
@@ -129,7 +129,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Libya"
+      "country": "Egypt"
     },
     {
       "id": "Q133574091",
@@ -152,7 +152,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "tsunami",
       "country": "Indonesia"
     },
     {
@@ -185,7 +185,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Kenya"
+      "country": "Mozambique"
     },
     {
       "id": "Q112666390",
@@ -225,7 +225,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
+      "country": "Malawi"
     },
     {
       "id": "Q126961247",
@@ -233,14 +233,14 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
     },
     {
       "id": "Q141182413",
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -355,7 +355,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
