@@ -728,5 +728,5 @@
       "date": "2026-11-22T12:40:28.000Z"
     }
   ],
-  "lastError": "2026-12-23T23:17:37.311Z 403 Forbidden for https://www.theguardian.com/environment/climate-crisis/rss"
+  "lastError": "2026-12-24T06:26:55.570Z 429 Too Many Requests for https://news.google.com/rss/search?q=climate%20change%20OR%20global%20warming%20OR%20%22extreme%20weather%22%20when%3A3d&hl=en-IN&gl=IN&ceid=IN:en"
 }
