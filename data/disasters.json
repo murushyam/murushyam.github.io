@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:52:42.221Z",
+  "fetchedAt": "2026-12-26T06:18:49.874Z",
   "year": [
     {
       "id": "Q140352499",
@@ -14,7 +14,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
+      "type": "flash flood",
       "country": "Nepal"
     },
     {
@@ -38,7 +38,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -102,7 +102,7 @@
       "title": "2026 Los Gallardos wildfire",
       "deaths": 14,
       "date": "2026-07-01T00:00:00Z",
-      "type": "wildfire",
+      "type": "forest fire",
       "country": "Spain"
     },
     {
@@ -193,7 +193,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -233,15 +233,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
-      "country": "Nepal"
+      "country": "South Africa"
     },
     {
       "id": "Q126961247",
@@ -249,7 +241,15 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -272,7 +272,7 @@
       "title": "2025 Sumatra floods and landslides",
       "deaths": 836,
       "date": "2025-11-01T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Indonesia"
     },
     {
@@ -312,7 +312,7 @@
       "title": "2017 Iran–Iraq earthquake",
       "deaths": 474,
       "date": "2017-11-12T00:00:00Z",
-      "type": "natural disaster",
+      "type": "earthquake",
       "country": "Iran"
     },
     {
@@ -321,7 +321,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "India"
     },
     {
       "id": "Q96370224",
@@ -329,7 +329,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Djibouti"
     },
     {
       "id": "Q111598844",
@@ -363,7 +363,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q128098219",
@@ -451,7 +451,7 @@
       "deaths": 30,
       "date": "2021-09-24T00:00:00Z",
       "type": "North Indian Ocean tropical cyclone",
-      "country": "Iran"
+      "country": "Pakistan"
     },
     {
       "id": "Q136357421",
