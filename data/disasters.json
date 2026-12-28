@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T22:30:28.502Z",
+  "fetchedAt": "2026-12-28T07:02:19.209Z",
   "year": [
     {
       "id": "Q140352499",
@@ -38,7 +38,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -86,7 +86,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -193,7 +193,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Ethiopia"
+      "country": "Kenya"
     },
     {
       "id": "Q112666390",
@@ -240,7 +240,7 @@
       "title": "2026 Nepal–Tibet floods",
       "deaths": 1500,
       "date": "2026-08-26T00:00:00Z",
-      "type": "glacier lake outburst flood",
+      "type": "flood",
       "country": "Nepal"
     },
     {
@@ -249,7 +249,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Nigeria"
+      "country": "Ghana"
     },
     {
       "id": "Q38130629",
