@@ -18,7 +18,7 @@ export function Evidence() {
     <section id="evidence" className="relative px-5 py-20 sm:px-10 lg:pl-48 lg:pr-16" aria-labelledby="evidence-h">
       <div className="grid gap-5 xl:grid-cols-[1.4fr_1fr]">
         <div className="reveal glass rounded-2xl p-6 sm:p-7">
-          <h2 id="evidence-h" className="hud">Peer-reviewed evidence</h2>
+          <h2 id="evidence-h" className="hud">Peer-reviewed publications</h2>
           <div className="mt-3 flex flex-wrap gap-1.5 font-mono text-[10px] text-white/45">
             {(['Q1', 'Q2', 'Q3', 'Q4'] as const).map((q) => (
               <span key={q} className={`rounded-full border px-2 py-0.5 ${Q_STYLE[q]}`}>{q}</span>
@@ -38,6 +38,7 @@ export function Evidence() {
                         <span title={p.quartileNote || p.quartile} className={`cursor-help rounded-full border px-1.5 py-px text-[10px] font-semibold ${Q_STYLE[p.quartile] ?? 'border-white/20'}`}>{p.quartile}</span>
                       )}
                       {p.venue}
+                      {p.url && <a href={p.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white">DOI ↗</a>}
                     </div>
                   </div>
                   {m ? (

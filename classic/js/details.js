@@ -167,7 +167,7 @@
       title: 'Adaptive Meta-Stacking with TreeSHAP',
       subtitle: 'Ensemble Meta-Learner & Explainable AI',
       badge: 'Explainable AI (XAI)',
-      abstract: `Predictions from Bi-LSTM-Attention, Quantum Reservoir Computing, VMD-ARIMA, and WRF-Chem are meta-stacked using an adaptive gradient-boosted ensemble (XGBoost, CatBoost, LightGBM). TreeSHAP (SHapley Additive exPlanations) provides exact game-theoretic feature attributions for every forecast, revealing which physical driver (soil moisture, wind gust, or VPD) contributed to each fire alert.`,
+      abstract: `Predictions from Bi-LSTM-Attention, Quantum Reservoir Computing, and VMD-ARIMA are meta-stacked using an adaptive gradient-boosted ensemble (XGBoost, CatBoost, LightGBM). TreeSHAP (SHapley Additive exPlanations) provides exact game-theoretic feature attributions for every forecast, revealing which physical driver (soil moisture, wind gust, or VPD) contributed to each fire alert.`,
       keyMetrics: [
         { label: 'Meta-Stacking R²', val: '0.912', color: 'var(--emerald)' },
         { label: 'SHAP Transparency', val: '100% Attribution', color: 'var(--cyan)' },

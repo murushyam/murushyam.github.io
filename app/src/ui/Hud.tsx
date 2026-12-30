@@ -7,8 +7,9 @@ import { lite, setLite } from '../lib/lite'
 const ACCENTS = ['124 240 176', '255 210 122', '255 138 61', '143 198 255', '182 243 106']
 const NAV = [
   ['Capabilities', '#capabilities'],
-  ['Tools', '#tools'],
-  ['Engage', '#engage'],
+  ['Research', '#tools'],
+  ['Publications', '#evidence'],
+  ['Collaborate', '#engage'],
   ['Contact', '#console'],
   ['Live weather', '#weather-globe'],
 ] as const

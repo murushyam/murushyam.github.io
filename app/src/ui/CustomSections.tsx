@@ -11,7 +11,7 @@ export function CustomSections() {
           <div className="mt-14 grid gap-5 lg:grid-cols-2 xl:grid-cols-3">
             {s.cards.map((c, i) => (
               <article key={c.title + i} className="reveal glass corner flex flex-col rounded-2xl p-6 sm:p-7" data-delay={i * 0.06}>
-                <h3 className="font-display text-[1.7rem] leading-tight">{c.title}</h3>
+                <h3 className={s.id === 'manuscripts' ? 'font-display text-[1.3rem] leading-snug' : 'font-display text-[1.7rem] leading-tight'}>{c.title}</h3>
                 <p className="mt-3 whitespace-pre-line text-[14.5px] leading-relaxed text-white/75">{c.text}</p>
                 {c.link && (
                   <div className="mt-auto pt-5">

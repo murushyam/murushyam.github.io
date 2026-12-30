@@ -57,8 +57,8 @@ export function Storefront() {
   return (
     <section id="tools" className="relative px-5 py-28 sm:px-10 lg:pl-48 lg:pr-16">
       <SectionHead
-        kicker="02 · Research tools"
-        title={<>Research tools <em className="text-white/60">& open code</em></>}
+        kicker="02 · Research projects"
+        title={<>Research projects <em className="text-white/60">& open code</em></>}
         lede="Methods from my doctoral and collaborative research. Public code is linked to its repository; everything else is labelled for what it is."
       />
       <div className="mt-14 grid gap-5 lg:grid-cols-2">

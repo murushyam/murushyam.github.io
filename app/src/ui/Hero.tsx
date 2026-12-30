@@ -34,41 +34,47 @@ export function Hero() {
             <span className="h-2 w-2 rounded-full bg-[color:var(--accent)] shadow-[0_0_10px_var(--accent)]" aria-hidden />
             {OPEN_TO}
           </span>
+          <a href={SITE.links.scholar} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-[13px] text-white/85 transition hover:border-[color:var(--accent)]">Google Scholar</a>
+          <a href={SITE.links.orcid} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-[13px] text-white/85 transition hover:border-[color:var(--accent)]">ORCID</a>
+          <a href={SITE.links.linkedin} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-[13px] text-white/85 transition hover:border-[color:var(--accent)]">LinkedIn</a>
           <a href={SITE.cv} download className="rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-[13px] text-white/85 transition hover:border-[color:var(--accent)] hover:text-white">
             CV (PDF) ↓
           </a>
         </div>
 
         <h1 className="font-hero text-[clamp(2.5rem,6.8vw,6.4rem)] leading-[0.94] tracking-[-0.02em]">
-          <span className="block overflow-hidden"><span data-hero-line className="block">Welcome to my Portfolio.</span></span>
-          <span className="block overflow-hidden"><span data-hero-line className="block italic text-[color:var(--accent)]">I am M. S. Shyam Sunder</span></span>
+          <span className="block overflow-hidden"><span data-hero-line className="block">M. S. Shyam Sunder</span></span>
+          <span className="block overflow-hidden"><span data-hero-line className="block italic text-[color:var(--accent)]">Wildfire &amp; climate AI</span></span>
         </h1>
         <p data-hero-fade className="mt-6 max-w-[720px] text-[clamp(1.05rem,1.4vw,1.25rem)] leading-relaxed text-white/85">
-          I am a computational Earth and atmospheric scientist bridging <strong className="font-medium text-white">satellite remote sensing</strong>, <strong className="font-medium text-white">physics-guided AI</strong>, and <strong className="font-medium text-white">quantum computing</strong> to develop predictive intelligence for climate extremes and environmental resilience.
+          I am a doctoral researcher in Earth and atmospheric sciences. I combine <strong className="font-medium text-white">satellite remote sensing</strong>, <strong className="font-medium text-white">domain-constrained machine learning</strong>, and <strong className="font-medium text-white">quantum computing</strong> to forecast and understand wildfire, fire weather and air quality.
         </p>
 
         <div data-hero-fade className="mt-5 max-w-[720px] rounded-xl border border-white/10 bg-black/40 p-4 backdrop-blur-md">
           <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-wider text-[color:var(--accent)]">
             <span>Doctoral Research Focus · NIT Rourkela</span>
-            <span className="text-white/40">Aug 2021 – Present</span>
+            <span className="text-white/60">Thesis submitted 19 August 2026</span>
           </div>
           <p className="mt-1.5 text-[13.5px] leading-relaxed text-white/75">
-            My Ph.D. thesis investigates <em className="text-white/90">"Decoding Atmosphere–Biosphere flux Nexus in the Phase of Wildfire using AI techniques over Heterogeneous Forest Ecosystem"</em>—unravelling turbulent heat flux regime shifts, compound heatwave-drought feedbacks, and multi-horizon early warnings across Indian biomes.
+            My Ph.D. thesis, <em className="text-white/90">"Decoding Atmosphere-Biosphere Nexus in the Phase of Wildfire using AI Techniques over Heterogeneous Forest Ecosystem"</em>, examines wildfire effects on land–atmosphere exchange and develops multi-horizon forecasts of fire danger. Defence expected around the first week of February 2027; degree expected around March 2027.
           </p>
         </div>
 
         <div data-hero-fade className="mt-7 flex flex-wrap items-center gap-2 max-w-[720px]">
           <span className="chip">🛰️ Multi-Sensor EO & GIS</span>
           <span className="chip">🔥 Wildfire Flux Dynamics</span>
-          <span className="chip">🧠 Explainable AI / SHAP</span>
+          <span className="chip">🧠 Uncertainty-Calibrated AI</span>
           <span className="chip">⚛️ Quantum Reservoir Computing</span>
-          <span className="chip">🌪️ WRF-Chem Simulations</span>
+          <span className="chip">🌪️ Air Quality</span>
           <span className="chip">🌊 Hydro-Meteorology</span>
         </div>
 
         <div data-hero-fade className="mt-8 flex flex-wrap gap-3">
           <button className="btn btn-primary" onClick={() => scrollToTarget('#tools')}>
-            Research tools & code <span aria-hidden>→</span>
+            Research projects & code <span aria-hidden>→</span>
+          </button>
+          <button className="btn btn-ghost" onClick={() => scrollToTarget('#evidence')}>
+            Publications
           </button>
           <button className="btn btn-ghost" onClick={() => scrollToTarget('#weather-globe')}>
             🌍 Live Weather & 3D Globe

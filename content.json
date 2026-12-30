@@ -1,10 +1,10 @@
 {
-  "OPEN_TO": "Open to remote climate-risk & AI research roles · postdoc / research scientist",
+  "OPEN_TO": "Open to postdoc positions from March 2027",
   "HERO_STATS": [
     {
-      "value": "6+",
+      "value": "6",
       "label": "Peer-reviewed publications",
-      "detail": "Phys. Chem. Earth · Mausam · AI (MDPI) · AAQR · Acta Geophys."
+      "detail": "Phys. Chem. Earth · Mausam · AI (MDPI) · AAQR · Acta Geophys. · Springer"
     },
     {
       "value": "6+",
@@ -25,17 +25,18 @@
   "CAPABILITIES": [
     {
       "code": "CAP-01",
-      "title": "Physics-Guided AI & Causal Discovery",
-      "lede": "Forecasting models that respect thermodynamics and recover the causal wiring of the Earth system — not just its correlations.",
+      "title": "Domain-Constrained & Uncertainty-Calibrated Forecasting",
+      "lede": "Multi-horizon forecasts of fire danger and wind that combine atmospheric and satellite data with physical constraints, adaptive model fusion and calibrated uncertainty.",
       "frameworks": [
         "ACID-FTS",
-        "PCMCI+",
-        "SHAP / LIME",
-        "PINNs",
-        "LSTM / Transformers"
+        "Adaptive model fusion",
+        "Deep learning",
+        "Conformal prediction",
+        "SHAP / LIME"
       ],
       "impact": [
-        "Multi-horizon forest-fire danger forecasting (1, 7, 14 and 30-day horizons)",
+        "Multi-horizon forest-fire danger forecasting (1 to 30 days)",
+        "Spatio-temporal wind-speed prediction over Similipal Biosphere Reserve",
         "Heatwave–drought–fire compound-event analysis (Uttarakhand 2022)",
         "Wildfire impacts on surface energy fluxes and land–atmosphere coupling (Similipal)"
       ],
@@ -49,17 +50,19 @@
     {
       "code": "CAP-02",
       "title": "Quantum Machine Learning for Earth Systems",
-      "lede": "Exploring what quantum reservoirs and quantum kernels can — and cannot yet — add to chaotic climate and fire-weather signals.",
+      "lede": "Neutral-atom quantum reservoirs, quantum convolutional networks and quantum kernels for fire-weather forecasting and burned-area mapping, evaluated alongside classical methods.",
       "frameworks": [
         "Quantum Reservoir Computing",
+        "Julia / Bloqade.jl",
+        "Qiskit",
         "Quantum kernels",
         "Classiq SDK (Qmod)",
-        "PennyLane",
-        "Qiskit"
+        "PennyLane"
       ],
       "impact": [
-        "Benchmarking quantum reservoirs against LSTM / ESN baselines for fire-weather series (thesis work, ongoing)",
-        "Leakage-controlled quantum-vs-classical kernel benchmark (kernel-fire-precursors)",
+        "Phys-TE-RydQRC-NOAA: forecasting ERC, VPD and U10 across California with neutral-atom quantum reservoirs",
+        "QACD: hybrid quantum-classical burned-area change detection, co-authored with Cagin Bera Bay and others",
+        "Contributor to the Quantum for Wildfires collaboration",
         "Womanium 2024 project: classically verifiable quantum advantage from a computational Bell test"
       ],
       "metric": {
@@ -71,21 +74,22 @@
     },
     {
       "code": "CAP-03",
-      "title": "Multi-Sensor Earth Observation & Hydro-Meteorology",
-      "lede": "From airborne hyperspectral cubes to radar interferometry and mesoscale chemistry models.",
+      "title": "Multi-Sensor Earth Observation & Air Quality",
+      "lede": "Integrating optical, thermal and atmospheric satellite observations with reanalysis to study wildfire impacts, ecosystem recovery and air quality.",
       "frameworks": [
         "Google Earth Engine",
-        "AVIRIS-NG",
-        "Sentinel-2",
         "MODIS",
+        "Sentinel-2",
+        "TROPOMI",
         "ERA5",
-        "WRF-Chem",
+        "AVIRIS-NG",
         "DInSAR / PSInSAR"
       ],
       "impact": [
+        "Similipal & Uttarakhand wildfire impact and recovery mapping",
+        "Explainable machine learning for spatial PM2.5 over Singapore",
         "Bio-optical water-quality retrieval — Vembanad Lake (CDOM, Chl-a, TSS)",
-        "Ground-subsidence mapping with radar interferometry (IIT Madras, ONGC area)",
-        "Similipal & Uttarakhand wildfire impact and recovery mapping (SAVI / VCI)"
+        "Ground-subsidence mapping with radar interferometry (IIT Madras, ONGC area)"
       ],
       "metric": {
         "k": "Field-to-orbit",
@@ -96,6 +100,80 @@
     }
   ],
   "TOOLS": [
+    {
+      "id": "acid-fts",
+      "name": "ACID-FTS",
+      "type": "Python research framework",
+      "tagline": "Adaptive Causal-Informed and Domain-Constrained Fuzzy Time Series for fire forecasting",
+      "capability": "Forecasts wildfire danger at 1 to 30 day horizons from ERA5 and MODIS predictors. The framework combines variational mode decomposition and fuzzy residual learning, causal meta-learners, attention models, adaptive model fusion and conformal prediction intervals.",
+      "stack": [
+        "Python",
+        "Fuzzy time series",
+        "Causal meta-learners",
+        "Adaptive model fusion",
+        "Conformal prediction"
+      ],
+      "status": "Open source · MIT",
+      "maturity": "Manuscript: Submitted. Doctoral research code, presented at ONCE-2026; includes sample data and unit tests.",
+      "demo": "fts",
+      "repo": "https://github.com/murushyam/acid-fts",
+      "related": [
+        {
+          "label": "FWI forecasting — Hérault",
+          "href": "https://github.com/murushyam/IFM_Forecasting_Herault"
+        }
+      ]
+    },
+    {
+      "id": "qacd",
+      "name": "QACD",
+      "type": "Doctoral research",
+      "tagline": "Multi-temporal forest fire change detection using attention-driven deep learning and quantum computing",
+      "capability": "A hybrid quantum-classical model that maps burned areas from bi-temporal Landsat-8 imagery. Evaluated on nine wildfire events across North America, Australia and India, with zero-shot transfer to fragmented Indian forest burns. Co-authored with Cagin Bera Bay and others.",
+      "stack": [
+        "Python",
+        "Attention-driven deep learning",
+        "Quantum machine learning",
+        "Landsat-8"
+      ],
+      "status": "Submitted",
+      "maturity": "Manuscript: Submitted. The linked public repository (a fork) contains related Qiskit code for quantum convolutional change detection.",
+      "related": [
+        {
+          "label": "Related Qiskit code",
+          "href": "https://github.com/murushyam/qcnn_change_detection"
+        }
+      ]
+    },
+    {
+      "id": "phys-te-rydqrc-noaa",
+      "name": "Phys-TE-RydQRC-NOAA",
+      "type": "Quantum machine learning research",
+      "tagline": "Neutral-atom quantum reservoir computing for fire weather across California",
+      "capability": "A neutral-atom quantum reservoir computing framework implemented in Julia and Bloqade.jl. It forecasts the energy release component (ERC), vapour pressure deficit (VPD) and 10 m wind speed (U10) across California.",
+      "stack": [
+        "Julia",
+        "Bloqade.jl",
+        "Neutral-atom quantum computing",
+        "Quantum reservoir computing"
+      ],
+      "status": "Research project",
+      "maturity": "Research framework."
+    },
+    {
+      "id": "similipal-wind",
+      "name": "Similipal wind-speed prediction",
+      "type": "Doctoral research",
+      "tagline": "Spatio-temporal wind-speed prediction over Similipal Biosphere Reserve",
+      "capability": "A hybrid approach combining machine learning, deep learning and generative algorithms to predict wind speed across space and time over the Similipal Biosphere Reserve.",
+      "stack": [
+        "Machine learning",
+        "Deep learning",
+        "Generative models"
+      ],
+      "status": "Submitted",
+      "maturity": "Manuscript: Submitted."
+    },
     {
       "id": "wildfire-flux-explorer",
       "name": "Wildfire Flux Explorer",
@@ -153,30 +231,6 @@
       ]
     },
     {
-      "id": "acid-fts",
-      "name": "ACID-FTS",
-      "type": "Python research framework",
-      "tagline": "Adaptive causal-informed fuzzy time-series forecasting",
-      "capability": "Multi-phase pipeline that forecasts the Fire Weather Index, active-fire count and burnt area at 1, 7, 14 and 30-day horizons: VMD-fuzzy models, PCMCI causal driver selection, causal attention, error stacking and conformal prediction intervals, with Wilcoxon significance testing.",
-      "stack": [
-        "Python",
-        "PCMCI",
-        "VMD",
-        "Fuzzy time series",
-        "Conformal prediction"
-      ],
-      "status": "Open source · MIT",
-      "maturity": "Doctoral research code (repository: acid-fts, formerly PACI-ICPDA), presented at ONCE-2026.",
-      "demo": "fts",
-      "repo": "https://github.com/murushyam/acid-fts",
-      "related": [
-        {
-          "label": "FWI forecasting — Hérault",
-          "href": "https://github.com/murushyam/IFM_Forecasting_Herault"
-        }
-      ]
-    },
-    {
       "id": "kernel-fire",
       "name": "kernel-fire-precursors",
       "type": "Python research package",
@@ -218,7 +272,6 @@
       "stack": [
         "ERA5",
         "IGRA radiosondes",
-        "WRF",
         "Spatial attention"
       ],
       "status": "Research proposal",
@@ -236,8 +289,8 @@
         "Classiq Qmod",
         "Qiskit"
       ],
-      "status": "Research in progress",
-      "maturity": "Code not yet public; related quantum work from the Womanium 2024 programme is linked.",
+      "status": "Manuscript under preparation",
+      "maturity": "Manuscript on LSTM and quantum reservoir computing models under preparation. Related quantum work from the Womanium 2024 programme is linked.",
       "demo": "qrc",
       "related": [
         {
@@ -286,9 +339,9 @@
   "ENGAGEMENTS": [
     {
       "k": "01",
-      "title": "Postdoctoral & Research Roles",
-      "for": "University labs · national centres · climate-risk teams · remote",
-      "body": "Looking for postdoctoral or research-scientist roles in AI for climate resilience, wildfire and fire-weather modelling, and Earth observation — on-site or remote.",
+      "title": "Postdoctoral Positions & Fellowships",
+      "for": "University labs · national centres · climate & Earth observation research groups",
+      "body": "Open to postdoc positions from March 2027. I am seeking postdoctoral positions and fellowships in wildfire and fire-weather forecasting, Earth observation, climate extremes and quantum machine learning.",
       "bullets": [
         "Reproducible research pipelines",
         "Proposal & manuscript writing",
@@ -301,10 +354,10 @@
       "k": "02",
       "title": "Research Collaboration",
       "for": "Research groups · agencies · geospatial & climate-risk teams",
-      "body": "WRF-Chem runs, causal and explainable ML pipelines, hyperspectral processing and radar interferometry, delivered as documented, reproducible analyses.",
+      "body": "Collaborative work on domain-constrained and explainable machine learning, multi-sensor satellite analysis, hyperspectral processing and radar interferometry, delivered as documented, reproducible analyses.",
       "bullets": [
-        "WRF / WRF-Chem simulations",
-        "Causal & explainable ML",
+        "Earth observation & atmospheric data analysis",
+        "Uncertainty-calibrated & explainable ML",
         "Hyperspectral + DInSAR/PSInSAR analytics"
       ],
       "cta": "Propose a project",
@@ -329,40 +382,58 @@
       "venue": "Physics and Chemistry of the Earth",
       "title": "Impacts of wildfire over land and atmosphere in Similipal Biosphere Reserve, Odisha, India",
       "quartile": "Q1",
-      "quartileNote": "SJR 2025 · Q1 in Geophysics and in Geochemistry & Petrology; Scopus CiteScore Q1"
+      "quartileNote": "SJR 2025 · Q1 in Geophysics and in Geochemistry & Petrology; Scopus CiteScore Q1",
+      "id": "impacts-of-wildfire-over-land-and-atmosphere-in-similipal-bi",
+      "url": "https://doi.org/10.1016/j.pce.2025.104177",
+      "details": "Authors: Sunder, M. S. Shyam, Kumar, M., and Tyagi, B."
     },
     {
       "y": 2025,
       "venue": "Mausam 76(4)",
       "title": "From flames to recovery: ecosystem resilience in Uttarakhand’s 2022 forest fires",
       "quartile": "Q3",
-      "quartileNote": "SJR 2024 · Geophysics (best quartile; Q4 in Atmospheric Science and in JCR)"
+      "quartileNote": "SJR 2024 · Geophysics (best quartile; Q4 in Atmospheric Science and in JCR)",
+      "id": "from-flames-to-recovery-ecosystem-resilience-in-uttarakhands",
+      "url": "https://doi.org/10.54302/mausam.v76i4.7086",
+      "details": "Authors: Sunder, M. S. Shyam, Mahto, S. S., and Tyagi, B."
+    },
+    {
+      "y": 2024,
+      "venue": "Acta Geophysica",
+      "title": "Seasonal analysis of long-term (1970–2020) rainfall variability using clustering and wavelet transform approach in the Mahi River Basin, India",
+      "quartile": "Q2",
+      "quartileNote": "SJR 2024 · Geophysics",
+      "id": "seasonal-analysis-of-long-term-19702020-rainfall-variability",
+      "url": "https://doi.org/10.1007/s11600-023-01094-5",
+      "details": "Authors: Sharma, A., Sharma, D., Panda, S. K., Sunder, M. S. Shyam, and Kumar Dubey, S."
+    },
+    {
+      "y": 2024,
+      "venue": "Springer · Book chapter",
+      "title": "Aerosol variability over Nigeria with a focus on changes after COVID-19 episode",
+      "id": "aerosols-variability-over-nigeria-with-a-focus-on-changes-af",
+      "url": "https://doi.org/10.1007/978-3-031-53525-3_21",
+      "details": "Authors: Sunder, M. S. Shyam, Tharun, D., Sahu, R. K., and Tyagi, B."
     },
     {
       "y": 2023,
       "venue": "AI 4(4) · MDPI",
-      "title": "Unveiling the transparency of prediction models for spatial PM2.5 over Singapore with explainable AI",
+      "title": "Unveiling the transparency of prediction models for spatial PM2.5 over Singapore: comparison of different machine learning approaches with explainable artificial intelligence",
       "quartile": "Q1",
-      "quartileNote": "JCR 2024 · Computer Science, Interdisciplinary Applications (Q1); Q2 in Artificial Intelligence"
-    },
-    {
-      "y": 2023,
-      "venue": "Acta Geophysica",
-      "title": "Seasonal analysis of long-term (1970–2020) rainfall variability — Mahi River Basin",
-      "quartile": "Q2",
-      "quartileNote": "SJR 2024 · Geophysics"
+      "quartileNote": "JCR 2024 · Computer Science, Interdisciplinary Applications (Q1); Q2 in Artificial Intelligence",
+      "id": "unveiling-the-transparency-of-prediction-models-for-spatial-",
+      "url": "https://doi.org/10.3390/ai4040040",
+      "details": "Authors: Sunder, M. S. Shyam, Tikkiwal, V. A., Kumar, A., and Tyagi, B."
     },
     {
       "y": 2022,
       "venue": "Aerosol and Air Quality Research",
-      "title": "Then and Now: COVID-19 lockdown misfire atmospheric methane over India",
+      "title": "Then and Now: COVID-19 pandemic lockdown misfire atmospheric methane over India",
       "quartile": "Q2",
-      "quartileNote": "JCR 2023 · Environmental Sciences"
-    },
-    {
-      "y": 2023,
-      "venue": "Springer · Book chapter",
-      "title": "Aerosols variability over Nigeria with a focus on changes after COVID-19"
+      "quartileNote": "JCR 2023 · Environmental Sciences",
+      "id": "then-and-now-covid-19-lockdown-misfire-atmospheric-methane-o",
+      "url": "https://doi.org/10.4209/aaqr.210354",
+      "details": "Authors: Hari, M., Sahu, R. K., Sunder, M. S. Shyam, and Tyagi, B."
     }
   ],
   "RECOGNITION": [
@@ -376,8 +447,77 @@
     "Presenter — AGU Fall Meeting 2024",
     "Member — Indian Meteorological Society (2024–)"
   ],
-  "MANUSCRIPTS_NOTE": "+ 8 manuscripts under review / in preparation — causal fuzzy forecasting, QRC fire weather, JEPA thunderstorm prediction.",
-  "CUSTOM_SECTIONS": [],
+  "MANUSCRIPTS_NOTE": "",
+  "CUSTOM_SECTIONS": [
+    {
+      "id": "manuscripts",
+      "kicker": "Manuscripts",
+      "title": "Submitted & in preparation",
+      "lede": "",
+      "cards": [
+        {
+          "title": "Adaptive causal-informed and domain-constrained fuzzy time series forecasting for multi-horizon forest fire danger and extremes (ACID-FTS).",
+          "text": "Submitted\nSunder, M. S. Shyam, Panigrahi, S., and Tyagi, B."
+        },
+        {
+          "title": "Multi-temporal forest fire change detection using attention-driven deep learning and quantum computing algorithms (QACD).",
+          "text": "Submitted\nSunder, M. S. Shyam, Bay, C. B., Poyraz Kocak, Y., and Tyagi, B."
+        },
+        {
+          "title": "Spatio-temporal prediction of wind speed using hybrid machine learning, deep learning and generative algorithms over Similipal Biosphere Reserve.",
+          "text": "Submitted\nSunder, M. S. Shyam, Panigrahi, S., and Tyagi, B."
+        },
+        {
+          "title": "Explainable AI and optimization-based machine learning insights into the influence of South Asian High variability in Indian summer monsoon rainfall.",
+          "text": "Submitted\nGollapalli, S., Sunder, M. S. Shyam, Kundeti, K. R., Tyagi, B., Osuri, K. K., and Rao, S. A."
+        },
+        {
+          "title": "Weakened surface moisture and dryness amplified fire-driven carbon-pool degradation across heterogeneous Indian forest ecosystems.",
+          "text": "Submitted\nSunder, M. S. Shyam, Anan, F., and Tyagi, B."
+        },
+        {
+          "title": "LSTM and quantum reservoir computing models to advance long-term fire weather forecasting.",
+          "text": "Under preparation\nSunder, M. S. Shyam, Rajkumar, R., Baglio, J., Kumar, M., and Tyagi, B."
+        },
+        {
+          "title": "Phenology-aware weakly supervised burned-area mapping of low-severity understory fires in Indian dry deciduous forests from Sentinel-2 and VIIRS active fires.",
+          "text": "Under preparation\nSunder, M. S. Shyam, and Tyagi, B."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "kicker": "Background",
+      "title": "Experience & collaboration",
+      "lede": "",
+      "cards": [
+        {
+          "title": "NIT Rourkela · 2021–present",
+          "text": "Doctoral researcher, Earth and Atmospheric Sciences, supervised by Professor Bhishma Tyagi. Thesis on atmosphere–biosphere interactions during wildfires in heterogeneous forests, submitted on 19 August 2026. Defence expected around the first week of February 2027; degree expected around March 2027."
+        },
+        {
+          "title": "Quantum for Wildfires · 2026–present",
+          "text": "Contributor to the Quantum for Wildfires project, run with Christopher Coleman at the University of British Columbia within the IBM Quantum Sustainability Quantum Working Group. I contribute to the group’s perspective paper, which is in preparation."
+        },
+        {
+          "title": "GeoSI · 2020–2021",
+          "text": "Junior researcher in data science and atmospheric modeling at GeoSensing and Imaging Consultancy, Trivandrum. Built deep learning and statistical change-detection workflows using pre-processed mesoscale meteorology and atmospheric chemistry fields."
+        },
+        {
+          "title": "IIT Madras · 2019–2020",
+          "text": "Project associate, Department of Ocean Engineering. Monitored land subsidence for ONGC with DInSAR/PSInSAR and DGPS surveys, and developed chlorophyll-a retrieval algorithms in NASA SeaDAS."
+        },
+        {
+          "title": "Teaching & mentoring",
+          "text": "Taught small classes on atmospheric instrumentation and atmospheric dynamics at NIT Rourkela. Mentored MTech and MSc theses on air pollution, atmospheric fluxes, fog and thunderstorm prediction, and guided students on machine learning for ocean water quality."
+        },
+        {
+          "title": "Integrated M.Tech · 2014–2019",
+          "text": "B.Tech and M.Tech in Geoinformatics, Central University of Jharkhand. M.Tech dissertation at IIST Trivandrum on inland water quality of Vembanad Lake from AVIRIS-NG and Sentinel-2A data."
+        }
+      ]
+    }
+  ],
   "YOUTUBE": {
     "name": "YAM Teqhie · You All Matters",
     "url": "https://www.youtube.com/@murushyam",

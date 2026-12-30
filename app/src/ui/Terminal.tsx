@@ -66,8 +66,9 @@ function run(raw: string): Line[] | 'clear' {
       out(
         <>
           <div className="text-white">{SITE.name}</div>
+          <div className="text-white/60">Open to postdoc positions from March 2027</div>
           <div className="text-white/60">Computational Earth & atmospheric scientist · Ph.D. researcher, NIT Rourkela</div>
-          <div className="text-white/60">physics-guided AI · causal discovery · quantum ML · multi-sensor EO</div>
+          <div className="text-white/60">fire-weather forecasting · uncertainty-calibrated ML · quantum ML · multi-sensor EO</div>
         </>,
       ),
     ]
@@ -136,8 +137,8 @@ function run(raw: string): Line[] | 'clear' {
             <div className="grid gap-0.5 text-white/75">
               <span><span className="accent">lang  </span> Python · R · Julia · Fortran · MATLAB · CUDA · Qmod</span>
               <span><span className="accent">ml    </span> PyTorch · TensorFlow · scikit-learn · SHAP/LIME · PINNs · LLM/RAG</span>
-              <span><span className="accent">qml   </span> PennyLane · Classiq · Qiskit</span>
-              <span><span className="accent">geo   </span> GEE · WRF-Chem · SNAP · ENVI · SARPROZ · GDAL · PostGIS · Spark</span>
+              <span><span className="accent">qml   </span> PennyLane · Classiq · Qiskit · Bloqade.jl</span>
+              <span><span className="accent">geo   </span> GEE · xarray · SNAP · ENVI · SARPROZ · GDAL · PostGIS · Spark</span>
               <span><span className="accent">field </span> FARO LiDAR · Trimble DGPS/RTK · TDR · SPAD</span>
             </div>,
           ),
