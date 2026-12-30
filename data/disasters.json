@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T20:12:48.243Z",
+  "fetchedAt": "2026-12-30T06:54:05.982Z",
   "year": [
     {
       "id": "Q140352499",
@@ -86,7 +86,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "tropical cyclone",
+      "type": "typhoon",
       "country": ""
     },
     {
@@ -137,7 +137,7 @@
       "deaths": 5300,
       "date": "2023-09-01T00:00:00Z",
       "type": "flood",
-      "country": "Egypt"
+      "country": "Libya"
     },
     {
       "id": "Q133574091",
@@ -224,7 +224,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "natural disaster",
+      "type": "flood",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -264,7 +264,7 @@
       "title": "2025 Tarasin landslide",
       "deaths": 1000,
       "date": "2025-08-31T00:00:00Z",
-      "type": "natural disaster",
+      "type": "landslide",
       "country": "Sudan"
     },
     {
@@ -321,7 +321,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Bangladesh"
+      "country": "Myanmar"
     },
     {
       "id": "Q96370224",
@@ -329,7 +329,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Djibouti"
+      "country": "Somalia"
     },
     {
       "id": "Q111598844",
