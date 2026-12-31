@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:20:49.297Z",
+  "fetchedAt": "2026-12-31T06:56:28.522Z",
   "year": [
     {
       "id": "Q140352499",
@@ -46,7 +46,7 @@
       "title": "2026 Zona da Mata Mineira floods",
       "deaths": 73,
       "date": "2026-02-01T00:00:00Z",
-      "type": "flood",
+      "type": "landslide",
       "country": "Brazil"
     },
     {
@@ -168,7 +168,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "tsunami",
+      "type": "earthquake",
       "country": "Indonesia"
     },
     {
@@ -201,7 +201,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Ethiopia"
     },
     {
       "id": "Q112666390",
@@ -232,7 +232,7 @@
       "title": "2022 Pakistan floods",
       "deaths": 1666,
       "date": "2022-06-14T00:00:00Z",
-      "type": "flood",
+      "type": "natural disaster",
       "country": "Zozo Sapountzaki"
     },
     {
@@ -241,7 +241,15 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Malawi"
+      "country": "Mozambique"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
     },
     {
       "id": "Q126961247",
@@ -249,15 +257,7 @@
       "deaths": 1500,
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
-      "country": "Niger"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flash flood",
-      "country": "Nepal"
+      "country": "Ghana"
     },
     {
       "id": "Q38130629",
@@ -337,7 +337,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Ethiopia"
     },
     {
       "id": "Q111598844",
