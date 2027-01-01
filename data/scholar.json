@@ -1,14 +1,14 @@
 {
   "source": "Google Scholar",
   "profile": "https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en",
-  "fetchedAt": "2026-12-31T06:56:27.868Z",
+  "fetchedAt": "2027-01-01T07:19:32.951Z",
   "citations": 46,
   "citationsSince": 46,
   "hIndex": 3,
   "hIndexSince": 3,
   "i10": 2,
   "i10Since": 2,
-  "sinceYear": 2021,
+  "sinceYear": 2022,
   "byYear": [
     {
       "year": 2022,
@@ -112,6 +112,5 @@
       "year": 2022,
       "citations": 0
     }
-  ],
-  "lastError": "2026-12-31T20:00:27.800Z 403 Forbidden for https://scholar.google.com/citations?user=O2puAlYAAAAJ&hl=en&cstart=0&pagesize=100"
+  ]
 }
