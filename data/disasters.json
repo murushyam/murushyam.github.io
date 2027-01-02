@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:50:20.150Z",
+  "fetchedAt": "2027-01-02T18:36:38.073Z",
   "year": [
     {
       "id": "Q140352499",
@@ -94,7 +94,7 @@
       "title": "Severe Tropical Storm Maysak (2026)",
       "deaths": 17,
       "date": "2026-07-01T00:00:00Z",
-      "type": "typhoon",
+      "type": "tropical cyclone",
       "country": ""
     },
     {
@@ -168,7 +168,7 @@
       "title": "2018 Sulawesi earthquake and tsunami",
       "deaths": 4402,
       "date": "2018-09-28T00:00:00Z",
-      "type": "earthquake",
+      "type": "natural disaster",
       "country": "Indonesia"
     },
     {
@@ -201,7 +201,7 @@
       "deaths": 2168,
       "date": "2023-02-05T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Uganda"
     },
     {
       "id": "Q112666390",
@@ -241,15 +241,7 @@
       "deaths": 1593,
       "date": "2019-03-04T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Mozambique"
-    },
-    {
-      "id": "Q141182413",
-      "title": "2026 Nepal–Tibet floods",
-      "deaths": 1500,
-      "date": "2026-08-26T00:00:00Z",
-      "type": "flood",
-      "country": "People's Republic of China"
+      "country": "Malawi"
     },
     {
       "id": "Q126961247",
@@ -258,6 +250,14 @@
       "date": "2024-01-01T00:00:00Z",
       "type": "flood",
       "country": "Ghana"
+    },
+    {
+      "id": "Q141182413",
+      "title": "2026 Nepal–Tibet floods",
+      "deaths": 1500,
+      "date": "2026-08-26T00:00:00Z",
+      "type": "flood",
+      "country": "Nepal"
     },
     {
       "id": "Q38130629",
@@ -294,7 +294,7 @@
     {
       "id": "Q124060919",
       "title": "2024 Noto earthquake",
-      "deaths": 732,
+      "deaths": 770,
       "date": "2024-01-01T00:00:00Z",
       "type": "earthquake",
       "country": "Japan"
@@ -337,7 +337,7 @@
       "deaths": 453,
       "date": "2020-03-01T00:00:00Z",
       "type": "flood",
-      "country": "Somalia"
+      "country": "Ethiopia"
     },
     {
       "id": "Q111598844",
@@ -371,7 +371,7 @@
       "deaths": 463,
       "date": "2023-05-09T00:00:00Z",
       "type": "tropical cyclone",
-      "country": "Myanmar"
+      "country": "Bangladesh"
     },
     {
       "id": "Q128098219",
